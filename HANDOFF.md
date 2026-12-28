@@ -10,8 +10,13 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 - O GitHub Actions analisa as partidas novas e publica todo dia às 06:17, e também a cada push.
 
 ## Situação agora
-- **No ar (v6 em diante):** problemas com repetição espaçada, varredura de capturas e xeques, sequência de dias, 6 tabuleiros, sons, arrastar peças, uso offline, sincronização por Gist treino de aberturas (66 linhas, 6 blocos) e volta de onde parou ao ser minimizado.
-- **v8:** aba Ouvir (6 aulas, 8 regras, resumo falado da última partida e podcasts), revisão da última partida, comparação das partidas com o repertório, captura relâmpago, destaque da próxima linha nova e layout próprio para computador. Rode `git status` para ver se ainda falta publicar.
+Versão no ar: **v9**, com tudo publicado.
+- **Treinar:** problemas com repetição espaçada, varredura de capturas e xeques, captura relâmpago de 3 minutos com recorde e revisão dos momentos decisivos da última partida.
+- **Aberturas:** 66 linhas em 6 blocos, próxima linha nova em destaque e aviso de onde as partidas saíram do repertório. Linha já aprendida e errada em partida volta para a revisão do dia.
+- **Ouvir:** 6 aulas, as 8 regras, resumo falado da última partida e 7 podcasts. Os áudios podem ser guardados no aparelho e tocam sem internet.
+- **Geral:** layout próprio para computador (a partir de 1100 px), sequência de dias, tabuleiros, sons, uso offline, sincronização por Gist e volta de onde parou.
+
+**Falta confirmar com o Lucas:** se os áudios continuam tocando no celular dele com a tela apagada e se um puxa o outro. No computador, inclusive sem internet, funcionou.
 
 ## Continuar no PC de casa
 1. Espere o Google Drive terminar de sincronizar. **Não trabalhe nos dois PCs ao mesmo tempo:** a pasta `.git` está dentro do Drive e pode se corromper. Se isso acontecer, clone o repositório em uma pasta nova, fora do Drive.
@@ -39,7 +44,19 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
    python tests/conferir_aberturas.py --motor
    ```
    O último leva cerca de 1 minuto e só é necessário se as linhas de abertura mudaram.
-3. `git commit`, `git pull --rebase` (o robô do GitHub também faz commits) e `git push`. O site atualiza em poucos minutos.
+3. Faça o `git commit` e depois:
+   ```powershell
+   git fetch
+   git merge -X theirs origin/main
+   git push
+   ```
+   O robô do GitHub também faz commits, a cada publicação. Use merge, não `pull --rebase`: no Drive, o rebase já travou no meio (saída: `git rebase --abort`).
+4. O site atualiza em poucos minutos. Mudou só documentação? Ponha `[skip ci]` na mensagem do commit para não publicar à toa.
+
+## Áudios
+- Os textos das aulas ficam em `treinador/aulas/*.txt`. Depois de mudar, rode `python -m treinador audio` e faça commit do MP3 novo: o nome do arquivo muda junto com o texto.
+- O resumo da partida é gerado pelo GitHub a cada publicação e não vai para o git. Neste PC, `python -m treinador audio` gera o seu.
+- A voz (`edge-tts`, da Microsoft, gratuita e sem chave) às vezes não responde. São 4 tentativas; se todas falharem, só aquele áudio fica fora da lista.
 
 ## Mapa do app (`site/`)
 | Arquivo | O que faz |
@@ -65,6 +82,9 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 - O usuário do Chess.com é TankeKnight (antes lucasbernas).
 - Rodar `atualizar` com `--pgn tests/exemplo` nesta pasta conta 12 partidas em dobro, porque os ids da API mudaram. Se fizer isso para testar, não publique os dados gerados.
 - O disco do Drive é lento: comandos do git podem demorar.
+- O navegador embutido do Claude não instala o `sw.js` do site publicado. Teste o uso offline em localhost ou em um Edge/Chrome de verdade.
+- A "última partida" do app pode ter até um dia: os dados só atualizam às 06:17 ou em um push.
 
 ## Ideias para depois (nada combinado)
 - Mostrar em Evolução o aproveitamento por abertura.
+- Buscar partidas novas mais de uma vez por dia.
