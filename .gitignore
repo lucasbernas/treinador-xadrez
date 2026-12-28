@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+
+# Artigos pessoais: o repositório é público, não publicar
+docs/artigos/

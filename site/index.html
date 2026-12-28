@@ -43,8 +43,9 @@ main{max-width:560px;margin:0 auto;padding:4px 12px calc(env(safe-area-inset-bot
 .chips button.on{background:var(--tx);color:var(--bg)}
 .dia{display:flex;justify-content:space-between;font-size:14px;color:var(--tx2);font-variant-numeric:tabular-nums}
 #pz-fila{color:var(--tx);font-weight:600}
-.trilho{height:6px;border-radius:3px;background:var(--soft);overflow:hidden;margin:4px 0 12px}
+.trilho{height:6px;border-radius:3px;background:var(--soft);overflow:hidden;margin:4px 0 8px}
 .trilho i{display:block;height:100%;width:0;background:var(--acc);border-radius:3px;transition:width .3s}
+#pz-fb{scroll-margin-bottom:calc(env(safe-area-inset-bottom) + 80px)}
 #pz-titulo{font-size:17px;font-weight:650;line-height:1.3}
 #pz-cat{font-size:14px;font-weight:600;min-height:21px}
 #card-pz{display:grid;gap:10px;margin-bottom:12px}
@@ -68,6 +69,9 @@ main{max-width:560px;margin:0 auto;padding:4px 12px calc(env(safe-area-inset-bot
 .mao.dedo{transform:translate(-50%,-85%) scale(1.7)}
 body:has(.mao){cursor:grabbing}
 
+.setas{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none;opacity:.82}.setas .achou{stroke:#1c8a57;fill:#1c8a57}.setas .faltou{stroke:#d23a32;fill:#d23a32}
+.modo{display:flex;gap:4px;padding:4px;margin-bottom:10px;background:var(--soft);border-radius:12px}.modo button{flex:1;min-height:38px;padding:4px 8px;font-size:14px;background:none;color:var(--tx2)}.modo button.on{background:var(--card);color:var(--tx)}
+.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px;max-width:330px;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}.dias b{font-weight:600;color:var(--tx2)}.dias span{padding:6px 0;border-radius:8px;background:var(--soft);color:var(--tx2)}.dias .fez{background:var(--acc);color:var(--acctx);font-weight:650}.dias .hoje{outline:2px solid var(--tx);outline-offset:1px}.dias .depois{opacity:.4}
 .fb{border-radius:10px;padding:12px 14px;font-size:15px;background:var(--soft)}.fb.ok{background:var(--okbg);color:var(--ok)}.fb.bad{background:var(--badbg);color:var(--bad)}.fb a{color:inherit;font-weight:600}
 .metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
 .metric b{display:block;font-size:26px;font-weight:650;line-height:1.2;font-variant-numeric:tabular-nums}.metric span{display:block;font-size:14px;line-height:1.35;color:var(--tx2)}
@@ -96,11 +100,13 @@ dialog section{border-top:1px solid var(--ln);margin-top:18px;padding-top:16px}
 }
 @media(min-width:900px){
   main:has(#treinar:not(.hidden)){max-width:1040px}
+  .modo{max-width:440px}
   .chips{flex-wrap:wrap;margin:0 0 12px;padding:3px 0}
   #card-pz:not(.vazio){grid-template-columns:min(calc(100dvh - 160px),600px) minmax(260px,1fr);grid-template-rows:auto auto auto 1fr;column-gap:28px;align-items:start}
   #card-pz:not(.vazio) .board{grid-column:1;grid-row:1/5}#card-pz:not(.vazio)>:not(.board){grid-column:2}
   .vazio{max-width:560px}
 }
+@media(max-width:759px) and (max-height:720px){header p{display:none}header{padding-bottom:4px}#b-aj{min-height:38px}.modo{padding:3px;margin-bottom:6px}.modo button{min-height:32px}.chips{margin-bottom:4px}.chips button{min-height:32px}}
 @media(prefers-reduced-motion:reduce){.trilho i{transition:none}}
 </style>
 </head>
@@ -116,10 +122,11 @@ dialog section{border-top:1px solid var(--ln);margin-top:18px;padding-top:16px}
 </nav>
 <main>
   <section id="treinar">
+    <div class="modo" id="modo" role="group" aria-label="Tipo de treino"><button data-modo="direto">Melhor lance</button><button data-modo="varrer">Capturas e xeques antes</button></div>
     <div class="chips" id="filtros"></div>
     <div id="card-pz">
       <div>
-        <div class="dia"><span id="pz-fila"></span><span id="pz-feitos"></span></div>
+        <div class="dia"><span id="pz-fila"></span><span><span id="pz-feitos"></span> · <span id="pz-seq"></span></span></div>
         <div class="trilho"><i id="pz-barra"></i></div>
         <p id="pz-cat"></p>
         <p id="pz-titulo"></p>
@@ -137,6 +144,7 @@ dialog section{border-top:1px solid var(--ln);margin-top:18px;padding-top:16px}
 
   <section id="evolucao" class="hidden">
     <div class="card metrics" id="metricas"></div>
+    <div class="card"><h2>Dias treinados</h2><p class="muted" id="seq-txt"></p><div class="dias" id="seq-dias"></div></div>
     <div class="card"><h2>Raio-X: erros por partida</h2><div id="raiox"></div></div>
     <div class="card"><h2>Evolução semanal</h2><p class="muted">Erros por partida. A meta é a linha descer.</p><canvas id="c-evo" height="220"></canvas></div>
     <div class="card"><h2>Rating</h2><canvas id="c-rat" height="180"></canvas></div>
@@ -173,6 +181,7 @@ dialog section{border-top:1px solid var(--ln);margin-top:18px;padding-top:16px}
 <script src="vendor/chart.umd.js"></script>
 <script src="ajustes.js"></script>
 <script src="sync.js"></script>
+<script src="varredura.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

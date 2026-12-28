@@ -28,16 +28,24 @@ async function init(){
   carregarProg();
   const ld = n => fetch('data/'+n+'.json', {cache:'no-cache'}).then(r => r.json());
   [D.resumo, D.problemas, D.partidas] = await Promise.all([ld('resumo'), ld('problemas'), ld('partidas')]);
+  D.problemas = recentesPrimeiro(D.problemas);
   $('sub').textContent = `${D.resumo.usuario} · ${D.resumo.total_partidas} partidas · ${D.resumo.atualizado.replace(/^\d+-(\d+)-(\d+)/, '$2/$1')}`;
   montarFiltros(); proximo(); montarEvolucao(); montarPartidas();
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => aba(b.dataset.tab));
   $('b-prox').onclick = () => { if (atual && !resolvido && !tocando) pulados.add(atual.id); proximo(); };
-  $('b-ver').onclick = verSolucao; $('b-mais').onclick = treinarMais;
-  iniciarArrasto(); iniciarAjustes();
-  $('b-dica').onclick = () => fb('', DICAS[atual?.categoria] || '');
+  $('b-ver').onclick = () => varrendo ? terminarVarredura() : verSolucao(); $('b-mais').onclick = treinarMais;
+  iniciarArrasto(); iniciarAjustes(); iniciarVarredura();
+  $('b-dica').onclick = () => fb('', varrendo ? 'Vá peça por peça, do rei aos peões. Peão também captura, na diagonal.' : DICAS[atual?.categoria] || '');
   $('b-exp').onclick = exportar; $('b-imp').onclick = () => $('f-imp').click(); $('f-imp').onchange = importar;
   iniciarSync();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+
+// O arquivo vem da partida mais antiga para a mais nova; aqui inverte, mantendo a ordem dos lances em cada partida.
+function recentesPrimeiro(ps){
+  const grupos = new Map();
+  ps.forEach(p => { const g = p.id.slice(0, p.id.lastIndexOf('-')); grupos.has(g) ? grupos.get(g).push(p) : grupos.set(g, [p]); });
+  return [...grupos.values()].reverse().flat();
 }
 
 function aba(t){
@@ -87,12 +95,15 @@ function mostrarDia(){
   const falta = fila().length, feitos = Object.values(prog).filter(x => x.t && diaLocal(new Date(x.t)) === hoje()).length;
   $('pz-fila').textContent = falta ? `${falta} para hoje` : 'Em dia';
   $('pz-feitos').textContent = feitos === 1 ? '1 feito' : `${feitos} feitos`;
+  mostrarSequencia();
   $('pz-barra').style.width = `${feitos + falta ? 100 * feitos / (feitos + falta) : 0}%`;
 }
 function botoes(){
   $('b-dica').disabled = $('b-ver').disabled = !atual || resolvido;
   $('b-prox').textContent = atual && !resolvido ? 'Pular' : 'Próximo';
   $('b-prox').classList.toggle('primary', resolvido);
+  $('b-ver').textContent = varrendo ? 'Terminei' : 'Solução';
+  $('b-ver').classList.toggle('primary', varrendo);
 }
 
 function proximo(){
@@ -107,10 +118,15 @@ function proximo(){
     $('pz-fb').innerHTML = `<p class="muted">${n ? `Se quiser continuar, ainda há ${n} problemas novos aqui.` : 'Você já viu todos os problemas desta categoria. Eles voltam nos dias de revisão.'}</p>`;
     $('b-mais').classList.toggle('hidden', !n); return;
   }
-  atual = f[0]; jogo = new Chess(atual.fen); sel = null; tentativas = 0; resolvido = false;
+  abrirProblema(f[0]);
+}
+
+function abrirProblema(p){
+  atual = p; jogo = new Chess(atual.fen); sel = null; tentativas = 0; resolvido = false;
   virado = jogo.turn() === 'b';
   $('pz-cat').innerHTML = `<span style="color:${CORES[atual.categoria]}">●</span> ${esc(D.resumo.categorias[atual.categoria])}`;
   $('pz-titulo').textContent = `Você joga de ${virado ? 'pretas' : 'brancas'}. Ache o melhor lance.`;
+  comecarVarredura();
   $('pz-fb').innerHTML = '';
   desenhar(); botoes();
 }
@@ -272,6 +288,7 @@ function botaoContinuacao(){
 }
 
 async function tentar(de, para, mv, solto = false){
+  if (varrendo){ marcarAchado(mv); return; }
   const uci = de + para + (mv.promotion ? 'q' : '');
   const ok = atual.aceitos.some(a => a.slice(0,4) === uci.slice(0,4));
   sel = null; marcar();
@@ -311,13 +328,14 @@ function registrar(acertou){
   else { p.caixa = 1; p.erros++; }
   p.prox = somaDias(INTERVALOS[p.caixa]);
   p.t = Date.now();
+  if (!(p.d || []).includes(hoje())) p.d = [...(p.d || []), hoje()].slice(-12);  // dias em que foi respondido
   prog[atual.id] = p; salvarProg(); agendarSync();
   pulados.delete(atual.id); mostrarDia();
 }
 
 // Chegou progresso de outro aparelho: atualiza a fila sem atrapalhar um problema em andamento.
 function progressoRecebido(){
-  const f = fila(), parado = !atual || (!resolvido && !tentativas && !sel);
+  const f = fila(), parado = !atual || (!resolvido && !tentativas && !sel && !achados.size);
   if (parado && !tocando && f[0] !== atual) proximo();
   else mostrarDia();
 }
@@ -326,6 +344,7 @@ function fb(tipo, txt, cont){
   const link = atual?.link ? ` <a href="${atual.link}" target="_blank" rel="noopener">Ver partida</a>` : '';
   $('pz-fb').innerHTML = txt ? `<div class="fb ${tipo}">${esc(txt)}${tipo && atual ? link : ''}</div>${cont ? botaoContinuacao() : ''}` : '';
   const b = $('b-cont'); if (b) b.onclick = tocarContinuacao;
+  if (txt) $('pz-fb').scrollIntoView({block: 'nearest', behavior: semMov ? 'auto' : 'smooth'});
 }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 

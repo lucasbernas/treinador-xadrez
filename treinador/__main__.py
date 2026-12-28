@@ -8,7 +8,6 @@ import argparse
 import http.server
 import json
 import os
-import socketserver
 from functools import partial
 
 from . import analisar, buscar, config, montar
@@ -46,7 +45,7 @@ def cmd_raio_x(a):
 
 def cmd_servir(a):
     handler = partial(http.server.SimpleHTTPRequestHandler, directory=str(config.RAIZ / "site"))
-    with socketserver.TCPServer(("", a.porta), handler) as s:
+    with http.server.ThreadingHTTPServer(("", a.porta), handler) as s:
         print(f"App em http://localhost:{a.porta}  (Ctrl+C para sair)")
         s.serve_forever()
 
