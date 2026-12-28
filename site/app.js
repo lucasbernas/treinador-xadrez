@@ -1,4 +1,3 @@
-const GL = {k:'\u265A',q:'\u265B',r:'\u265C',b:'\u265D',n:'\u265E',p:'\u265F'};
 const DICAS = {
   captura_perdida: 'Tem algo para capturar ou um xeque forte. Olhe todas as capturas, inclusive de peão.',
   mate_perdido: 'Existe um mate forçado. Comece pelos xeques.',
@@ -10,6 +9,7 @@ const CORES = {captura_perdida:'#E24B4A', ameaca_perdida:'#EF9F27', mate_perdido
 const INTERVALOS = [0, 1, 3, 7, 14, 30];
 const CHAVE = 'treinador-progresso-v1';
 const NOVOS_POR_DIA = 10;
+const CHAVE_EXTRA = 'treinador-extra-v1';
 
 let D = {resumo:null, problemas:[], partidas:[]};
 let prog = {};
@@ -17,8 +17,9 @@ let filtro = 'todos';
 let atual = null, jogo = null, sel = null, tentativas = 0, resolvido = false, virado = false;
 
 const $ = id => document.getElementById(id);
-const hoje = () => new Date().toISOString().slice(0,10);
-const somaDias = n => { const d = new Date(); d.setDate(d.getDate()+n); return d.toISOString().slice(0,10); };
+const diaLocal = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const hoje = () => diaLocal(new Date());
+const somaDias = n => { const d = new Date(); d.setDate(d.getDate()+n); return diaLocal(d); };
 
 function carregarProg(){ try { prog = JSON.parse(localStorage.getItem(CHAVE)) || {}; } catch(e){ prog = {}; } }
 function salvarProg(){ try { localStorage.setItem(CHAVE, JSON.stringify(prog)); } catch(e){} }
@@ -27,10 +28,12 @@ async function init(){
   carregarProg();
   const ld = n => fetch('data/'+n+'.json', {cache:'no-cache'}).then(r => r.json());
   [D.resumo, D.problemas, D.partidas] = await Promise.all([ld('resumo'), ld('problemas'), ld('partidas')]);
-  $('sub').textContent = `${D.resumo.usuario} · ${D.resumo.total_partidas} partidas · atualizado ${D.resumo.atualizado}`;
+  $('sub').textContent = `${D.resumo.usuario} · ${D.resumo.total_partidas} partidas · ${D.resumo.atualizado.replace(/^\d+-(\d+)-(\d+)/, '$2/$1')}`;
   montarFiltros(); proximo(); montarEvolucao(); montarPartidas();
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => aba(b.dataset.tab));
-  $('b-prox').onclick = proximo; $('b-ver').onclick = verSolucao;
+  $('b-prox').onclick = () => { if (atual && !resolvido && !tocando) pulados.add(atual.id); proximo(); };
+  $('b-ver').onclick = verSolucao; $('b-mais').onclick = treinarMais;
+  iniciarArrasto(); iniciarAjustes();
   $('b-dica').onclick = () => fb('', DICAS[atual?.categoria] || '');
   $('b-exp').onclick = exportar; $('b-imp').onclick = () => $('f-imp').click(); $('f-imp').onchange = importar;
   iniciarSync();
@@ -38,19 +41,35 @@ async function init(){
 }
 
 function aba(t){
-  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
+  document.querySelectorAll('nav button').forEach(b => { b.classList.toggle('on', b.dataset.tab === t); b.setAttribute('aria-current', b.dataset.tab === t ? 'page' : 'false'); });
+  scrollTo(0, 0);
   ['treinar','evolucao','partidas'].forEach(s => $(s).classList.toggle('hidden', s !== t));
 }
 
 /* ---------- Treino com repetição espaçada ---------- */
 function montarFiltros(){
   const cats = [['todos','Todos']].concat(Object.entries(D.resumo.categorias).filter(([c]) => D.problemas.some(p => p.categoria === c)));
+  const rolagem = $('filtros').scrollLeft;
   $('filtros').innerHTML = '';
   cats.forEach(([c, nome]) => {
     const b = document.createElement('button'); b.textContent = nome; b.className = c === filtro ? 'on' : '';
     b.onclick = () => { filtro = c; montarFiltros(); proximo(); };
     $('filtros').appendChild(b);
   });
+  $('filtros').scrollLeft = rolagem;
+}
+
+// Problemas novos além da cota do dia, pedidos em "Treinar mais".
+const pulados = new Set();
+function extraHoje(){
+  try { const x = JSON.parse(localStorage.getItem(CHAVE_EXTRA)); return x && x.dia === hoje() ? x.n : 0; } catch(e){ return 0; }
+}
+const novosDoFiltro = () => D.problemas.filter(p => !prog[p.id] && (filtro === 'todos' || p.categoria === filtro)).length;
+function treinarMais(){
+  const vistos = Object.values(prog).filter(x => x.inicio === hoje()).length;
+  const n = Math.max(vistos - NOVOS_POR_DIA, 0) + NOVOS_POR_DIA;
+  try { localStorage.setItem(CHAVE_EXTRA, JSON.stringify({dia: hoje(), n})); } catch(e){}
+  proximo();
 }
 
 function fila(){
@@ -59,32 +78,46 @@ function fila(){
   const revisar = doFiltro.filter(p => prog[p.id] && prog[p.id].prox <= h)
     .sort((a,b) => prog[a.id].caixa - prog[b.id].caixa);
   const vistosHoje = Object.values(prog).filter(x => x.inicio === h).length;
-  const novos = doFiltro.filter(p => !prog[p.id]).slice(0, Math.max(0, NOVOS_POR_DIA - vistosHoje));
-  return revisar.concat(novos);
+  const novos = doFiltro.filter(p => !prog[p.id]).slice(0, Math.max(0, NOVOS_POR_DIA + extraHoje() - vistosHoje));
+  const f = revisar.concat(novos);
+  return f.filter(p => !pulados.has(p.id)).concat(f.filter(p => pulados.has(p.id)));
+}
+
+function mostrarDia(){
+  const falta = fila().length, feitos = Object.values(prog).filter(x => x.t && diaLocal(new Date(x.t)) === hoje()).length;
+  $('pz-fila').textContent = falta ? `${falta} para hoje` : 'Em dia';
+  $('pz-feitos').textContent = feitos === 1 ? '1 feito' : `${feitos} feitos`;
+  $('pz-barra').style.width = `${feitos + falta ? 100 * feitos / (feitos + falta) : 0}%`;
+}
+function botoes(){
+  $('b-dica').disabled = $('b-ver').disabled = !atual || resolvido;
+  $('b-prox').textContent = atual && !resolvido ? 'Pular' : 'Próximo';
+  $('b-prox').classList.toggle('primary', resolvido);
 }
 
 function proximo(){
   if (tocando) return;
   const f = fila();
-  $('pz-fila').textContent = f.length ? `${f.length} para hoje` : '';
+  mostrarDia();
+  $('card-pz').classList.toggle('vazio', !f.length);
   if (!f.length){
-    atual = null; $('tab').innerHTML = ''; $('pz-cat').textContent = '';
-    $('pz-titulo').textContent = 'Tudo em dia por hoje. Volte amanhã!';
-    fb('ok', 'Você já revisou todos os problemas pendentes desta categoria.'); return;
+    atual = null; sel = null; resolvido = false; $('tab').innerHTML = ''; $('pz-cat').textContent = '';
+    const n = novosDoFiltro();
+    $('pz-titulo').textContent = 'Tudo em dia por hoje!';
+    $('pz-fb').innerHTML = `<p class="muted">${n ? `Se quiser continuar, ainda há ${n} problemas novos aqui.` : 'Você já viu todos os problemas desta categoria. Eles voltam nos dias de revisão.'}</p>`;
+    $('b-mais').classList.toggle('hidden', !n); return;
   }
   atual = f[0]; jogo = new Chess(atual.fen); sel = null; tentativas = 0; resolvido = false;
   virado = jogo.turn() === 'b';
-  $('pz-cat').textContent = D.resumo.categorias[atual.categoria];
-  $('pz-cat').style.color = CORES[atual.categoria];
+  $('pz-cat').innerHTML = `<span style="color:${CORES[atual.categoria]}">●</span> ${esc(D.resumo.categorias[atual.categoria])}`;
   $('pz-titulo').textContent = `Você joga de ${virado ? 'pretas' : 'brancas'}. Ache o melhor lance.`;
   $('pz-fb').innerHTML = '';
-  desenhar();
+  desenhar(); botoes();
 }
 
 function desenhar(marcas = {}){
   const t = $('tab'); t.innerHTML = '';
   const files = 'abcdefgh';
-  const legais = sel ? jogo.moves({square: sel, verbose: true}).map(m => m.to) : [];
   for (let i = 0; i < 64; i++){
     const r = virado ? Math.floor(i/8) + 1 : 8 - Math.floor(i/8);
     const f = virado ? 7 - (i % 8) : i % 8;
@@ -92,16 +125,83 @@ function desenhar(marcas = {}){
     const d = document.createElement('div');
     d.className = 'sq ' + ((f + r) % 2 === 1 ? 'l' : 'd');
     d.dataset.sq = sq;
-    if (sq === sel) d.classList.add('sel');
-    if (legais.includes(sq)) d.classList.add('dot');
     if (marcas[sq]) d.classList.add(marcas[sq]);
     const p = jogo.get(sq);
-    if (p) d.innerHTML = `<span class="pc ${p.color}">${GL[p.type]}</span>`;
+    if (p) d.innerHTML = `<span class="pc">${peca(p.color + p.type)}</span>`;
+    if (p && !resolvido && p.color === jogo.turn()) d.classList.add('minha');
     if (i % 8 === 0) d.innerHTML += `<span class="ro">${r}</span>`;
     if (i >= 56) d.innerHTML += `<span class="co">${files[f]}</span>`;
-    d.onclick = () => clicar(sq);
     t.appendChild(d);
   }
+  marcar();
+}
+
+// Mostra a peça escolhida e para onde ela vai, sem redesenhar o tabuleiro.
+function marcar(){
+  const legais = sel ? jogo.moves({square: sel, verbose: true}).map(m => m.to) : [];
+  $('tab').querySelectorAll('.sq').forEach(d => {
+    const sq = d.dataset.sq, vai = legais.includes(sq);
+    d.classList.toggle('sel', sq === sel);
+    d.classList.toggle('dot', vai && !d.querySelector('.pc'));
+    d.classList.toggle('alvo', vai && !!d.querySelector('.pc'));
+  });
+}
+
+/* ---------- Tocar ou arrastar ---------- */
+function iniciarArrasto(){
+  const t = $('tab');
+  let g = null;  // gesto em andamento
+  const casaEm = ev => {
+    const r = t.getBoundingClientRect(), x = Math.floor((ev.clientX - r.left) / r.width * 8), y = Math.floor((ev.clientY - r.top) / r.height * 8);
+    return x < 0 || y < 0 || x > 7 || y > 7 ? null : 'abcdefgh'[virado ? 7 - x : x] + (virado ? y + 1 : 8 - y);
+  };
+  const fim = () => {
+    if (!g) return;
+    if (g.fly){ g.fly.remove(); if (g.pc) g.pc.style.visibility = ''; }
+    t.querySelector('.sobre')?.classList.remove('sobre');
+    g = null;
+  };
+  t.addEventListener('pointerdown', ev => {
+    if (g || !ev.isPrimary || ev.button || !atual || resolvido || tocando) return;
+    const sq = casaEm(ev), p = sq && jogo.get(sq);
+    if (!sq) return;
+    g = {id: ev.pointerId, sq, x: ev.clientX, y: ev.clientY, minha: !!p && p.color === jogo.turn(), jaSel: sel === sq};
+    if (g.minha){
+      ev.preventDefault();
+      try { t.setPointerCapture(ev.pointerId); } catch(e){}
+      sel = sq; marcar();
+    }
+  });
+  t.addEventListener('pointermove', ev => {
+    if (!g || ev.pointerId !== g.id || !g.minha) return;
+    if (!g.fly){
+      if (Math.hypot(ev.clientX - g.x, ev.clientY - g.y) < 5) return;
+      g.pc = casaEl(g.sq)?.querySelector('.pc'); if (!g.pc) return;
+      g.fly = g.pc.cloneNode(true);
+      g.fly.className = 'pc mao' + (ev.pointerType === 'touch' ? ' dedo' : '');
+      const l = t.clientWidth / 8; g.fly.style.width = g.fly.style.height = l + 'px';
+      document.body.appendChild(g.fly); g.pc.style.visibility = 'hidden';
+    }
+    g.fly.style.left = ev.clientX + 'px'; g.fly.style.top = ev.clientY + 'px';
+    const alvo = casaEl(casaEm(ev)), antes = t.querySelector('.sobre');
+    if (antes !== alvo){ antes?.classList.remove('sobre'); alvo?.classList.add('sobre'); }
+  });
+  t.addEventListener('pointerup', ev => {
+    if (!g || ev.pointerId !== g.id) return;
+    const {sq, minha, jaSel} = g, arrastou = !!g.fly, para = casaEm(ev);
+    fim();
+    if (arrastou){
+      const mv = para && jogo.moves({square: sq, verbose: true}).find(m => m.to === para);
+      if (mv) tentar(sq, para, mv, true);  // senão a peça volta para a casa e continua escolhida
+    } else if (para === sq){
+      if (minha){ if (jaSel) sel = null; marcar(); }
+      else {
+        const mv = sel && jogo.moves({square: sel, verbose: true}).find(m => m.to === sq);
+        if (mv) tentar(sel, sq, mv); else { sel = null; marcar(); }
+      }
+    }
+  });
+  t.addEventListener('pointercancel', fim);
 }
 
 /* ---------- Animação ---------- */
@@ -114,7 +214,7 @@ function deslizar(de, para, ms){
   if (!pc || semMov) return Promise.resolve();
   const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect(), rt = $('tab').getBoundingClientRect();
   const fly = pc.cloneNode(true);
-  fly.className = pc.className + ' fly';
+  fly.className = 'pc fly';
   Object.assign(fly.style, {left:(ra.left-rt.left)+'px', top:(ra.top-rt.top)+'px', width:ra.width+'px', height:ra.height+'px'});
   $('tab').appendChild(fly);
   pc.style.visibility = 'hidden';
@@ -130,18 +230,19 @@ function deslizar(de, para, ms){
 }
 
 // Anima um lance (objeto do chess.js ou SAN), aplica no jogo e redesenha.
-async function animarLance(mv, marcas, ms = 320){
+async function animarLance(mv, marcas, ms = 220, solto = false){
   const m = typeof mv === 'string' ? jogo.moves({verbose: true}).find(x => x.san.replace(/[+#]/g,'') === mv.replace(/[+#!?]/g,'')) : mv;
   if (!m) return null;
-  const voos = [deslizar(m.from, m.to, ms)];
-  if (m.flags.includes('k') || m.flags.includes('q')){
+  const voos = solto ? [] : [deslizar(m.from, m.to, ms)];
+  if (!solto && (m.flags.includes('k') || m.flags.includes('q'))){
     const r = m.color === 'w' ? '1' : '8';
     voos.push(m.flags.includes('k') ? deslizar('h'+r, 'f'+r, ms) : deslizar('a'+r, 'd'+r, ms));
   }
-  if (m.flags.includes('e')){ const cap = casaEl(m.to[0] + m.from[1])?.querySelector('.pc'); if (cap) { cap.style.transition = `opacity ${ms}ms`; cap.style.opacity = '0'; } }
+  if (!solto && m.flags.includes('e')){ const cap = casaEl(m.to[0] + m.from[1])?.querySelector('.pc'); if (cap) { cap.style.transition = `opacity ${ms}ms`; cap.style.opacity = '0'; } }
   await Promise.all(voos);
   jogo.move({from: m.from, to: m.to, promotion: 'q'});
   desenhar(marcas || {[m.from]:'from', [m.to]:'from'});
+  som(somDoLance(m));
   return m;
 }
 
@@ -170,32 +271,22 @@ function botaoContinuacao(){
   return `<div class="row" style="margin-top:8px"><button id="b-cont" class="grow">▶ Ver a continuação</button><span class="muted" id="pz-passo"></span></div>`;
 }
 
-function clicar(sq){
-  if (!atual || resolvido || tocando) return;
-  const p = jogo.get(sq);
-  if (sel && sel !== sq){
-    const mv = jogo.moves({square: sel, verbose: true}).find(m => m.to === sq);
-    if (mv){ tentar(sel, sq, mv); return; }
-  }
-  sel = (p && p.color === jogo.turn()) ? (sel === sq ? null : sq) : null;
-  desenhar();
-}
-
-async function tentar(de, para, mv){
+async function tentar(de, para, mv, solto = false){
   const uci = de + para + (mv.promotion ? 'q' : '');
   const ok = atual.aceitos.some(a => a.slice(0,4) === uci.slice(0,4));
-  sel = null;
-  desenhar();
+  sel = null; marcar();
   if (ok){
-    resolvido = true;
+    resolvido = true; tocando = true;
     registrar(tentativas === 0);
-    await animarLance(mv, {[de]:'from', [para]:'good'});
+    await animarLance(mv, {[de]:'from', [para]:'good'}, 220, solto);
+    som('certo', .12); tocando = false; botoes();
     fb('ok', `${tentativas === 0 ? 'Isso!' : 'Agora sim.'} ${atual.melhor} era o lance. Na partida: ${atual.explicacao}`, true);
   } else {
     tentativas++;
     tocando = true;
-    await animarLance(mv, {[de]:'bad', [para]:'bad'});
-    await espera(450);
+    await animarLance(mv, {[de]:'bad', [para]:'bad'}, 220, solto);
+    som('erro', .12);
+    await espera(500);
     jogo.undo(); desenhar({[de]:'bad', [para]:'bad'});
     tocando = false;
     if (tentativas >= 2){ verSolucao(); }
@@ -205,11 +296,12 @@ async function tentar(de, para, mv){
 
 async function verSolucao(){
   if (!atual || resolvido || tocando) return;
-  resolvido = true;
+  resolvido = true; tocando = true; sel = null; marcar();
   registrar(false);
   const u = atual.aceitos[0];
   const mv = jogo.moves({verbose: true}).find(m => m.from === u.slice(0,2) && m.to === u.slice(2,4));
   if (mv) await animarLance(mv, {[u.slice(0,2)]:'from', [u.slice(2,4)]:'good'}, 450);
+  tocando = false; botoes();
   fb('bad', `Solução: ${atual.melhor}. Na partida você jogou ${atual.jogado}. ${atual.explicacao} Este problema volta amanhã.`, true);
 }
 
@@ -220,14 +312,14 @@ function registrar(acertou){
   p.prox = somaDias(INTERVALOS[p.caixa]);
   p.t = Date.now();
   prog[atual.id] = p; salvarProg(); agendarSync();
-  $('pz-fila').textContent = `${Math.max(fila().length, 0)} para hoje`;
+  pulados.delete(atual.id); mostrarDia();
 }
 
 // Chegou progresso de outro aparelho: atualiza a fila sem atrapalhar um problema em andamento.
 function progressoRecebido(){
   const f = fila(), parado = !atual || (!resolvido && !tentativas && !sel);
   if (parado && !tocando && f[0] !== atual) proximo();
-  else if (atual) $('pz-fila').textContent = `${f.length} para hoje`;
+  else mostrarDia();
 }
 
 function fb(tipo, txt, cont){
@@ -273,7 +365,7 @@ function montarEvolucao(){
     {label:'Mates (a favor/contra)', data:ev.map(e => +((e.mate_perdido+e.mate_sofrido)/Math.max(e.partidas,1)).toFixed(2)), borderColor:CORES.mate_perdido, backgroundColor:CORES.mate_perdido, tension:.3}
   ]}, options:{plugins:{legend:{position:'bottom', labels:{boxWidth:10}}}, scales:{y:{beginAtZero:true}}}});
   new Chart($('c-rat'), {type:'line', data:{labels:r.rating.map(x => x.data.slice(5).split('-').reverse().join('/')),
-    datasets:[{label:'Rating', data:r.rating.map(x => x.rating), borderColor:'#185FA5', backgroundColor:'#185FA5', tension:.25, pointRadius:2}]},
+    datasets:[{label:'Rating', data:r.rating.map(x => x.rating), borderColor:'#5b8c3e', backgroundColor:'#5b8c3e', tension:.25, pointRadius:2}]},
     options:{plugins:{legend:{display:false}}}});
 }
 

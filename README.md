@@ -40,7 +40,7 @@ O GitHub roda a análise todo dia sozinho e publica o app num endereço fixo.
 
 **No celular:** abra o endereço no navegador e escolha "Adicionar à tela inicial". Ele vira um ícone como um app e funciona até sem internet.
 
-> **Progresso em todos os aparelhos:** na aba Treinar, crie uma chave do GitHub só com a permissão "gist" e cole em cada aparelho. O progresso fica num Gist secreto da sua conta e sincroniza sozinho. Sem isso, ele fica salvo só no aparelho (dá para usar "Exportar progresso" e "Importar").
+> **Progresso em todos os aparelhos:** em Ajustes (botão no alto do app), crie uma chave do GitHub só com a permissão "gist" e cole em cada aparelho. O progresso fica num Gist secreto da sua conta e sincroniza sozinho. Sem isso, ele fica salvo só no aparelho (dá para usar "Exportar progresso" e "Importar").
 
 ## Configurações
 

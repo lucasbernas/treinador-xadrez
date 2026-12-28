@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#2f3a2a">
+<meta name="theme-color" content="#f1f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1c18" media="(prefers-color-scheme: dark)">
 <title>Treinador de xadrez</title>
 <meta name="claude:search" content="Treinador pessoal de xadrez com problemas feitos a partir dos erros das próprias partidas, revisados com repetição espaçada. Tem um tabuleiro para tocar e mover, filtros por tipo de erro, gráficos de evolução semanal e rating, e a lista de partidas analisadas. Parecido com um app de puzzles de xadrez com análise de motor.">
 
@@ -12,92 +13,165 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <style>
-:root{--bg:#f6f5f1;--card:#fff;--tx:#1f1f1d;--tx2:#6b6a65;--ln:rgba(0,0,0,.09);--ok:#1D9E75;--okbg:#e1f5ee;--bad:#E24B4A;--badbg:#fcebeb;--warn:#EF9F27;--acc:#185FA5;--lt:#EBECD0;--dk:#779556}
-@media(prefers-color-scheme:dark){:root{--bg:#161615;--card:#1f1f1e;--tx:#ecebe7;--tx2:#a3a29c;--ln:rgba(255,255,255,.1);--okbg:#0b3a2c;--badbg:#3d1414}}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
-header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(env(safe-area-inset-top) + 10px) 16px 8px;border-bottom:.5px solid var(--ln)}
-header h1{font-size:18px;font-weight:500;margin:0}header p{margin:0;font-size:12px;color:var(--tx2)}
-nav{display:flex;gap:6px;margin-top:8px}nav button{flex:1}
-main{max-width:520px;margin:0 auto;padding:14px 14px calc(env(safe-area-inset-bottom) + 30px)}
-button{font:inherit;font-size:14px;color:var(--tx);background:transparent;border:.5px solid var(--ln);border-radius:8px;padding:9px 10px;cursor:pointer}
-button.on,button.primary{background:var(--tx);color:var(--bg);border-color:var(--tx)}
-.card{background:var(--card);border:.5px solid var(--ln);border-radius:12px;padding:14px;margin-bottom:12px}
-.muted{color:var(--tx2);font-size:13px}.row{display:flex;gap:8px;align-items:center}.grow{flex:1}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.chips button{font-size:12px;padding:5px 10px;border-radius:999px}
-.board{position:relative;display:grid;grid-template-columns:repeat(8,1fr);width:100%;aspect-ratio:1;border-radius:6px;overflow:hidden;user-select:none;touch-action:manipulation}
-.sq{position:relative;display:flex;align-items:center;justify-content:center;font-size:min(10.5vw,52px);line-height:1}
-.sq.l{background:var(--lt)}.sq.d{background:var(--dk)}
-.sq .pc{font-variant-emoji:text}.pc.w{color:#fff;-webkit-text-stroke:1.2px #222}.pc.b{color:#1a1a1a}
-.sq.sel{box-shadow:inset 0 0 0 4px rgba(239,159,39,.95)}.sq.dot::after{content:"";position:absolute;width:26%;height:26%;border-radius:50%;background:rgba(0,0,0,.22)}
-.sq.good{box-shadow:inset 0 0 0 4px var(--ok)}.sq.bad{box-shadow:inset 0 0 0 4px var(--bad)}.sq.from{background:#f2d36b}.sq.d.from{background:#c9b04a}
-.sq .co{position:absolute;font-size:9px;color:#444;bottom:1px;right:3px}.sq .ro{position:absolute;font-size:9px;color:#444;top:1px;left:3px}
-.fb{border-radius:8px;padding:10px 12px;margin-top:10px;font-size:14px}.fb.ok{background:var(--okbg);color:var(--ok)}.fb.bad{background:var(--badbg);color:var(--bad)}
-.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:var(--ln);color:var(--tx2)}
-.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
-.metric{background:var(--card);border:.5px solid var(--ln);border-radius:10px;padding:12px}.metric b{display:block;font-size:22px;font-weight:500}.metric span{font-size:12px;color:var(--tx2)}
-.bar{height:8px;border-radius:4px;background:var(--ln);overflow:hidden;margin:4px 0 10px}.bar i{display:block;height:100%;background:var(--bad)}
-.g{border-top:.5px solid var(--ln);padding:10px 0}.g:first-child{border-top:0}
-.res{font-size:12px;padding:2px 8px;border-radius:6px}.res.vitoria{background:var(--okbg);color:var(--ok)}.res.derrota{background:var(--badbg);color:var(--bad)}.res.empate{background:var(--ln)}
-a{color:var(--acc)}h2{font-size:16px;font-weight:500;margin:0 0 8px}canvas{max-width:100%}
-.fly{position:absolute;display:flex;align-items:center;justify-content:center;font-size:min(10.5vw,52px);line-height:1;z-index:3;pointer-events:none;will-change:transform}
-input{font:inherit;min-width:0;color:var(--tx);background:var(--bg);border:.5px solid var(--ln);border-radius:8px;padding:8px 10px}
-.hidden{display:none}
+:root{color-scheme:light dark;--bg:#f1f1ea;--card:#fff;--soft:#e7e8de;--tx:#20231d;--tx2:#62675b;--ln:#dcddd2;--ok:#176c4e;--okbg:#dff3ea;--bad:#b3302f;--badbg:#fbe7e6;--acc:#4c7a32;--acctx:#fff;--link:#3b6a24;--lt:#ebecd0;--dk:#739552}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1c18;--card:#242721;--soft:#31352d;--tx:#eceee6;--tx2:#a7ad9e;--ln:#383c33;--ok:#7fd6b2;--okbg:#173a2d;--bad:#ff9d98;--badbg:#432020;--acc:#86b562;--acctx:#152009;--link:#a5cf85}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+h1,h2,p{margin:0}h1{font-size:18px;font-weight:650;line-height:1.25}h2{font-size:16px;font-weight:650;margin-bottom:8px}
+a{color:var(--link)}canvas{max-width:100%}.hidden{display:none!important}
+.muted{color:var(--tx2);font-size:14px}.row{display:flex;gap:8px;align-items:center}.grow{flex:1;min-width:0}
+button,input{font:inherit;color:var(--tx)}
+button{font-size:15px;font-weight:550;min-height:44px;padding:8px 14px;background:var(--soft);border:0;border-radius:10px;cursor:pointer;touch-action:manipulation}
+button:active{filter:brightness(.93)}button:disabled{opacity:.45;cursor:default}
+button.primary{background:var(--acc);color:var(--acctx)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input[type=password]{min-width:0;min-height:44px;background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:8px 12px}
+
+header{display:flex;align-items:center;gap:12px;max-width:1040px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 10px) 16px 8px}
+header p{font-size:13px;color:var(--tx2)}
+#b-aj{padding:0;width:44px;flex:none;display:grid;place-items:center}
+svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+nav{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--ln);padding:4px 8px calc(env(safe-area-inset-bottom) + 4px)}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 0;background:none;color:var(--tx2);font-size:12px}
+nav button.on{color:var(--link)}
+main{max-width:560px;margin:0 auto;padding:4px 12px calc(env(safe-area-inset-bottom) + 84px)}
+.card{background:var(--card);border-radius:14px;padding:16px;margin-bottom:12px}
+
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -12px 10px;padding:3px 12px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:36px;font-size:14px;padding:4px 13px;border-radius:999px;color:var(--tx2)}
+.chips button.on{background:var(--tx);color:var(--bg)}
+.dia{display:flex;justify-content:space-between;font-size:14px;color:var(--tx2);font-variant-numeric:tabular-nums}
+#pz-fila{color:var(--tx);font-weight:600}
+.trilho{height:6px;border-radius:3px;background:var(--soft);overflow:hidden;margin:4px 0 12px}
+.trilho i{display:block;height:100%;width:0;background:var(--acc);border-radius:3px;transition:width .3s}
+#pz-titulo{font-size:17px;font-weight:650;line-height:1.3}
+#pz-cat{font-size:14px;font-weight:600;min-height:21px}
+#card-pz{display:grid;gap:10px;margin-bottom:12px}
+.vazio #tab,.vazio .acoes{display:none}#b-mais{display:none;width:100%}.vazio #b-mais{display:block}
+.vazio{background:var(--card);border-radius:14px;padding:20px 16px}
+
+.board{position:relative;display:grid;grid-template-columns:repeat(8,1fr);aspect-ratio:1;border-radius:6px;overflow:hidden;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:manipulation;margin:0 -8px}
+.sq{position:relative;min-width:0;min-height:0}
+.sq.l{background:var(--lt);--nome:var(--dk)}.sq.d{background:var(--dk);--nome:var(--lt)}
+.sq.minha{cursor:grab;touch-action:none}
+.pc{position:absolute;inset:0;z-index:1;display:block;pointer-events:none}.pc svg{display:block;width:100%;height:100%}
+.sq::before{content:"";position:absolute;inset:0}
+.sq.from::before,.sq.sel::before{background:rgba(255,208,40,.55)}
+.sq.good::before{background:rgba(52,190,110,.7)}.sq.bad::before{background:rgba(226,62,54,.65)}
+.sq.dot::after{content:"";position:absolute;inset:34%;border-radius:50%;background:rgba(0,0,0,.24)}
+.sq.alvo::after{content:"";position:absolute;inset:3%;border-radius:50%;border:.32em solid rgba(0,0,0,.24)}
+.sq.sobre{box-shadow:inset 0 0 0 4px rgba(255,255,255,.8)}
+.co,.ro{position:absolute;z-index:0;font-size:11px;font-weight:650;line-height:1;color:var(--nome);pointer-events:none}.co{bottom:3px;right:3px}.ro{top:3px;left:3px}
+.fly{inset:auto;z-index:3;will-change:transform}
+.mao{position:fixed;inset:auto;z-index:20;transform:translate(-50%,-50%) scale(1.12);filter:drop-shadow(0 5px 5px rgba(0,0,0,.35))}
+.mao.dedo{transform:translate(-50%,-85%) scale(1.7)}
+body:has(.mao){cursor:grabbing}
+
+.fb{border-radius:10px;padding:12px 14px;font-size:15px;background:var(--soft)}.fb.ok{background:var(--okbg);color:var(--ok)}.fb.bad{background:var(--badbg);color:var(--bad)}.fb a{color:inherit;font-weight:600}
+.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+.metric b{display:block;font-size:26px;font-weight:650;line-height:1.2;font-variant-numeric:tabular-nums}.metric span{display:block;font-size:14px;line-height:1.35;color:var(--tx2)}
+.bar{height:8px;border-radius:4px;background:var(--soft);overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;border-radius:4px}
+.g{border-top:1px solid var(--ln);padding:14px 0}.g:first-child{border-top:0;padding-top:0}.g:last-child{padding-bottom:0}
+.res{font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--soft)}.res.vitoria{background:var(--okbg);color:var(--ok)}.res.derrota{background:var(--badbg);color:var(--bad)}
+
+dialog{width:min(460px,100vw);max-width:none;max-height:88dvh;margin:auto auto 0;padding:18px 18px calc(env(safe-area-inset-bottom) + 18px);border:0;border-radius:18px 18px 0 0;background:var(--card);color:var(--tx);overflow-y:auto}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog section{border-top:1px solid var(--ln);margin-top:18px;padding-top:16px}
+.temas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tema{position:relative;font-size:14px;text-align:center;cursor:pointer}
+.tema input{position:absolute;opacity:0}
+.mini{display:flex;border-radius:8px;overflow:hidden;margin-bottom:4px;background:linear-gradient(90deg,var(--a) 50%,var(--b) 50%)}.mini svg{width:50%;aspect-ratio:1;padding:3px}
+.tema input:checked+.mini{box-shadow:0 0 0 2px var(--card),0 0 0 5px var(--acc)}.tema input:focus-visible+.mini{outline:3px solid var(--tx);outline-offset:6px}
+.chave{display:flex;align-items:center;justify-content:space-between;min-height:44px;cursor:pointer;font-weight:550}
+.chave input{width:24px;height:24px;accent-color:var(--acc)}
+
+@media(min-width:760px){
+  header{padding:14px 24px}
+  nav{top:12px;bottom:auto;left:50%;right:auto;transform:translateX(-50%);gap:4px;padding:0;border:0;background:none;position:absolute}
+  nav button{flex-direction:row;gap:7px;padding:8px 14px;font-size:15px}nav button.on{background:var(--soft)}
+  main{padding:8px 24px 32px}
+  dialog{margin:auto;border-radius:18px}
+  .board{margin:0}
+}
+@media(min-width:900px){
+  main:has(#treinar:not(.hidden)){max-width:1040px}
+  .chips{flex-wrap:wrap;margin:0 0 12px;padding:3px 0}
+  #card-pz:not(.vazio){grid-template-columns:min(calc(100dvh - 160px),600px) minmax(260px,1fr);grid-template-rows:auto auto auto 1fr;column-gap:28px;align-items:start}
+  #card-pz:not(.vazio) .board{grid-column:1;grid-row:1/5}#card-pz:not(.vazio)>:not(.board){grid-column:2}
+  .vazio{max-width:560px}
+}
+@media(prefers-reduced-motion:reduce){.trilho i{transition:none}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Treinador de xadrez</h1>
-  <p id="sub">Carregando…</p>
-  <nav>
-    <button data-tab="treinar" class="on">Treinar</button>
-    <button data-tab="evolucao">Evolução</button>
-    <button data-tab="partidas">Partidas</button>
-  </nav>
+  <div class="grow"><h1>Treinador de xadrez</h1><p id="sub">Carregando…</p></div>
+  <button id="b-aj" aria-label="Ajustes"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
 </header>
+<nav aria-label="Seções">
+  <button data-tab="treinar" class="on" aria-current="page"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg>Treinar</button>
+  <button data-tab="evolucao"><svg class="ic" viewBox="0 0 24 24"><path d="M4 17l5-6 4 3 7-8M15 6h5v5"/></svg>Evolução</button>
+  <button data-tab="partidas"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Partidas</button>
+</nav>
 <main>
   <section id="treinar">
     <div class="chips" id="filtros"></div>
-    <div class="card">
-      <div class="row" style="margin-bottom:8px">
-        <span class="tag" id="pz-cat"></span><span class="grow"></span><span class="muted" id="pz-fila"></span>
+    <div id="card-pz">
+      <div>
+        <div class="dia"><span id="pz-fila"></span><span id="pz-feitos"></span></div>
+        <div class="trilho"><i id="pz-barra"></i></div>
+        <p id="pz-cat"></p>
+        <p id="pz-titulo"></p>
       </div>
-      <p id="pz-titulo" style="margin:0 0 8px;font-weight:500"></p>
       <div class="board" id="tab"></div>
-      <div id="pz-fb"></div>
-      <div class="row" style="margin-top:10px">
+      <div class="row acoes">
         <button id="b-dica" class="grow">Dica</button>
-        <button id="b-ver" class="grow">Ver solução</button>
-        <button id="b-prox" class="grow primary">Próximo</button>
+        <button id="b-ver" class="grow">Solução</button>
+        <button id="b-prox" class="grow">Pular</button>
       </div>
-    </div>
-    <div class="card">
-      <h2>Progresso em todos os aparelhos</h2>
-      <div id="sy-off">
-        <p class="muted" style="margin:0 0 8px">Conecte ao GitHub para salvar e sincronizar sozinho. <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Treinador%20de%20xadrez" target="_blank" rel="noopener">Crie uma chave</a> só com a permissão "gist" e cole aqui, em cada aparelho.</p>
-        <form id="sy-form" class="row"><input type="password" id="sy-token" class="grow" placeholder="Chave do GitHub" aria-label="Chave do GitHub" autocomplete="off"><button class="primary">Conectar</button></form>
-      </div>
-      <div id="sy-on" class="row hidden"><button id="sy-agora" class="grow">Sincronizar agora</button><button id="sy-sair" class="grow">Desconectar</button></div>
-      <p class="muted" id="sy-status" role="status" style="margin:8px 0 0"></p>
-    </div>
-    <div class="card">
-      <p class="muted" style="margin:0 0 8px">Cópia de segurança em arquivo:</p>
-      <div class="row"><button id="b-exp" class="grow">Exportar progresso</button><button id="b-imp" class="grow">Importar</button></div>
-      <input type="file" id="f-imp" accept=".json" class="hidden">
+      <div id="pz-fb" aria-live="polite"></div>
+      <button id="b-mais" class="primary">Treinar mais 10</button>
     </div>
   </section>
 
   <section id="evolucao" class="hidden">
-    <div class="metrics" id="metricas"></div>
+    <div class="card metrics" id="metricas"></div>
     <div class="card"><h2>Raio-X: erros por partida</h2><div id="raiox"></div></div>
-    <div class="card"><h2>Evolução semanal</h2><p class="muted" style="margin-top:0">Erros por partida. A meta é a linha descer.</p><canvas id="c-evo" height="220"></canvas></div>
+    <div class="card"><h2>Evolução semanal</h2><p class="muted">Erros por partida. A meta é a linha descer.</p><canvas id="c-evo" height="220"></canvas></div>
     <div class="card"><h2>Rating</h2><canvas id="c-rat" height="180"></canvas></div>
     <div class="card" id="card-rep"><h2>Erros de abertura repetidos</h2><div id="rep"></div></div>
   </section>
 
   <section id="partidas" class="hidden"><div class="card" id="lista"></div></section>
 </main>
+
+<dialog id="ajustes" aria-labelledby="aj-t">
+  <div class="row"><h2 id="aj-t" class="grow" style="font-size:19px;margin:0">Ajustes</h2><form method="dialog"><button>Fechar</button></form></div>
+  <section>
+    <h2>Tabuleiro</h2>
+    <div class="temas" id="temas"></div>
+  </section>
+  <section><label class="chave">Sons das peças<input type="checkbox" id="aj-som"></label></section>
+  <section>
+    <h2>Progresso em todos os aparelhos</h2>
+    <div id="sy-off">
+      <p class="muted" style="margin-bottom:8px">Conecte ao GitHub para salvar e sincronizar sozinho. <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Treinador%20de%20xadrez" target="_blank" rel="noopener">Crie uma chave</a> só com a permissão "gist" e cole aqui, em cada aparelho.</p>
+      <form id="sy-form" class="row"><input type="password" id="sy-token" class="grow" placeholder="Chave do GitHub" aria-label="Chave do GitHub" autocomplete="off"><button class="primary">Conectar</button></form>
+    </div>
+    <div id="sy-on" class="row hidden"><button id="sy-agora" class="grow">Sincronizar agora</button><button id="sy-sair" class="grow">Desconectar</button></div>
+    <p class="muted" id="sy-status" role="status" style="margin-top:8px"></p>
+  </section>
+  <section>
+    <h2>Cópia de segurança</h2>
+    <div class="row"><button id="b-exp" class="grow">Exportar</button><button id="b-imp" class="grow">Importar</button></div>
+    <input type="file" id="f-imp" accept=".json" class="hidden">
+  </section>
+</dialog>
 <script src="vendor/chess.js"></script>
+<script src="vendor/pecas.js"></script>
 <script src="vendor/chart.umd.js"></script>
+<script src="ajustes.js"></script>
 <script src="sync.js"></script>
 <script src="app.js"></script>
 </body>

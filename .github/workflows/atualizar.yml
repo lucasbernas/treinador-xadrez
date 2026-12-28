@@ -34,6 +34,7 @@ jobs:
 
       - name: Buscar partidas novas e analisar
         env:
+          TZ: America/Sao_Paulo
           CHESS_USUARIO: ${{ vars.CHESS_USUARIO || 'TankeKnight' }}
         run: python -m treinador atualizar
 
