@@ -71,8 +71,10 @@ async function guardarAudios(){
       b.textContent = `Guardando ${i + 1} de ${falta.length}…`;
       await c.add(new Request(a.arq, {cache: 'reload'}));
     }
+    // A lista vai junto: sem ela, os áudios guardados não apareceriam sem internet.
+    await c.put('data/audio.json', new Response(JSON.stringify(D.audio), {headers: {'Content-Type': 'application/json'}}));
     // Só depois de baixar tudo, apaga os que saíram da lista (o resumo de ontem).
-    const vale = new Set(D.audio.map(a => new URL(a.arq, location.href).href));
+    const vale = new Set(['data/audio.json', ...D.audio.map(a => a.arq)].map(u => new URL(u, location.href).href));
     for (const r of await c.keys()) if (!vale.has(r.url)) await c.delete(r);
     $('ouv-erro').textContent = '';
   } catch(e){ $('ouv-erro').textContent = 'Não deu para guardar tudo. Tente de novo com internet.'; }

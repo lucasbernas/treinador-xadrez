@@ -1,5 +1,5 @@
 // Mude o número da versão sempre que alterar os arquivos do app, senão os aparelhos ficam com a versão antiga.
-const CACHE = 'treinador-v8';
+const CACHE = 'treinador-v9';
 const SHELL = ['./', 'index.html', 'app.js', 'sync.js', 'ajustes.js', 'varredura.js', 'aberturas-dados.js', 'aberturas.js', 'tela.js', 'revisao.js', 'relampago.js', 'ouvir.js', 'manifest.json', 'icon-192.png',
   'vendor/chess.js', 'vendor/pecas.js',
   'vendor/chart.umd.js',
