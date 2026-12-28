@@ -37,7 +37,7 @@ async function init(){
   iniciarArrasto(); iniciarAjustes(); iniciarVarredura(); iniciarAberturas();
   $('b-dica').onclick = () => fb('', varrendo ? 'Vá peça por peça, do rei aos peões. Peão também captura, na diagonal.' : DICAS[atual?.categoria] || '');
   $('b-exp').onclick = exportar; $('b-imp').onclick = () => $('f-imp').click(); $('f-imp').onchange = importar;
-  iniciarSync();
+  iniciarTela(); iniciarSync();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 

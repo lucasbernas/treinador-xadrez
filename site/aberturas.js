@@ -60,10 +60,12 @@ function abLista(){
 }
 
 /* ---------- Uma linha ---------- */
-function abAbrir(id, memoria = !!prog[id]){
+function abAbrir(id, memoria = !!prog[id], volta = null){
   const l = abTodas().find(x => x.id === id);
   ab = {l, memoria, i: 0, erros: 0, errosLance: 0, fim: false};
-  atual = {id}; jogo = new Chess(); sel = null; resolvido = false; virado = l.abertura.cor === 'b';
+  atual = {id}; jogo = new Chess();
+  if (volta){ ab.i = Math.min(volta.i, l.lances.length); ab.erros = volta.erros; l.lances.slice(0, ab.i).forEach(x => jogo.move(x.san)); }
+  sel = null; resolvido = false; virado = l.abertura.cor === 'b';
   $('ab-lista').classList.add('hidden'); $('ab-mesa').classList.remove('hidden');
   $('ab-modo').textContent = memoria ? 'De memória' : 'Aprendendo: siga a seta';
   // De memória, o nome da linha entregaria a resposta do adversário.
@@ -102,7 +104,7 @@ async function abContinuar(antes){
   if (ab.i >= ab.l.lances.length) return abFim(html);
   ab.errosLance = 0; abTela();
   if (!ab.memoria){ html += abFala('Jogue ', ab.l.lances[ab.i]); abSeta(); }
-  abFb('', html || '<p>Faça o seu primeiro lance.</p>');
+  abFb('', html || `<p>${ab.i > 1 ? 'Sua vez: continue a linha.' : 'Faça o seu primeiro lance.'}</p>`);
 }
 
 async function abTentar(de, para, mv, solto){

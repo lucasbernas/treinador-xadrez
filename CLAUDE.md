@@ -34,7 +34,7 @@ Também por partida: roque até o lance 12, derrota por tempo, erros de abertura
 7. Rocar até o lance 10 e abrir casa de fuga para o rei.
 8. Perdeu 2 seguidas, parar por hoje.
 
-Perfil completo e histórico: `docs/perfil.md`.
+Perfil completo e histórico: `docs/perfil.md`. Situação atual e como continuar em outro PC: `HANDOFF.md`.
 
 ## Ao explicar uma partida
 - Escolha os 2 a 4 momentos decisivos (use `data/cache/<id>.json`, que já tem os erros classificados).

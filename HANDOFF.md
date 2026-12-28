@@ -1,0 +1,66 @@
+# Handoff: Treinador de xadrez
+
+Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs/perfil.md` (perfil do Lucas).
+
+**Para retomar no Claude Code:** abra esta pasta e diga "leia o HANDOFF.md e continue".
+
+## Onde está
+- App no ar: https://lucasbernas.github.io/treinador-xadrez/
+- Repositório (público): https://github.com/lucasbernas/treinador-xadrez, branch `main`
+- O GitHub Actions analisa as partidas novas e publica todo dia às 06:17, e também a cada push.
+
+## Situação agora
+- **No ar (v6):** problemas com repetição espaçada, varredura de capturas e xeques, sequência de dias, 6 tabuleiros, sons, arrastar peças, uso offline, sincronização por Gist treino de aberturas (66 linhas, 6 blocos) e volta de onde parou ao ser minimizado.
+- **Pendente:** nada. Falta só o Lucas confirmar no celular que o app volta de onde parou.
+
+## Continuar no PC de casa
+1. Espere o Google Drive terminar de sincronizar. **Não trabalhe nos dois PCs ao mesmo tempo:** a pasta `.git` está dentro do Drive e pode se corromper. Se isso acontecer, clone o repositório em uma pasta nova, fora do Drive.
+2. Instale o que faltar: Python 3.10+, Git, Node (só para os testes) e o Stockfish (`winget install Stockfish.Stockfish`).
+3. Defina `STOCKFISH_PATH` com o caminho completo do `.exe` do Stockfish. Essa variável não vem com a pasta.
+4. Nesta pasta:
+   ```powershell
+   pip install -r requirements.txt
+   git pull
+   python -m treinador servir
+   ```
+   O app abre em http://localhost:8000.
+5. Para publicar, faça login no GitHub nesse PC (o Git abre o navegador no primeiro push).
+6. Para ver seu progresso no navegador novo: Ajustes > Progresso em todos os aparelhos > cole uma chave do GitHub só com a permissão "gist". A chave nunca deve ir para esta pasta.
+
+## Como publicar uma mudança
+1. Aumente a versão em `site/sw.js` (`treinador-vN`) e inclua arquivos novos na lista `SHELL`. Sem isso, os aparelhos ficam na versão antiga.
+2. Rode os testes:
+   ```powershell
+   node tests/testar_sync.js
+   node tests/testar_varredura.js
+   node tests/testar_aberturas.js
+   python tests/conferir_aberturas.py --motor
+   ```
+   O último leva cerca de 1 minuto e só é necessário se as linhas de abertura mudaram.
+3. `git commit`, `git pull --rebase` (o robô do GitHub também faz commits) e `git push`. O site atualiza em poucos minutos.
+
+## Mapa do app (`site/`)
+| Arquivo | O que faz |
+|---|---|
+| `app.js` | núcleo: problemas, tabuleiro, arrastar, evolução, partidas |
+| `aberturas.js` / `aberturas-dados.js` | treino de aberturas / as linhas e explicações |
+| `varredura.js` | marcar capturas e xeques; sequência de dias |
+| `tela.js` | salva e restaura onde ele parou (vale por 12 horas) |
+| `ajustes.js` | tabuleiros e sons |
+| `sync.js` | sincronização por Gist secreto |
+| `sw.js` | uso offline e versão |
+
+## Decisões já tomadas
+- Sem etapa de build: HTML e JS puros.
+- O progresso das aberturas fica junto com o dos problemas, com ids `ab:`, para sincronizar sem mudar o formato.
+- Aberturas baseadas no GM Krikor. A defesa contra 1.e4 é 1...e5 com Petroff, e não a Francesa que ele recomenda, porque é o que o Lucas já joga.
+- Artigos pessoais vão em `docs/artigos/`, que não é publicada.
+
+## Cuidados
+- O usuário do Chess.com é TankeKnight (antes lucasbernas).
+- Rodar `atualizar` com `--pgn tests/exemplo` nesta pasta conta 12 partidas em dobro, porque os ids da API mudaram. Se fizer isso para testar, não publique os dados gerados.
+- O disco do Drive é lento: comandos do git podem demorar.
+
+## Ideias para depois (nada combinado)
+- Avisar na aba Aberturas quando ele sair do repertório em uma partida real.
+- Mostrar em Evolução o aproveitamento por abertura.
