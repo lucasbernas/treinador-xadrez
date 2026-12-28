@@ -10,6 +10,12 @@ Projeto pessoal de treino de xadrez. O usuário é **TankeKnight** (antes lucasb
 - `site/` é o app mobile (PWA, HTML/JS puro, sem build). As bibliotecas ficam em `site/vendor/`.
 - `.github/workflows/atualizar.yml` roda tudo todo dia e publica no GitHub Pages.
 
+## Aberturas
+- Repertório em `site/aberturas-dados.js`, baseado nos artigos e vídeos do GM Krikor: de brancas, Abertura do Bispo, Escocesa, Siciliana Fechada e linhas contra Caro-Kann, Francesa e outras (estas conferidas no Stockfish, não vêm todas dele); de pretas, Petroff e 1...e5 contra 1.e4; ...d5, ...e6 e ...a6 contra 1.d4. O que não vem dele está marcado como "Extra".
+- O treino fica em `site/aberturas.js`; o progresso usa ids `ab:` dentro do mesmo progresso sincronizado.
+- Depois de mudar uma linha, rode `python tests/conferir_aberturas.py --motor` e `node tests/testar_aberturas.js`.
+- Ao mudar qualquer arquivo do app, aumente a versão em `site/sw.js`.
+
 ## Categorias de erro (o coração do projeto)
 Definidas em `treinador/analisar.py`:
 - `captura_perdida`: o melhor lance capturava ou dava xeque e ele não viu. **É o erro nº 1 dele.**

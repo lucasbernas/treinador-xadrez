@@ -34,7 +34,7 @@ async function init(){
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => aba(b.dataset.tab));
   $('b-prox').onclick = () => { if (atual && !resolvido && !tocando) pulados.add(atual.id); proximo(); };
   $('b-ver').onclick = () => varrendo ? terminarVarredura() : verSolucao(); $('b-mais').onclick = treinarMais;
-  iniciarArrasto(); iniciarAjustes(); iniciarVarredura();
+  iniciarArrasto(); iniciarAjustes(); iniciarVarredura(); iniciarAberturas();
   $('b-dica').onclick = () => fb('', varrendo ? 'Vá peça por peça, do rei aos peões. Peão também captura, na diagonal.' : DICAS[atual?.categoria] || '');
   $('b-exp').onclick = exportar; $('b-imp').onclick = () => $('f-imp').click(); $('f-imp').onchange = importar;
   iniciarSync();
@@ -48,10 +48,12 @@ function recentesPrimeiro(ps){
   return [...grupos.values()].reverse().flat();
 }
 
-function aba(t){
+async function aba(t){
+  if (tocando && (abLigada || t === 'aberturas')) await abEsperar();
   document.querySelectorAll('nav button').forEach(b => { b.classList.toggle('on', b.dataset.tab === t); b.setAttribute('aria-current', b.dataset.tab === t ? 'page' : 'false'); });
   scrollTo(0, 0);
-  ['treinar','evolucao','partidas'].forEach(s => $(s).classList.toggle('hidden', s !== t));
+  ['treinar','aberturas','evolucao','partidas'].forEach(s => $(s).classList.toggle('hidden', s !== t));
+  if (t === 'aberturas') abEntrar(); else abSair();
 }
 
 /* ---------- Treino com repetição espaçada ---------- */
@@ -73,8 +75,10 @@ function extraHoje(){
   try { const x = JSON.parse(localStorage.getItem(CHAVE_EXTRA)); return x && x.dia === hoje() ? x.n : 0; } catch(e){ return 0; }
 }
 const novosDoFiltro = () => D.problemas.filter(p => !prog[p.id] && (filtro === 'todos' || p.categoria === filtro)).length;
+// O progresso das aberturas fica junto (para sincronizar), mas não entra na conta dos problemas.
+const progProblemas = () => Object.entries(prog).filter(([id]) => !id.startsWith(AB_PREFIXO)).map(([, p]) => p);
 function treinarMais(){
-  const vistos = Object.values(prog).filter(x => x.inicio === hoje()).length;
+  const vistos = progProblemas().filter(x => x.inicio === hoje()).length;
   const n = Math.max(vistos - NOVOS_POR_DIA, 0) + NOVOS_POR_DIA;
   try { localStorage.setItem(CHAVE_EXTRA, JSON.stringify({dia: hoje(), n})); } catch(e){}
   proximo();
@@ -85,14 +89,14 @@ function fila(){
   const doFiltro = D.problemas.filter(p => filtro === 'todos' || p.categoria === filtro);
   const revisar = doFiltro.filter(p => prog[p.id] && prog[p.id].prox <= h)
     .sort((a,b) => prog[a.id].caixa - prog[b.id].caixa);
-  const vistosHoje = Object.values(prog).filter(x => x.inicio === h).length;
+  const vistosHoje = progProblemas().filter(x => x.inicio === h).length;
   const novos = doFiltro.filter(p => !prog[p.id]).slice(0, Math.max(0, NOVOS_POR_DIA + extraHoje() - vistosHoje));
   const f = revisar.concat(novos);
   return f.filter(p => !pulados.has(p.id)).concat(f.filter(p => pulados.has(p.id)));
 }
 
 function mostrarDia(){
-  const falta = fila().length, feitos = Object.values(prog).filter(x => x.t && diaLocal(new Date(x.t)) === hoje()).length;
+  const falta = fila().length, feitos = progProblemas().filter(x => x.t && diaLocal(new Date(x.t)) === hoje()).length;
   $('pz-fila').textContent = falta ? `${falta} para hoje` : 'Em dia';
   $('pz-feitos').textContent = feitos === 1 ? '1 feito' : `${feitos} feitos`;
   mostrarSequencia();
@@ -107,7 +111,7 @@ function botoes(){
 }
 
 function proximo(){
-  if (tocando) return;
+  if (tocando || abLigada) return;
   const f = fila();
   mostrarDia();
   $('card-pz').classList.toggle('vazio', !f.length);
@@ -273,7 +277,7 @@ async function tocarContinuacao(){
   jogo = new Chess(atual.fen); desenhar();
   await espera(350);
   const lances = lancesDaLinha(atual.linha);
-  for (let i = 0; i < lances.length; i++){
+  for (let i = 0; i < lances.length && !abParar; i++){
     const m = await animarLance(lances[i], null, 420);
     if (!m) break;
     $('pz-passo').textContent = `${i+1}/${lances.length}: ${m.san}`;
@@ -288,6 +292,7 @@ function botaoContinuacao(){
 }
 
 async function tentar(de, para, mv, solto = false){
+  if (abLigada) return abTentar(de, para, mv, solto);
   if (varrendo){ marcarAchado(mv); return; }
   const uci = de + para + (mv.promotion ? 'q' : '');
   const ok = atual.aceitos.some(a => a.slice(0,4) === uci.slice(0,4));
@@ -335,6 +340,7 @@ function registrar(acertou){
 
 // Chegou progresso de outro aparelho: atualiza a fila sem atrapalhar um problema em andamento.
 function progressoRecebido(){
+  if (abLigada){ if (!ab) abLista(); return; }
   const f = fila(), parado = !atual || (!resolvido && !tentativas && !sel && !achados.size);
   if (parado && !tocando && f[0] !== atual) proximo();
   else mostrarDia();
