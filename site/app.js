@@ -29,6 +29,7 @@ async function init(){
   const ld = n => fetch('data/'+n+'.json', {cache:'no-cache'}).then(r => r.json());
   [D.resumo, D.problemas, D.partidas] = await Promise.all([ld('resumo'), ld('problemas'), ld('partidas')]);
   D.problemas = recentesPrimeiro(D.problemas);
+  D.audio = await ld('audio').catch(() => []);  // sem áudio, o resto do app funciona igual
   $('sub').textContent = `${D.resumo.usuario} · ${D.resumo.total_partidas} partidas · ${D.resumo.atualizado.replace(/^\d+-(\d+)-(\d+)/, '$2/$1')}`;
   montarFiltros(); proximo(); montarEvolucao(); montarPartidas();
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => aba(b.dataset.tab));
@@ -37,7 +38,8 @@ async function init(){
   iniciarArrasto(); iniciarAjustes(); iniciarVarredura(); iniciarAberturas();
   $('b-dica').onclick = () => fb('', varrendo ? 'Vá peça por peça, do rei aos peões. Peão também captura, na diagonal.' : DICAS[atual?.categoria] || '');
   $('b-exp').onclick = exportar; $('b-imp').onclick = () => $('f-imp').click(); $('f-imp').onchange = importar;
-  iniciarTela(); iniciarSync();
+  $('b-sairrev').onclick = sairRevisao;
+  montarOuvir(); cobrarAberturas(); modoTela(); iniciarTela(); iniciarSync();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 
@@ -49,11 +51,13 @@ function recentesPrimeiro(ps){
 }
 
 async function aba(t){
-  if (tocando && (abLigada || t === 'aberturas')) await abEsperar();
+  if (tocando && (abLigada || relamp || t === 'aberturas')) await abEsperar();
+  if (relamp && t !== 'treinar') relSair();
   document.querySelectorAll('nav button').forEach(b => { b.classList.toggle('on', b.dataset.tab === t); b.setAttribute('aria-current', b.dataset.tab === t ? 'page' : 'false'); });
   scrollTo(0, 0);
-  ['treinar','aberturas','evolucao','partidas'].forEach(s => $(s).classList.toggle('hidden', s !== t));
+  ['treinar','aberturas','evolucao','partidas','ouvir'].forEach(s => $(s).classList.toggle('hidden', s !== t));
   if (t === 'aberturas') abEntrar(); else abSair();
+  if (t === 'evolucao') graficos.forEach(g => g.resize());  // foram desenhados com a aba escondida
 }
 
 /* ---------- Treino com repetição espaçada ---------- */
@@ -76,7 +80,7 @@ function extraHoje(){
 }
 const novosDoFiltro = () => D.problemas.filter(p => !prog[p.id] && (filtro === 'todos' || p.categoria === filtro)).length;
 // O progresso das aberturas fica junto (para sincronizar), mas não entra na conta dos problemas.
-const progProblemas = () => Object.entries(prog).filter(([id]) => !id.startsWith(AB_PREFIXO)).map(([, p]) => p);
+const progProblemas = () => Object.entries(prog).filter(([id]) => !id.startsWith(AB_PREFIXO) && id !== REL_ID).map(([, p]) => p);
 function treinarMais(){
   const vistos = progProblemas().filter(x => x.inicio === hoje()).length;
   const n = Math.max(vistos - NOVOS_POR_DIA, 0) + NOVOS_POR_DIA;
@@ -85,6 +89,7 @@ function treinarMais(){
 }
 
 function fila(){
+  if (revisao) return filaRevisao();
   const h = hoje();
   const doFiltro = D.problemas.filter(p => filtro === 'todos' || p.categoria === filtro);
   const revisar = doFiltro.filter(p => prog[p.id] && prog[p.id].prox <= h)
@@ -96,6 +101,13 @@ function fila(){
 }
 
 function mostrarDia(){
+  if (relamp){ mostrarSequencia(); return; }
+  if (revisao){
+    const n = revisao.feitos.length, tot = revisao.ids.length;
+    $('pz-fila').textContent = `Momento ${Math.min(n + (resolvido ? 0 : 1), tot)} de ${tot}`;
+    $('pz-feitos').textContent = plural(revisao.certos.length, 'certo', 'certos');
+    $('pz-barra').style.width = `${100 * n / tot}%`; mostrarSequencia(); return;
+  }
   const falta = fila().length, feitos = progProblemas().filter(x => x.t && diaLocal(new Date(x.t)) === hoje()).length;
   $('pz-fila').textContent = falta ? `${falta} para hoje` : 'Em dia';
   $('pz-feitos').textContent = feitos === 1 ? '1 feito' : `${feitos} feitos`;
@@ -111,12 +123,15 @@ function botoes(){
 }
 
 function proximo(){
-  if (tocando || abLigada) return;
+  if (tocando || abLigada || relamp) return;
+  resolvido = false;
   const f = fila();
   mostrarDia();
   $('card-pz').classList.toggle('vazio', !f.length);
+  mostrarConvite();
   if (!f.length){
     atual = null; sel = null; resolvido = false; $('tab').innerHTML = ''; $('pz-cat').textContent = '';
+    if (revisao) return fimRevisao();
     const n = novosDoFiltro();
     $('pz-titulo').textContent = 'Tudo em dia por hoje!';
     $('pz-fb').innerHTML = `<p class="muted">${n ? `Se quiser continuar, ainda há ${n} problemas novos aqui.` : 'Você já viu todos os problemas desta categoria. Eles voltam nos dias de revisão.'}</p>`;
@@ -130,6 +145,7 @@ function abrirProblema(p){
   virado = jogo.turn() === 'b';
   $('pz-cat').innerHTML = `<span style="color:${CORES[atual.categoria]}">●</span> ${esc(D.resumo.categorias[atual.categoria])}`;
   $('pz-titulo').textContent = `Você joga de ${virado ? 'pretas' : 'brancas'}. Ache o melhor lance.`;
+  if (revisao){ const g = partidaDe(p.id), e = g?.erros[+p.id.slice(p.id.lastIndexOf('-') + 1)]; if (e) $('pz-titulo').textContent = `Lance ${e.lance}, você de ${virado ? 'pretas' : 'brancas'}. O que era melhor?`; }
   comecarVarredura();
   $('pz-fb').innerHTML = '';
   desenhar(); botoes();
@@ -293,6 +309,7 @@ function botaoContinuacao(){
 
 async function tentar(de, para, mv, solto = false){
   if (abLigada) return abTentar(de, para, mv, solto);
+  if (relamp) return relTentar(de, para, mv, solto);
   if (varrendo){ marcarAchado(mv); return; }
   const uci = de + para + (mv.promotion ? 'q' : '');
   const ok = atual.aceitos.some(a => a.slice(0,4) === uci.slice(0,4));
@@ -329,9 +346,12 @@ async function verSolucao(){
 
 function registrar(acertou){
   const p = prog[atual.id] || {caixa: 0, acertos: 0, erros: 0, inicio: hoje()};
-  if (acertou){ p.caixa = Math.min(p.caixa + 1, INTERVALOS.length - 1); p.acertos++; }
+  // Repetir antes da hora e acertar não adianta a revisão.
+  const adiantado = acertou && p.prox > hoje();
+  if (acertou){ if (!adiantado) p.caixa = Math.min(p.caixa + 1, INTERVALOS.length - 1); p.acertos++; }
   else { p.caixa = 1; p.erros++; }
-  p.prox = somaDias(INTERVALOS[p.caixa]);
+  if (!adiantado) p.prox = somaDias(INTERVALOS[p.caixa]);
+  if (revisao && !abLigada){ revisao.feitos.push(atual.id); if (acertou) revisao.certos.push(atual.id); }
   p.t = Date.now();
   if (!(p.d || []).includes(hoje())) p.d = [...(p.d || []), hoje()].slice(-12);  // dias em que foi respondido
   prog[atual.id] = p; salvarProg(); agendarSync();
@@ -340,6 +360,8 @@ function registrar(acertou){
 
 // Chegou progresso de outro aparelho: atualiza a fila sem atrapalhar um problema em andamento.
 function progressoRecebido(){
+  cobrarAberturas();
+  if (relamp) return;
   if (abLigada){ if (!ab) abLista(); return; }
   const f = fila(), parado = !atual || (!resolvido && !tentativas && !sel && !achados.size);
   if (parado && !tocando && f[0] !== atual) proximo();
@@ -365,6 +387,7 @@ function importar(ev){
 }
 
 /* ---------- Evolução ---------- */
+const graficos = [];
 function montarEvolucao(){
   const r = D.resumo, n = Math.max(r.total_partidas, 1);
   const pp = c => (r.raio_x.find(x => x.categoria === c)?.por_partida ?? 0).toFixed(1);
@@ -384,12 +407,12 @@ function montarEvolucao(){
   const serie = c => ev.map(e => +(e[c] / Math.max(e.partidas,1)).toFixed(2));
   const cor = getComputedStyle(document.body).color;
   Chart.defaults.color = cor; Chart.defaults.font.size = 11;
-  new Chart($('c-evo'), {type:'line', data:{labels:lab, datasets:[
+  graficos[graficos.length] = new Chart($('c-evo'), {type:'line', data:{labels:lab, datasets:[
     {label:'Capturas suas perdidas', data:serie('captura_perdida'), borderColor:CORES.captura_perdida, backgroundColor:CORES.captura_perdida, tension:.3},
     {label:'Ameaças dele perdidas', data:serie('ameaca_perdida'), borderColor:CORES.ameaca_perdida, backgroundColor:CORES.ameaca_perdida, tension:.3},
     {label:'Mates (a favor/contra)', data:ev.map(e => +((e.mate_perdido+e.mate_sofrido)/Math.max(e.partidas,1)).toFixed(2)), borderColor:CORES.mate_perdido, backgroundColor:CORES.mate_perdido, tension:.3}
   ]}, options:{plugins:{legend:{position:'bottom', labels:{boxWidth:10}}}, scales:{y:{beginAtZero:true}}}});
-  new Chart($('c-rat'), {type:'line', data:{labels:r.rating.map(x => x.data.slice(5).split('-').reverse().join('/')),
+  graficos[graficos.length] = new Chart($('c-rat'), {type:'line', data:{labels:r.rating.map(x => x.data.slice(5).split('-').reverse().join('/')),
     datasets:[{label:'Rating', data:r.rating.map(x => x.rating), borderColor:'#5b8c3e', backgroundColor:'#5b8c3e', tension:.25, pointRadius:2}]},
     options:{plugins:{legend:{display:false}}}});
 }
@@ -401,8 +424,12 @@ function montarPartidas(){
     <div class="g">
       <div class="row"><span class="res ${p.resultado}">${p.resultado}</span><b class="grow" style="font-weight:500">vs ${esc(p.adversario)}</b><span class="muted">${p.data.slice(5).split('-').reverse().join('/')}</span></div>
       <div class="muted">${p.cor} · ${p.lances} lances · ${p.erros.length} erros${p.rocou_ate_12 ? '' : ' · sem roque'}${p.link ? ` · <a href="${p.link}" target="_blank" rel="noopener">abrir</a>` : ''}</div>
+      ${(a => a ? `<p class="ab-aviso">${a.html}</p>` : '')(avisoAbertura(p))}
       ${p.erros.filter(e => e.grave).slice(0,3).map(e => `<div style="font-size:13px;margin-top:6px"><span style="color:${CORES[e.categoria]}">●</span> Lance ${e.lance} (${NOME[e.categoria]}): ${esc(e.explicacao)}</div>`).join('')}
+      ${momentos(p).length ? `<button class="rever" data-rever="${p.id}">Rever no tabuleiro</button>` : ''}
     </div>`).join('');
+  $('lista').querySelectorAll('[data-rever]').forEach(b => b.onclick = () => reverPartida(b.dataset.rever));
+  ligarLinhas($('lista'));
 }
 
 init().catch(e => { $('sub').textContent = 'Erro ao carregar os dados. Rode: python -m treinador atualizar'; console.error(e); });

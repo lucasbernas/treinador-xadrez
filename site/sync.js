@@ -26,7 +26,9 @@ function mesclar(para, de){
   let n = 0;
   for (const [id, p] of Object.entries(de || {})){
     if (!progValido(p)) continue;
-    if (!Object.hasOwn(para, id) || maisNovo(para[id], p)){ para[id] = p; n++; }
+    const r = Math.max(para[id]?.recorde || 0, p.recorde || 0);  // o recorde do relâmpago nunca diminui
+    if (!Object.hasOwn(para, id) || maisNovo(para[id], p)){ para[id] = r ? {...p, recorde: r} : p; n++; }
+    else if (r > (para[id].recorde || 0)){ para[id].recorde = r; n++; }
   }
   return n;
 }

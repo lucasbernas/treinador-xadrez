@@ -6,6 +6,7 @@ Projeto pessoal de treino de xadrez. O usuário é **TankeKnight** (antes lucasb
 - `python -m treinador atualizar`: baixa as partidas pela API pública do Chess.com, analisa as novas com o Stockfish (cache em `data/cache/`) e gera `site/data/*.json`.
 - `python -m treinador atualizar --offline --pgn tests/exemplo`: roda sem internet, com as 12 partidas de exemplo.
 - `python -m treinador raio-x`: mostra o raio-X no terminal.
+- `python -m treinador audio`: gera os áudios da aba Ouvir (voz `edge-tts`): aulas, regras e resumo da última partida.
 - `python -m treinador servir`: abre o app em http://localhost:8000.
 - `site/` é o app mobile (PWA, HTML/JS puro, sem build). As bibliotecas ficam em `site/vendor/`.
 - `.github/workflows/atualizar.yml` roda tudo todo dia e publica no GitHub Pages.
@@ -15,6 +16,11 @@ Projeto pessoal de treino de xadrez. O usuário é **TankeKnight** (antes lucasb
 - O treino fica em `site/aberturas.js`; o progresso usa ids `ab:` dentro do mesmo progresso sincronizado.
 - Depois de mudar uma linha, rode `python tests/conferir_aberturas.py --motor` e `node tests/testar_aberturas.js`.
 - Ao mudar qualquer arquivo do app, aumente a versão em `site/sw.js`.
+
+## Áudios (aba Ouvir)
+- Os textos ficam em `treinador/aulas/*.txt` (1ª linha título, 2ª subtítulo, depois o texto). São para ouvir dirigindo: explique ideias, não dite lances nem posições. Se uma ideia do repertório mudar, mude a aula também.
+- O resumo da última partida sai de `treinador/audio.py` e é refeito a cada publicação (não vai para o git). O texto enviado à voz não leva nomes de jogadores.
+- Depois de mexer: `python tests/testar_audio.py` e `python -m treinador audio`.
 
 ## Categorias de erro (o coração do projeto)
 Definidas em `treinador/analisar.py`:

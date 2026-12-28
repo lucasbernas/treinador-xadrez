@@ -1,0 +1,28 @@
+Contra o peão da dama
+De pretas, quando ele começa com o peão da dama
+
+Ele começou com o peão da dama. O jogo costuma ser mais lento do que contra o peão do rei, e isso é bom para você: dá tempo de montar uma posição sólida e só depois atacar.
+
+A sua montagem tem três peças. O peão da dama no centro, duas casas. O peão do rei apoiando, uma casa. E o cavalo do rei desenvolvido, controlando o centro. Quase sempre você chega a essa estrutura, não importa o que ele faça.
+
+Essa montagem tem um problema conhecido: o bispo da dama. Ele fica preso atrás do peão do rei. A boa notícia é que o seu repertório tem uma solução pronta para isso.
+
+Veja o caso principal, o Gambito da Dama. Ele avança também o peão do bispo da dama e ataca o seu centro. Você sustenta com o peão do rei e desenvolve o cavalo. Então vem o lance especial: o peão da torre da dama, uma casa só. Parece um lance perdido, mas não é. Ele prepara uma sequência.
+
+A sequência é assim. Na hora certa, você captura o peão que ele ofereceu. Ele retoma com o bispo. Você avança o peão do cavalo da dama, apoiado pelo peão da torre, e ataca esse bispo. Ele recua, e o seu bispo da dama ganha a diagonal longa inteira. Aquele bispo problemático virou a sua melhor peça.
+
+E qual é a hora certa de capturar? O melhor momento é logo depois que ele move o bispo do rei, ou quando ele fecha o próprio bispo da dama com o peão do rei. Se ele leva o bispo da dama para cravar o seu cavalo, também dá para tomar, mas o jogo fica mais agudo. Treine essa linha no aplicativo antes de arriscar.
+
+Se ele tentar impedir o plano avançando o peão da torre da dama, não insista. Coloque o bispo na mesma diagonal, avançando o peão do cavalo só uma casa. E repare que ele deixou um buraco: uma casa ao lado daquele peão que nenhum peão dele consegue mais proteger. O seu outro bispo adora essa casa.
+
+Se ele trocar os peões no centro, retome com o peão do rei. O seu bispo da dama fica livre na hora, sem precisar de truque.
+
+Depois de tudo isso, falta a ruptura, e ela vale para quase todas as linhas: avance o peão do bispo da dama duas casas e ataque o centro dele. Sem essa ruptura, você fica sólido, mas passivo. Com ela, as suas peças ganham vida.
+
+Agora, o Londres, que é muito comum no seu nível. Ele traz o bispo da dama cedo e monta uma pirâmide de peões. A montagem é a mesma: centro, cavalo, peão do rei. O detalhe é oferecer a troca do bispo. Coloque o seu bispo do rei de frente para o bispo dele. Aquele é o bispo bom dele. Depois, roque e ruptura com o peão do bispo da dama.
+
+Um cuidado importante: não mexa no peão da frente do seu bispo do rei para expulsar as peças dele. Esse lance abre a diagonal do seu rei e tira a melhor casa do seu cavalo. Desenvolva em vez de empurrar.
+
+Resumindo. Monte o centro, apoie com o peão do rei, traga o cavalo. Contra o gambito, prepare com o peão da torre, capture, avance o peão do cavalo e coloque o bispo na diagonal longa. Faça o roque. E procure sempre a ruptura com o peão do bispo da dama.
+
+Na próxima partida, uma pergunta vai ajudar: o meu bispo da dama já tem futuro? Se a resposta for não, esse é o próximo problema para resolver.

@@ -46,6 +46,11 @@ jobs:
           git diff --cached --quiet || git commit -m "Atualiza análises [skip ci]"
           git push
 
+      - name: Gerar os áudios (fora do git, para o repositório não crescer todo dia)
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python -m treinador audio
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

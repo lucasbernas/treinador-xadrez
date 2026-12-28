@@ -169,18 +169,28 @@ def analisar_todas(partidas, usuario=config.USUARIO, forcar=False):
     config.PASTA_CACHE.mkdir(parents=True, exist_ok=True)
     resultados = []
     engine = None
+
+    def guardar(r, jogo):
+        # Vêm do PGN, então valem também para análises antigas em cache.
+        b, r["inicio"] = jogo.board(), []
+        for mv in list(jogo.mainline_moves())[:20]:
+            r["inicio"].append(b.san(mv))
+            b.push(mv)
+        r["hora"] = jogo.headers.get("UTCTime", "")
+        resultados.append(r)
+
     try:
         for gid, jogo in partidas:
             arq = config.PASTA_CACHE / f"{gid}.json"
             if arq.exists() and not forcar:
-                resultados.append(json.loads(arq.read_text(encoding="utf-8")))
+                guardar(json.loads(arq.read_text(encoding="utf-8")), jogo)
                 continue
             if engine is None:
                 engine = chess.engine.SimpleEngine.popen_uci(config.stockfish_path())
             print(f"  analisando {gid} ...", flush=True)
             r = analisar_partida(gid, jogo, engine, usuario)
             arq.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
-            resultados.append(r)
+            guardar(r, jogo)
     finally:
         if engine:
             engine.quit()

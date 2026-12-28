@@ -5,3 +5,7 @@ __pycache__/
 
 # Artigos pessoais: o repositório é público, não publicar
 docs/artigos/
+
+# Resumo falado da última partida: gerado a cada publicação
+site/audio/partida-*.mp3
+site/data/audio.json

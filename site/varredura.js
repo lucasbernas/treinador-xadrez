@@ -53,18 +53,21 @@ function terminarVarredura(){
   som(faltou.length ? 'erro' : 'certo');
   botoes();
 }
+function mostrarModo(){
+  const m = relamp ? 'relampago' : modoVarrer ? 'varrer' : 'direto';
+  document.querySelectorAll('#modo button').forEach(b => { const on = b.dataset.modo === m; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+}
 function iniciarVarredura(){
-  const mostrar = () => document.querySelectorAll('#modo button').forEach(b => {
-    const on = (b.dataset.modo === 'varrer') === modoVarrer; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
-  });
   document.querySelectorAll('#modo button').forEach(b => b.onclick = () => {
     if (tocando) return;
+    if (b.dataset.modo === 'relampago'){ if (!relamp) relAbrir(); return; }
     modoVarrer = b.dataset.modo === 'varrer';
     try { localStorage.setItem(CHAVE_VARRER, modoVarrer ? '1' : '0'); } catch(e){}
-    mostrar();
+    if (relamp) return relSair();
+    mostrarModo();
     if (atual && !resolvido) abrirProblema(atual);
   });
-  mostrar();
+  mostrarModo();
 }
 
 /* ---------- Sequência de dias treinados ---------- */
@@ -73,7 +76,7 @@ function diasTreinados(){
   const s = new Set();
   for (const p of Object.values(prog)){
     if (p.inicio) s.add(p.inicio);
-    if (p.t) s.add(diaLocal(new Date(p.t)));
+    if (p.t && !p.d) s.add(diaLocal(new Date(p.t)));
     (p.d || []).forEach(x => s.add(x));
   }
   return s;

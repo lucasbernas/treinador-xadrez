@@ -3,11 +3,11 @@ const CHAVE_TELA = 'treinador-tela-v1';
 const TELA_VALE = 12 * 3600 * 1000;  // depois disso, começa do início
 
 function salvarTela(){
-  const p = abLigada ? abGuardado : {atual, tentativas, resolvido};
+  const p = relamp ? {} : abLigada ? abGuardado : {atual, tentativas, resolvido};
   const t = {
     em: Date.now(), aba: document.querySelector('nav button.on').dataset.tab, y: scrollY, filtro, pulados: [...pulados],
     problema: p.atual && !p.resolvido ? {id: p.atual.id, tentativas: p.tentativas, varrendo, achados: [...achados]} : null,
-    abertas: [...abAbertas],
+    abertas: [...abAbertas], revisao,
     // Linha de memória já terminada foi registrada: não pode voltar e contar de novo.
     linha: ab && !(ab.memoria && ab.fim) ? {id: ab.l.id, memoria: ab.memoria, i: ab.i, erros: ab.erros} : null
   };
@@ -19,6 +19,7 @@ function restaurarTela(){
   if (!t || !(Date.now() - t.em < TELA_VALE)) return;
   if (t.filtro !== filtro && D.problemas.some(p => p.categoria === t.filtro)){ filtro = t.filtro; montarFiltros(); }
   (t.pulados || []).forEach(id => pulados.add(id));
+  if (t.revisao?.ids?.every(problemaPorId)){ revisao = t.revisao; modoTela(); }
   proximo();
   const pz = t.problema, p = pz && fila().find(x => x.id === pz.id);  // já feito em outro aparelho: segue a fila
   if (p){

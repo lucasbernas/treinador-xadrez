@@ -10,8 +10,8 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 - O GitHub Actions analisa as partidas novas e publica todo dia às 06:17, e também a cada push.
 
 ## Situação agora
-- **No ar (v6):** problemas com repetição espaçada, varredura de capturas e xeques, sequência de dias, 6 tabuleiros, sons, arrastar peças, uso offline, sincronização por Gist treino de aberturas (66 linhas, 6 blocos) e volta de onde parou ao ser minimizado.
-- **Pendente:** nada. Falta só o Lucas confirmar no celular que o app volta de onde parou.
+- **No ar (v6 em diante):** problemas com repetição espaçada, varredura de capturas e xeques, sequência de dias, 6 tabuleiros, sons, arrastar peças, uso offline, sincronização por Gist treino de aberturas (66 linhas, 6 blocos) e volta de onde parou ao ser minimizado.
+- **v8:** aba Ouvir (6 aulas, 8 regras, resumo falado da última partida e podcasts), revisão da última partida, comparação das partidas com o repertório, captura relâmpago, destaque da próxima linha nova e layout próprio para computador. Rode `git status` para ver se ainda falta publicar.
 
 ## Continuar no PC de casa
 1. Espere o Google Drive terminar de sincronizar. **Não trabalhe nos dois PCs ao mesmo tempo:** a pasta `.git` está dentro do Drive e pode se corromper. Se isso acontecer, clone o repositório em uma pasta nova, fora do Drive.
@@ -34,6 +34,8 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
    node tests/testar_sync.js
    node tests/testar_varredura.js
    node tests/testar_aberturas.js
+   node tests/testar_revisao.js
+   python tests/testar_audio.py
    python tests/conferir_aberturas.py --motor
    ```
    O último leva cerca de 1 minuto e só é necessário se as linhas de abertura mudaram.
@@ -45,6 +47,9 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 | `app.js` | núcleo: problemas, tabuleiro, arrastar, evolução, partidas |
 | `aberturas.js` / `aberturas-dados.js` | treino de aberturas / as linhas e explicações |
 | `varredura.js` | marcar capturas e xeques; sequência de dias |
+| `revisao.js` | revisão da partida e comparação com o repertório |
+| `relampago.js` | captura relâmpago de 3 minutos (recorde em `x:relampago`) |
+| `ouvir.js` | aba Ouvir: áudios, guardar no aparelho e podcasts |
 | `tela.js` | salva e restaura onde ele parou (vale por 12 horas) |
 | `ajustes.js` | tabuleiros e sons |
 | `sync.js` | sincronização por Gist secreto |
@@ -62,5 +67,4 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 - O disco do Drive é lento: comandos do git podem demorar.
 
 ## Ideias para depois (nada combinado)
-- Avisar na aba Aberturas quando ele sair do repertório em uma partida real.
 - Mostrar em Evolução o aproveitamento por abertura.

@@ -24,7 +24,7 @@ def semana(data: str) -> str:
 
 
 def montar(partidas: list) -> dict:
-    partidas = sorted(partidas, key=lambda p: (p["data"], p["id"]))
+    partidas = sorted(partidas, key=lambda p: (p["data"], p.get("hora", ""), p["id"]))
     config.PASTA_SITE_DADOS.mkdir(parents=True, exist_ok=True)
 
     # Evolução semanal: erros por partida em cada categoria

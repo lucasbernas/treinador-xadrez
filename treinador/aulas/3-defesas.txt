@@ -1,0 +1,30 @@
+Contra Caro-Kann, Francesa e outras
+De brancas, quando ele não responde com o peão do rei
+
+Você abriu com o peão do rei, e ele não respondeu com o dele. Pode ser a Caro-Kann, a Francesa, a Escandinava ou alguma coisa que você nunca viu. Não precisa decorar tudo. Uma regra resolve quase todos os casos.
+
+A regra é: ocupe o centro com o peão da dama. Se ele deixou você colocar dois peões lado a lado no centro, coloque. Dois peões no centro tiram casas dos cavalos dele e dão caminho livre para as suas peças.
+
+Agora, os detalhes de cada defesa.
+
+Na Caro-Kann, ele mexe primeiro o peão do bispo da dama, uma casa só. Você coloca o segundo peão no centro. Ele então ataca com o peão da dama. E você avança o peão do rei, ganhando espaço. Esse peão avançado tira a melhor casa do cavalo do rei dele e aperta toda a ala do rei.
+
+Depois, desenvolva sem pressa: cavalo, bispo e roque. Quando ele atacar o seu centro com o peão do bispo da dama, veja se dá para capturar. Ele já gastou dois lances com esse peão, então recuperar o que perdeu custa ainda mais tempo.
+
+Uma observação: contra a Caro-Kann, não adianta trazer o bispo para a diagonal da Abertura do Bispo. O peão da dama dele avança e ataca o bispo com ganho de tempo. Cada abertura no seu lugar.
+
+Na Francesa, ele mexe primeiro o peão do rei, uma casa só. A receita é a mesma: segundo peão no centro, ele ataca, você avança. E aqui existe um bônus. O bispo da dama dele fica preso atrás dos próprios peões. Em muitas partidas, ele passa o jogo inteiro sem fazer nada.
+
+Em troca, ele vai atacar o seu peão da dama com tudo: peão, cavalo e dama. O seu trabalho é sustentar esse ponto. Apoie com o peão do bispo da dama, traga o cavalo do rei e faça o roque. Se o seu centro fica de pé, você tem mais espaço na ala do rei, e é lá que você ataca.
+
+Na Escandinava, ele avança o peão da dama duas casas logo no primeiro lance e bate no seu peão. Aí a resposta é direta: capture. Se ele retomar com a dama, traga o cavalo da dama atacando essa dama. Ela precisa fugir, e você ganhou um lance. Depois, peão da dama no centro, cavalo, bispo, roque. Você sai na frente no desenvolvimento, então abra o jogo antes que ele alcance.
+
+Se ele não retomar com a dama e trouxer o cavalo do rei, não se agarre ao peão. Ocupe o centro e desenvolva. O cavalo dele no meio vai ser empurrado mais tarde, com ganho de tempo.
+
+Quando ele começa com o cavalo do rei, atacando o seu peão, é a Alekhine. Ele está provocando. Aceite: avance o peão, o cavalo pula, e você constrói um centro grande. Só tome cuidado para não avançar peões demais sem trazer as peças.
+
+E quando ele deixa o centro e prepara o bispo na diagonal longa, atrás do peão do cavalo? Coloque os dois peões no centro, cavalo da dama, bispo da dama e dama na mesma diagonal. Faça o roque grande. A ideia é trocar aquele bispo que protege o rei e avançar o peão da torre. Como os reis estão em lados opostos, quem ataca primeiro costuma vencer.
+
+Resumindo em três frases. Ele me deu o centro: eu ocupo com dois peões. Ele atacou com o peão da dama, apoiado por outro peão: eu avanço e ganho espaço. Ele atacou com o peão da dama direto, sem apoio: eu capturo.
+
+Se guardar essas três frases, você joga bem os primeiros cinco lances contra praticamente qualquer defesa.

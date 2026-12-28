@@ -2,6 +2,7 @@
   python -m treinador atualizar            baixa partidas novas, analisa e gera o app
   python -m treinador atualizar --offline  só analisa os .pgn que já estão em data/pgn
   python -m treinador raio-x               mostra o raio-X no terminal
+  python -m treinador audio                gera os áudios (aulas e resumo da última partida)
   python -m treinador servir               abre o app em http://localhost:8000
 """
 import argparse
@@ -43,6 +44,11 @@ def cmd_raio_x(a):
     mostrar(json.loads(p.read_text(encoding="utf-8")))
 
 
+def cmd_audio(a):
+    from . import audio  # só aqui: o resto do projeto funciona sem a voz instalada
+    audio.gerar()
+
+
 def cmd_servir(a):
     handler = partial(http.server.SimpleHTTPRequestHandler, directory=str(config.RAIZ / "site"))
     with http.server.ThreadingHTTPServer(("", a.porta), handler) as s:
@@ -60,6 +66,7 @@ def main():
     at.add_argument("--pgn", help="pasta extra com arquivos .pgn")
     at.set_defaults(f=cmd_atualizar)
     sub.add_parser("raio-x").set_defaults(f=cmd_raio_x)
+    sub.add_parser("audio").set_defaults(f=cmd_audio)
     sv = sub.add_parser("servir")
     sv.add_argument("--porta", type=int, default=8000)
     sv.set_defaults(f=cmd_servir)

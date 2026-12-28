@@ -48,13 +48,18 @@ function abLista(){
   $('ab-lista').innerHTML = `<div class="card"><h2>${vencem ? plural(vencem, 'linha para revisar hoje', 'linhas para revisar hoje') : 'Nenhuma revisão para hoje'}</h2>
     <p class="muted" style="margin-bottom:12px">Você já treinou ${vistas} de ${todas.length} linhas.</p>
     ${px ? `<button class="primary" style="width:100%" data-linha="${px.id}">${vencem ? 'Revisar agora' : 'Aprender a próxima linha'}</button>` : ''}</div>`
-    + ABERTURAS.map(a => {
-      const ls = todas.filter(l => l.abertura === a), hj = ls.filter(abVence).length, n = ls.filter(l => prog[l.id]).length;
+    + htmlDesvios() + ABERTURAS.map(a => {
+      const ls = todas.filter(l => l.abertura === a), hj = ls.filter(abVence).length, n = ls.filter(l => prog[l.id]).length, nova = ls.find(l => !prog[l.id]);
       return `<details class="card" data-ab="${a.id}"${abAbertas.has(a.id) ? ' open' : ''}><summary><span class="grow"><b>${esc(a.nome)}</b><span class="muted">${esc(a.quando)}</span></span><span class="ab-est ${hj ? 'vence' : ''}">${hj ? `${hj} hoje` : `${n} de ${ls.length}`}</span></summary>
       <p style="font-size:15px;margin:10px 0 6px">${esc(a.ideia)}</p>
       <p class="ab-links">${esc(a.fonte || 'GM Krikor:')} <a href="${a.artigo}" target="_blank" rel="noopener">artigo</a> <a href="${a.video}" target="_blank" rel="noopener">vídeo</a></p>
+      ${nova ? `<button class="ab-prox" data-linha="${nova.id}"><span class="grow"><small>Próxima linha nova</small>${esc(nova.nome)}</span><span aria-hidden="true">›</span></button>` : `<p class="muted" style="margin-bottom:10px">Você já viu todas as linhas desta abertura.</p>`}
       ${ls.map(l => { const [c, t] = abEstado(l); return `<button class="ab-linha" data-linha="${l.id}"><span class="grow">${esc(l.nome)}</span><span class="ab-est ${c}">${t}</span></button>`; }).join('')}</details>`;
     }).join('');
+  // No computador são duas colunas independentes; no celular, uma só, na ordem original.
+  const cartoes = [...$('ab-lista').children], cols = [0, 1].map(() => Object.assign(document.createElement('div'), {className: 'ab-col'}));
+  cartoes.forEach((c, i) => { c.style.order = i; cols[i % 2].append(c); });
+  $('ab-lista').replaceChildren(...cols);
   $('ab-lista').querySelectorAll('details').forEach(d => d.ontoggle = () => d.open ? abAbertas.add(d.dataset.ab) : abAbertas.delete(d.dataset.ab));
   $('ab-lista').querySelectorAll('[data-linha]').forEach(b => b.onclick = () => abAbrir(b.dataset.linha));
 }

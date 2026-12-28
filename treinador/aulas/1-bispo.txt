@@ -1,0 +1,28 @@
+Abertura do Bispo
+De brancas, quando ele responde com o peão do rei
+
+Hoje a conversa é sobre a Abertura do Bispo, a sua principal arma de brancas.
+
+A ideia é simples. Você avança o peão do rei, ele avança o dele, e você já traz o bispo para uma diagonal ativa. Esse bispo aponta para o ponto mais fraco das pretas no começo do jogo: o peão da frente do bispo do rei. Aquele peão só é defendido pelo próprio rei. Por isso tantos ataques rápidos terminam ali.
+
+Depois do bispo, você avança o peão da dama uma casa só. Parece modesto, mas é firme. Ele segura o centro e deixa você escolher o plano.
+
+E que plano é esse? Existem dois, e tudo depende do que ele fizer.
+
+O primeiro é o plano dos sonhos. Se ele jogar de forma calma, só desenvolvendo, você traz o cavalo da dama e avança o peão do bispo do rei duas casas. Esse avanço ataca o centro dele e prepara uma coluna aberta para a sua torre. Depois do roque, torre, dama e bispo apontam todos para o rei dele. É um ataque fácil de entender e difícil de defender.
+
+O segundo é o plano do centro. Se ele avançar o peão da dama cedo, ou preparar esse avanço com o peão do lado, esqueça o ataque pela coluna do bispo. Agora o alvo é outro: o peão do rei dele, que ficou sozinho no centro. Você traz o cavalo do rei, faz o roque, coloca a torre na coluna do rei e aperta esse peão.
+
+Aqui está o momento mais importante desta abertura, e é um erro que você já repetiu nas partidas. Quando ele avança o peão da dama e ataca o seu bispo, a vontade é recuar. Não recue. Capture o peão com o seu peão do rei. Se você recua, ele toma o seu peão do centro e fica melhor. Então grave: avançou o peão da dama, eu capturo.
+
+Outra dúvida comum: qual cavalo sai primeiro? Se o plano é o ataque pela coluna do bispo, o cavalo do rei espera o peão passar. Se ele saísse antes, taparia o caminho do próprio peão. Se o plano é o centro, o cavalo do rei sai logo, porque ele ataca o peão do rei.
+
+E quando ele copia você, colocando o bispo dele na mesma diagonal? É o jogo mais comum no seu nível. Lembre que o bispo dele aponta para perto do seu rei e, depois que o peão do bispo avança, atrapalha o seu roque. A solução é ir atrás dele: leve o cavalo da dama para a beirada, ataque o bispo e troque. Depois disso, roque com tranquilidade.
+
+Existe também um castigo. Se ele levar um cavalo para a beirada muito cedo, só para atacar o seu bispo, ele abandona o peão do centro. Nesse caso, em algumas posições, vale sacrificar o bispo para puxar o rei dele para fora e trazer a dama com xeque. Você treina isso no aplicativo. Aqui, guarde só o sinal: cavalo dele na beirada cedo demais, pare e procure o golpe.
+
+E um aviso sobre a dama. Não saia com ela no segundo lance só para tentar um mate rápido. Contra quem defende bem, ela vira alvo, e você perde tempo.
+
+Resumindo. Bispo ativo, peão da dama uma casa. Se ele joga calmo, avance o peão do bispo e ataque o rei. Se ele abre o centro, capture, traga o cavalo do rei, faça o roque e pressione o peão do centro. E nunca recue o bispo quando pode capturar.
+
+Na próxima partida de brancas, faça só isso: descubra, até o quinto lance, qual dos dois planos é o do dia.
