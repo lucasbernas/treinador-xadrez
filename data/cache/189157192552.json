@@ -1,0 +1,116 @@
+{
+ "id": "189157192552",
+ "link": "https://www.chess.com/game/live/189157192552",
+ "data": "2026-12-09",
+ "cor": "brancas",
+ "adversario": "craftingrek",
+ "meu_rating": 500,
+ "rating_adv": 500,
+ "resultado": "derrota",
+ "termino": "won by resignation",
+ "abertura": "",
+ "lances": 22,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": null,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 4,
+   "jogado": "Bb3",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "4. exd5 Nxd5 5. Nf3 Nc6 6. O-O",
+   "resposta": "dxe4",
+   "antes": 64,
+   "depois": -128,
+   "perda": 192,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq - 0 4",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou Bb3 e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Qc1",
+   "melhor": "f3",
+   "melhor_uci": "f2f3",
+   "linha": "9. f3 exf3 10. Nxf3 Qd6 11. O-O",
+   "resposta": "exd3",
+   "antes": -120,
+   "depois": -317,
+   "perda": 197,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r2qk2r/ppp2ppp/2n2n2/4p3/4p1b1/PBPPB3/2P2PPP/R2QK1NR w KQkq - 3 9",
+   "explicacao": "Depois de Qc1, o peão dele tomava o peão (exd3). Pergunte sempre: o que ele ameaça? O certo era f3.",
+   "aceitos": [
+    "f2f3"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Bc2",
+   "melhor": "Qd2",
+   "melhor_uci": "b2d2",
+   "linha": "19. Qd2 Nd4 20. Qxd3 exd3 21. Bc4",
+   "resposta": "Qe2#",
+   "antes": -561,
+   "depois": -1500,
+   "perda": 939,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r3k3/ppp2p1p/2n4B/5p2/4p3/PBnq3P/1Q3Pr1/R3K2R w KQq - 0 19",
+   "explicacao": "Depois de Bc2, ele tinha mate começando com Qe2#. O certo era Qd2.",
+   "aceitos": [
+    "b2d2",
+    "b2c2",
+    "b3c4"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Rd1",
+   "melhor": "Be3",
+   "melhor_uci": "h6e3",
+   "linha": "20. Be3 Qc4 21. Bb3 Qd3 22. Qd2",
+   "resposta": "Qxf2#",
+   "antes": -469,
+   "depois": -1500,
+   "perda": 1031,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r3k3/ppp2p1p/2n4B/5p2/3qp3/P1n4P/1QB2Pr1/R3K2R w KQq - 2 20",
+   "explicacao": "Depois de Rd1, ele tinha mate começando com Qxf2#. O certo era Be3.",
+   "aceitos": [
+    "h6e3"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Bxd1",
+   "melhor": "Qxd4",
+   "melhor_uci": "b2d4",
+   "linha": "21. Qxd4 Nxd4 22. Ba4+ c6 23. Bxd1",
+   "resposta": "Qxb2",
+   "antes": -638,
+   "depois": -1107,
+   "perda": 469,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3k3/ppp2p1p/2n4B/5p2/3qp3/P6P/1QB2Pr1/3nK2R w Kq - 0 21",
+   "explicacao": "Com Qxd4, sua dama tomava a dama em d4. Você jogou Bxd1 e deixou passar.",
+   "aceitos": [
+    "b2d4"
+   ]
+  }
+ ]
+}

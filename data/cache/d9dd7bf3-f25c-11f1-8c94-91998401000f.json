@@ -1,0 +1,153 @@
+{
+ "id": "d9dd7bf3-f25c-11f1-8c94-91998401000f",
+ "link": "https://www.chess.com/game/live/d9dd7bf3-f25c-11f1-8c94-91998401000f",
+ "data": "2026-12-07",
+ "cor": "brancas",
+ "adversario": "jlopatko",
+ "meu_rating": 588,
+ "rating_adv": 615,
+ "resultado": "derrota",
+ "termino": "jlopatko won on time",
+ "abertura": "Bishops Opening Berlin Defense 3.d3",
+ "lances": 35,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": true,
+ "tempo_final": 0.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 4,
+   "jogado": "Bb3",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "4. exd5 Nxd5 5. Nf3 Nc6 6. O-O",
+   "resposta": "dxe4",
+   "antes": 47,
+   "depois": -152,
+   "perda": 199,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq - 0 4",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou Bb3 e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Rd1",
+   "melhor": "Nxe4",
+   "melhor_uci": "c3e4",
+   "linha": "10. Nxe4 Bxe4 11. Bxf7+ Ke7 12. Bb3",
+   "resposta": "Nc5",
+   "antes": -18,
+   "depois": -349,
+   "perda": 331,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r3k2r/ppp2ppp/2nb4/4pb2/4n3/1BN2N2/PPP1KPPP/R1B4R w kq - 6 10",
+   "explicacao": "Com Nxe4, seu cavalo tomava o cavalo em e4. Você jogou Rd1 e deixou passar.",
+   "aceitos": [
+    "c3e4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Bd5",
+   "melhor": "Nxe4",
+   "melhor_uci": "c3e4",
+   "linha": "11. Nxe4 Bxe4 12. Ng5 Bxg2 13. Nxf7",
+   "resposta": "Nxc3+",
+   "antes": -104,
+   "depois": -461,
+   "perda": 357,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/ppp2ppp/2nb4/4pb2/4n3/1BN2N2/PPP1KPPP/R1BR4 w - - 8 11",
+   "explicacao": "Com Nxe4, seu cavalo tomava o cavalo em e4. Você jogou Bd5 e deixou passar.",
+   "aceitos": [
+    "c3e4"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Nxe4",
+   "melhor": "Bxe4",
+   "melhor_uci": "d5e4",
+   "linha": "13. Bxe4 Bg4+ 14. f3 dxc3 15. fxg4",
+   "resposta": "Bxh2",
+   "antes": 499,
+   "depois": 26,
+   "perda": 473,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/ppp2ppp/3b4/3B1b2/3pn3/2N5/PPP1KPPP/R1BR4 w - - 0 13",
+   "explicacao": "Com Bxe4, seu bispo tomava o cavalo em e4. Você jogou Nxe4 e deixou passar.",
+   "aceitos": [
+    "d5e4"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "f3",
+   "melhor": "Rxd4",
+   "melhor_uci": "d1d4",
+   "linha": "14. Rxd4 Be5 15. Rd3 c6 16. Bxf7",
+   "resposta": "Rxd5",
+   "antes": 33,
+   "depois": -431,
+   "perda": 464,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/ppp2ppp/8/3B1b2/3pN3/8/PPP1KPPb/R1BR4 w - - 0 14",
+   "explicacao": "Com Rxd4, sua torre tomava o peão em d4. Você jogou f3 e deixou passar.",
+   "aceitos": [
+    "d1d4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Ng5",
+   "melhor": "g3",
+   "melhor_uci": "g2g3",
+   "linha": "15. g3 Re8 16. c4 Bxe4 17. fxe4",
+   "resposta": "Bxc2",
+   "antes": -453,
+   "depois": -708,
+   "perda": 255,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2k4r/ppp2ppp/8/3r1b2/3pN3/5P2/PPP1K1Pb/R1BR4 w - - 0 15",
+   "explicacao": "Depois de Ng5, o bispo dele tomava o peão (Bxc2). Pergunte sempre: o que ele ameaça? O certo era g3.",
+   "aceitos": [
+    "g2g3",
+    "c2c3"
+   ]
+  },
+  {
+   "lance": 32,
+   "jogado": "Rf1",
+   "melhor": "c4",
+   "melhor_uci": "c3c4",
+   "linha": "32. c4 Rde5 33. cxb5 c5 34. Rg8",
+   "resposta": "dxc3+",
+   "antes": -313,
+   "depois": -750,
+   "perda": 437,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/6R1/1kp5/1p1r4/p2p1p2/2P1r3/PP1K2P1/2R5 w - - 0 32",
+   "explicacao": "Depois de Rf1, o peão dele tomava o peão (dxc3+). Pergunte sempre: o que ele ameaça? O certo era c4.",
+   "aceitos": [
+    "c3c4"
+   ]
+  }
+ ]
+}

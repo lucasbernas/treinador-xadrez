@@ -1,0 +1,95 @@
+{
+ "id": "0dc7c2da-f329-11f1-8c94-91998401000f",
+ "link": "https://www.chess.com/game/live/0dc7c2da-f329-11f1-8c94-91998401000f",
+ "data": "2026-12-08",
+ "cor": "pretas",
+ "adversario": "manan554701",
+ "meu_rating": 607,
+ "rating_adv": 597,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense Three Knights Game",
+ "lances": 27,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 303.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 8,
+   "jogado": "Re8",
+   "melhor": "d4",
+   "melhor_uci": "d5d4",
+   "linha": "8... d4 9. Bd2 dxc3 10. Bxc3 Nd5",
+   "resposta": "d4",
+   "antes": 573,
+   "depois": -71,
+   "perda": 644,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbq1rk1/pp2bppp/5n2/3pN3/8/P1NP3P/1PP2PP1/R1BQKB1R b KQ - 0 8",
+   "explicacao": "Re8 piorou sua posição. Melhor era d4 (8... d4 9. Bd2 dxc3 10. Bxc3 Nd5).",
+   "aceitos": [
+    "d5d4"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Bd6",
+   "melhor": "d4",
+   "melhor_uci": "d5d4",
+   "linha": "9... d4 10. Nxf7 Kxf7 11. Ne4 Kg8",
+   "resposta": "d4",
+   "antes": 439,
+   "depois": -72,
+   "perda": 511,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqr1k1/pp2bppp/5n2/3pN3/8/P1NP3P/1PP1BPP1/R1BQK2R b KQ - 2 9",
+   "explicacao": "Bd6 piorou sua posição. Melhor era d4 (9... d4 10. Nxf7 Kxf7 11. Ne4 Kg8).",
+   "aceitos": [
+    "d5d4"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "e3",
+   "melhor": "Re6",
+   "melhor_uci": "e8e6",
+   "linha": "20... Re6 21. Bh5 Rf6 22. Qg4 Qxc3",
+   "resposta": "Rh2",
+   "antes": 692,
+   "depois": 350,
+   "perda": 342,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r3r1k1/p4ppp/2pb4/8/1P1PpP2/P1P4q/4BR2/R2Q2K1 b - - 0 20",
+   "explicacao": "e3 piorou sua posição. Melhor era Re6 (20... Re6 21. Bh5 Rf6 22. Qg4 Qxc3).",
+   "aceitos": [
+    "e8e6"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Re4",
+   "melhor": "Re6",
+   "melhor_uci": "e8e6",
+   "linha": "22... Re6 23. Rg3 Qxf4 24. Qe1 Rg6",
+   "resposta": "Qg1",
+   "antes": 1280,
+   "depois": 685,
+   "perda": 595,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r3r1k1/p4ppp/2pb4/8/1P1P1Pq1/P1P1pR2/4B2K/R2Q4 b - - 3 22",
+   "explicacao": "Re4 piorou sua posição. Melhor era Re6 (22... Re6 23. Rg3 Qxf4 24. Qe1 Rg6).",
+   "aceitos": [
+    "e8e6"
+   ]
+  }
+ ]
+}

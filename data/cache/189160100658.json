@@ -1,0 +1,18 @@
+{
+ "id": "189160100658",
+ "link": "https://www.chess.com/game/live/189160100658",
+ "data": "2026-12-09",
+ "cor": "brancas",
+ "adversario": "ogplayerog",
+ "meu_rating": 500,
+ "rating_adv": 492,
+ "resultado": "vitoria",
+ "termino": "won by resignation",
+ "abertura": "",
+ "lances": 12,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": null,
+ "tempo_inicial": 600,
+ "erros": []
+}

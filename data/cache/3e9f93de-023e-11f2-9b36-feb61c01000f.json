@@ -1,0 +1,116 @@
+{
+ "id": "3e9f93de-023e-11f2-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/3e9f93de-023e-11f2-9b36-feb61c01000f",
+ "data": "2026-12-27",
+ "cor": "pretas",
+ "adversario": "PerfectoPlace",
+ "meu_rating": 446,
+ "rating_adv": 478,
+ "resultado": "derrota",
+ "termino": "PerfectoPlace won by checkmate",
+ "abertura": "Italian Game Two Knights Modern Bishops Opening 4...Be7 5.Nc3 d6",
+ "lances": 27,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 285.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 14,
+   "jogado": "c5",
+   "melhor": "Nxe3",
+   "melhor_uci": "g4e3",
+   "linha": "14... Nxe3 15. h4 Ng4 16. b4 Nb3+",
+   "resposta": "h4",
+   "antes": 955,
+   "depois": 618,
+   "perda": 337,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/p2bb1pp/2pp4/np2p1N1/4PPn1/2NPB3/PPPQ2PP/2K1R2R b - - 2 14",
+   "explicacao": "Com Nxe3, seu cavalo tomava o bispo em e3. Você jogou c5 e deixou passar.",
+   "aceitos": [
+    "e5f4"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "a6",
+   "melhor": "exf4",
+   "melhor_uci": "e5f4",
+   "linha": "16... exf4 17. h4 fxe3 18. Qxe3 h6",
+   "resposta": "h4",
+   "antes": 925,
+   "depois": 625,
+   "perda": 300,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/p2bb1pp/3p4/npp1p1N1/4PP2/2NPR2P/PPPQ2P1/2K4R b - - 0 16",
+   "explicacao": "Com exf4, seu peão tomava o peão em f4. Você jogou a6 e deixou passar.",
+   "aceitos": [
+    "e5f4"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Bxg5",
+   "melhor": "exf4",
+   "melhor_uci": "e5f4",
+   "linha": "17... exf4 18. Nxe7+ Qxe7 19. Rf3 Qxg5",
+   "resposta": "fxg5",
+   "antes": 767,
+   "depois": 610,
+   "perda": 157,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/3bb1pp/p2p4/nppNp1N1/4PP2/3PR2P/PPPQ2P1/2K4R b - - 1 17",
+   "explicacao": "Com exf4, seu peão tomava o peão em f4. Você jogou Bxg5 e deixou passar.",
+   "aceitos": [
+    "e5f4"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Bg5",
+   "melhor": "Rxf1+",
+   "melhor_uci": "f8f1",
+   "linha": "22... Rxf1+ 23. Kb2 Be6 24. Rf3 Rxf3",
+   "resposta": "Rxf8+",
+   "antes": 970,
+   "depois": 695,
+   "perda": 275,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/1n1b2pp/p7/2pNp2Q/1p2P2b/1P1PR2P/P1P3P1/2K2R2 b - - 1 22",
+   "explicacao": "Com Rxf1+, sua torre tomava a torre em f1. Você jogou Bg5 e deixou passar.",
+   "aceitos": [
+    "f8f1"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "a5",
+   "melhor": "Ra7",
+   "melhor_uci": "a8a7",
+   "linha": "26... Ra7 27. Qe6+ Kh8 28. Rf3 Bf7",
+   "resposta": "Qxg7#",
+   "antes": 826,
+   "depois": -1500,
+   "perda": 2326,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r2qbrk1/6pp/p2n4/2p1p3/1p2P1Q1/1P1PN1RP/P1P3P1/2K5 b - - 4 26",
+   "explicacao": "Depois de a5, ele tinha mate começando com Qxg7#. O certo era Ra7.",
+   "aceitos": [
+    "a8a7",
+    "f8f7",
+    "d8f6"
+   ]
+  }
+ ]
+}

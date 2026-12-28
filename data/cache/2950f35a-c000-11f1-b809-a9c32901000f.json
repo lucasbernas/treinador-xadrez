@@ -1,0 +1,39 @@
+{
+ "id": "2950f35a-c000-11f1-b809-a9c32901000f",
+ "link": "https://www.chess.com/game/live/2950f35a-c000-11f1-b809-a9c32901000f",
+ "data": "2026-10-04",
+ "cor": "brancas",
+ "adversario": "Byronsreward",
+ "meu_rating": 581,
+ "rating_adv": 564,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Owens Defense",
+ "lances": 28,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 248.7,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 22,
+   "jogado": "Ba6",
+   "melhor": "Nb5",
+   "melhor_uci": "c3b5",
+   "linha": "22. Nb5 Rc8 23. Qd6+ Ka8 24. Qxd7",
+   "resposta": "Nc5",
+   "antes": 1500,
+   "depois": 1040,
+   "perda": 460,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "1k1r3r/p2n2b1/1pQ2ppn/4p2p/4P3/2N2N1P/PPPB1P2/2K2B1R w - - 1 22",
+   "explicacao": "Você tinha mate forçado começando com Nb5 (22. Nb5 Rc8 23. Qd6+ Ka8 24. Qxd7). Jogou Ba6.",
+   "aceitos": [
+    "c3b5",
+    "c6d6"
+   ]
+  }
+ ]
+}

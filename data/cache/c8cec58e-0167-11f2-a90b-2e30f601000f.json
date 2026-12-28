@@ -1,0 +1,57 @@
+{
+ "id": "c8cec58e-0167-11f2-a90b-2e30f601000f",
+ "link": "https://www.chess.com/game/live/c8cec58e-0167-11f2-a90b-2e30f601000f",
+ "data": "2026-12-26",
+ "cor": "pretas",
+ "adversario": "ursIow",
+ "meu_rating": 487,
+ "rating_adv": 472,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won - game abandoned",
+ "abertura": "Queens Gambit Declined Queens Knight Variation 3...Nc6 4.Nf3 Nf6",
+ "lances": 13,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 517.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 8,
+   "jogado": "c6",
+   "melhor": "Nd7",
+   "melhor_uci": "f6d7",
+   "linha": "8... Nd7 9. f4 O-O 10. g3 Nxc5",
+   "resposta": "exf6",
+   "antes": 161,
+   "depois": -403,
+   "perda": 564,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1bqk2r/ppp1bppp/4pn2/2PpP3/8/2N1B3/PP2PPPP/R2QKB1R b KQkq - 0 8",
+   "explicacao": "Depois de c6, o peão dele tomava o cavalo (exf6). Pergunte sempre: o que ele ameaça? O certo era Nd7.",
+   "aceitos": [
+    "f6d7"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "e5",
+   "melhor": "d4",
+   "melhor_uci": "d5d4",
+   "linha": "10... d4 11. Bd2 dxc3 12. Bxc3 Bxc3+",
+   "resposta": "Bd2",
+   "antes": 69,
+   "depois": -349,
+   "perda": 418,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1bqk2r/pp3ppp/2p1pb2/2Pp4/8/2N1B1P1/PP2PP1P/R2QKB1R b KQkq - 0 10",
+   "explicacao": "e5 piorou sua posição. Melhor era d4 (10... d4 11. Bd2 dxc3 12. Bxc3 Bxc3+).",
+   "aceitos": [
+    "d5d4"
+   ]
+  }
+ ]
+}

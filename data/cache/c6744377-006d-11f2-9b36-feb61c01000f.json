@@ -1,0 +1,58 @@
+{
+ "id": "c6744377-006d-11f2-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/c6744377-006d-11f2-9b36-feb61c01000f",
+ "data": "2026-12-25",
+ "cor": "brancas",
+ "adversario": "Knightmassacure",
+ "meu_rating": 456,
+ "rating_adv": 482,
+ "resultado": "derrota",
+ "termino": "Knightmassacure won by resignation",
+ "abertura": "Vienna Game Falkbeer Stanley Variation",
+ "lances": 18,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 428.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 15,
+   "jogado": "Ra3",
+   "melhor": "Rb3",
+   "melhor_uci": "e3b3",
+   "linha": "15. Rb3 Bd4 16. Ra3 Nc5 17. Nxd4",
+   "resposta": "Bxa3",
+   "antes": 82,
+   "depois": -228,
+   "perda": 310,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2kr3r/pp4pp/2p1p3/2b1p3/n3P3/4RN2/PPP2PPP/R1B1K3 w - - 10 15",
+   "explicacao": "Depois de Ra3, o bispo dele tomava a torre (Bxa3). Pergunte sempre: o que ele ameaça? O certo era Rb3.",
+   "aceitos": [
+    "e3b3",
+    "f3e5"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Rb1",
+   "melhor": "Nd2",
+   "melhor_uci": "f3d2",
+   "linha": "17. Nd2 Rhf8 18. f3 Rf7 19. Bb2",
+   "resposta": "Rd1#",
+   "antes": -260,
+   "depois": -1500,
+   "perda": 1240,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "2kr3r/pp4pp/2p1p3/4p3/4P3/P1n2N2/P1P2PPP/R1B1K3 w - - 1 17",
+   "explicacao": "Depois de Rb1, ele tinha mate começando com Rd1#. O certo era Nd2.",
+   "aceitos": [
+    "f3d2"
+   ]
+  }
+ ]
+}

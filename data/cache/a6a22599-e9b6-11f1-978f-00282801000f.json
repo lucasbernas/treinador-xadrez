@@ -1,0 +1,79 @@
+{
+ "id": "a6a22599-e9b6-11f1-978f-00282801000f",
+ "link": "https://www.chess.com/game/live/a6a22599-e9b6-11f1-978f-00282801000f",
+ "data": "2026-11-26",
+ "cor": "brancas",
+ "adversario": "zxavi76",
+ "meu_rating": 554,
+ "rating_adv": 600,
+ "resultado": "derrota",
+ "termino": "zxavi76 won by resignation",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...Bc5 5.f4 d6 6.Nf3",
+ "lances": 20,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 361.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 10,
+   "jogado": "Nb5",
+   "melhor": "Rf1",
+   "melhor_uci": "h1f1",
+   "linha": "10. Rf1 Nxf3+ 11. gxf3 Bh3 12. d4",
+   "resposta": "Bxf3",
+   "antes": -218,
+   "depois": -400,
+   "perda": 182,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r2qk2r/ppp2ppp/1b1p1n2/8/1PBnPBb1/P1NP1N2/2P3PP/R2QK2R w KQkq - 1 10",
+   "explicacao": "Depois de Nb5, o bispo dele tomava o cavalo (Bxf3). Pergunte sempre: o que ele ameaça? O certo era Rf1.",
+   "aceitos": [
+    "f4g5",
+    "f4g3",
+    "e1d2"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "d4",
+   "melhor": "Bg5",
+   "melhor_uci": "f4g5",
+   "linha": "14. Bg5 a6 15. Nc3 Bd4 16. Rc1",
+   "resposta": "Nxe4",
+   "antes": -113,
+   "depois": -392,
+   "perda": 279,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2qk2r/ppp2ppp/1b1p1n2/1N6/1PB1PBb1/P2P4/2PQ3P/R3KR2 w Qkq - 2 14",
+   "explicacao": "Depois de d4, o cavalo dele tomava o peão (Nxe4). Pergunte sempre: o que ele ameaça? O certo era Bg5.",
+   "aceitos": [
+    "f4g5",
+    "d2g2"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Bg5",
+   "melhor": "Nc3",
+   "melhor_uci": "b5c3",
+   "linha": "16. Nc3 Qe7 17. Nxe4 Qxe4 18. Qxe4+",
+   "resposta": "Qxg5",
+   "antes": -263,
+   "depois": -775,
+   "perda": 512,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2qk2r/ppp3pp/1b1p4/1N3p2/1PBPnBb1/P3Q3/2P4P/R3KR2 w Qkq - 0 16",
+   "explicacao": "Depois de Bg5, a dama dele tomava o bispo (Qxg5). Pergunte sempre: o que ele ameaça? O certo era Nc3.",
+   "aceitos": [
+    "b5c3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "treinador",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "treinador", "servir"],
+      "port": 8000
+    }
+  ]
+}

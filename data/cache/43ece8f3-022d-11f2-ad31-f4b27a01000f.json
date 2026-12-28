@@ -1,0 +1,96 @@
+{
+ "id": "43ece8f3-022d-11f2-ad31-f4b27a01000f",
+ "link": "https://www.chess.com/game/live/43ece8f3-022d-11f2-ad31-f4b27a01000f",
+ "data": "2026-12-27",
+ "cor": "pretas",
+ "adversario": "DurveW",
+ "meu_rating": 470,
+ "rating_adv": 444,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4 Bf5",
+ "lances": 22,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 354.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 12,
+   "jogado": "Nh5",
+   "melhor": "Bd6",
+   "melhor_uci": "e7d6",
+   "linha": "12... Bd6 13. Bg5 Bxh2+ 14. Kh1 Bd6",
+   "resposta": "Be5",
+   "antes": 419,
+   "depois": 269,
+   "perda": 150,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "3q1rk1/2p1bppp/prB1pn2/3p1b2/Q2P1B2/2P1P3/PP3PPP/RN3RK1 b - - 4 12",
+   "explicacao": "Nh5 piorou sua posição. Melhor era Bd6 (12... Bd6 13. Bg5 Bxh2+ 14. Kh1 Bd6).",
+   "aceitos": [
+    "e7d6"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Qxf4",
+   "melhor": "Rxc6",
+   "melhor_uci": "b6c6",
+   "linha": "15... Rxc6 16. Nc5 Rxc5 17. dxc5 Qxc5",
+   "resposta": "Rfe1",
+   "antes": 668,
+   "depois": 425,
+   "perda": 243,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "5rk1/2p1bppp/prBqp3/3p1b2/Q2P1P2/1NP5/PP3PPP/R4RK1 b - - 2 15",
+   "explicacao": "Com Rxc6, sua torre tomava o bispo em c6. Você jogou Qxf4 e deixou passar.",
+   "aceitos": [
+    "b6c6"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Bh3",
+   "melhor": "Rxb2",
+   "melhor_uci": "b6b2",
+   "linha": "18... Rxb2 19. Rfe1 Qh5 20. Qxa6 Bg5",
+   "resposta": "Rfe1",
+   "antes": 557,
+   "depois": 326,
+   "perda": 231,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "5rk1/2p1bppp/prB1p3/3p1b2/Q2P4/2P3P1/PP1NqP1P/3R1RK1 b - - 4 18",
+   "explicacao": "Com Rxb2, sua torre tomava o peão em b2. Você jogou Bh3 e deixou passar.",
+   "aceitos": [
+    "b6b2"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Bh4",
+   "melhor": "Bxf1",
+   "melhor_uci": "h3f1",
+   "linha": "19... Bxf1 20. Rxf1 Rxc6 21. f4 Rb6",
+   "resposta": "Rfe1",
+   "antes": 725,
+   "depois": 212,
+   "perda": 513,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "5rk1/2p1bppp/prB1p3/3p4/3P4/2P3Pb/PPQNqP1P/3R1RK1 b - - 6 19",
+   "explicacao": "Com Bxf1, seu bispo tomava a torre em f1. Você jogou Bh4 e deixou passar.",
+   "aceitos": [
+    "h3f1",
+    "b6c6"
+   ]
+  }
+ ]
+}

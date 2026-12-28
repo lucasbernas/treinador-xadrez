@@ -1,0 +1,18 @@
+{
+ "id": "0e993f9f-fc0b-11f1-898e-5a07d901000f",
+ "link": "https://www.chess.com/game/live/0e993f9f-fc0b-11f1-898e-5a07d901000f",
+ "data": "2026-12-20",
+ "cor": "brancas",
+ "adversario": "greatestagent",
+ "meu_rating": 490,
+ "rating_adv": 484,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...Bc5 5.f4",
+ "lances": 14,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 431.2,
+ "tempo_inicial": 600,
+ "erros": []
+}

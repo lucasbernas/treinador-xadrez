@@ -1,0 +1,58 @@
+{
+ "id": "ea1a6064-fe28-11f1-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/ea1a6064-fe28-11f1-ba94-bc037701000f",
+ "data": "2026-12-22",
+ "cor": "brancas",
+ "adversario": "Chet-Raj-Joshi12",
+ "meu_rating": 449,
+ "rating_adv": 461,
+ "resultado": "derrota",
+ "termino": "Chet-Raj-Joshi12 won by resignation",
+ "abertura": "Vienna Game 2...d6 3.Bc4 Nf6 4.d3",
+ "lances": 15,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 422.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 11,
+   "jogado": "Qe3",
+   "melhor": "Nxe4",
+   "melhor_uci": "c3e4",
+   "linha": "11. Nxe4 O-O-O 12. Nc3 d5 13. cxd5",
+   "resposta": "Nxc3",
+   "antes": 742,
+   "depois": -234,
+   "perda": 976,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3kb1r/ppp1qppp/3p4/8/1nP1nB2/2N2N2/PPPQ2PP/2KR3R w kq - 0 11",
+   "explicacao": "Com Nxe4, seu cavalo tomava o cavalo em e4. Você jogou Qe3 e deixou passar.",
+   "aceitos": [
+    "c3e4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Qxc3",
+   "melhor": "Qxe7+",
+   "melhor_uci": "e3e7",
+   "linha": "12. Qxe7+ Bxe7 13. bxc3 Na6 14. Rhe1",
+   "resposta": "Nxa2+",
+   "antes": -266,
+   "depois": -777,
+   "perda": 511,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3kb1r/ppp1qppp/3p4/8/1nP2B2/2n1QN2/PPP3PP/2KR3R w kq - 0 12",
+   "explicacao": "Com Qxe7+, sua dama tomava a dama em e7. Você jogou Qxc3 e deixou passar.",
+   "aceitos": [
+    "e3e7",
+    "b2c3"
+   ]
+  }
+ ]
+}

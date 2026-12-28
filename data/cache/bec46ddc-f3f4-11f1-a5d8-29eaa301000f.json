@@ -1,0 +1,116 @@
+{
+ "id": "bec46ddc-f3f4-11f1-a5d8-29eaa301000f",
+ "link": "https://www.chess.com/game/live/bec46ddc-f3f4-11f1-a5d8-29eaa301000f",
+ "data": "2026-12-09",
+ "cor": "brancas",
+ "adversario": "Alft_Flex",
+ "meu_rating": 487,
+ "rating_adv": 504,
+ "resultado": "derrota",
+ "termino": "Alft_Flex won by resignation",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...Bb4",
+ "lances": 17,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 390.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 8,
+   "jogado": "exd5",
+   "melhor": "Nxd5",
+   "melhor_uci": "c3d5",
+   "linha": "8. Nxd5 exf4 9. Bxf4 Nxd5 10. Bxd5",
+   "resposta": "Bg4",
+   "antes": -34,
+   "depois": -212,
+   "perda": 178,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bq1rk1/ppp2ppp/2n2n2/2bpp3/2B1PP2/P1NP4/1PPB2PP/R2QK1NR w KQ - 0 8",
+   "explicacao": "Com Nxd5, seu cavalo tomava o peão em d5. Você jogou exd5 e deixou passar.",
+   "aceitos": [
+    "c3d5"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Nf3",
+   "melhor": "Ne4",
+   "melhor_uci": "c3e4",
+   "linha": "9. Ne4 b5 10. Ba2 Nxe4 11. dxe4",
+   "resposta": "Re8",
+   "antes": -212,
+   "depois": -387,
+   "perda": 175,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1bq1rk1/ppp2ppp/5n2/2bPp3/2Bn1P2/P1NP4/1PPB2PP/R2QK1NR w KQ - 1 9",
+   "explicacao": "Nf3 piorou sua posição. Melhor era Ne4 (9. Ne4 b5 10. Ba2 Nxe4 11. dxe4).",
+   "aceitos": [
+    "c3e4",
+    "b2b4",
+    "h2h3"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Be5",
+   "melhor": "Kd2",
+   "melhor_uci": "e1d2",
+   "linha": "11. Kd2 Nh5 12. Nxd4 Nxf4 13. Qf3",
+   "resposta": "Ng4",
+   "antes": -441,
+   "depois": -754,
+   "perda": 313,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1bqr1k1/ppp2ppp/5n2/2bP4/2Bn1B2/P1NP1N2/1PP3PP/R2QK2R w KQ - 1 11",
+   "explicacao": "Be5 piorou sua posição. Melhor era Kd2 (11. Kd2 Nh5 12. Nxd4 Nxf4 13. Qf3).",
+   "aceitos": [
+    "e1d2"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "h3",
+   "melhor": "Kc1",
+   "melhor_uci": "d1c1",
+   "linha": "15. Kc1 h5 16. h3 Ne3 17. Ba2",
+   "resposta": "Nf2+",
+   "antes": -984,
+   "depois": -1134,
+   "perda": 150,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2q2k1/ppp2ppp/8/2bPr3/2B3n1/P1NP4/1PP3PP/R2K3R w - - 0 15",
+   "explicacao": "Depois de h3, o cavalo dele dava xeque em f2 (Nf2+). Pergunte sempre: o que ele ameaça? O certo era Kc1.",
+   "aceitos": [
+    "d1c1"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Kd2",
+   "melhor": "Kc1",
+   "melhor_uci": "d1c1",
+   "linha": "16. Kc1 Nxh1 17. Kb1 Nf2 18. Ka2",
+   "resposta": "Qg5#",
+   "antes": -1148,
+   "depois": -1500,
+   "perda": 352,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r2q2k1/ppp2ppp/8/2bPr3/2B5/P1NP3P/1PP2nP1/R2K3R w - - 1 16",
+   "explicacao": "Depois de Kd2, ele tinha mate começando com Qg5#. O certo era Kc1.",
+   "aceitos": [
+    "d1c1"
+   ]
+  }
+ ]
+}

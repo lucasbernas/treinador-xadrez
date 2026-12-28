@@ -1,0 +1,38 @@
+{
+ "id": "5090df29-f4b7-11f1-a5d8-29eaa301000f",
+ "link": "https://www.chess.com/game/live/5090df29-f4b7-11f1-a5d8-29eaa301000f",
+ "data": "2026-12-10",
+ "cor": "brancas",
+ "adversario": "villads2630",
+ "meu_rating": 477,
+ "rating_adv": 500,
+ "resultado": "derrota",
+ "termino": "villads2630 won by resignation",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Hromadka Variation",
+ "lances": 10,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 519.7,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Qxg4",
+   "melhor": "h3",
+   "melhor_uci": "h2h3",
+   "linha": "9. h3 Nf6 10. Bg5 Be6 11. Nd5",
+   "resposta": "Bxg4",
+   "antes": 200,
+   "depois": -785,
+   "perda": 985,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1b1k2r/ppp1qppp/2np4/4p3/2B1P1n1/2NP4/PPP2PPP/R1BQR1K1 w kq - 2 9",
+   "explicacao": "Depois de Qxg4, o bispo dele tomava a dama (Bxg4). Pergunte sempre: o que ele ameaça? O certo era h3.",
+   "aceitos": [
+    "h2h3"
+   ]
+  }
+ ]
+}

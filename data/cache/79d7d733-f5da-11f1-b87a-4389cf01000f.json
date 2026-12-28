@@ -1,0 +1,114 @@
+{
+ "id": "79d7d733-f5da-11f1-b87a-4389cf01000f",
+ "link": "https://www.chess.com/game/live/79d7d733-f5da-11f1-b87a-4389cf01000f",
+ "data": "2026-12-12",
+ "cor": "pretas",
+ "adversario": "jesusisking2243",
+ "meu_rating": 457,
+ "rating_adv": 452,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense",
+ "lances": 32,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 327.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 3,
+   "jogado": "Qe7",
+   "melhor": "Nxe4",
+   "melhor_uci": "f6e4",
+   "linha": "3... Nxe4 4. d3 Nc5 5. Nc3 c6",
+   "resposta": "Nc3",
+   "antes": 77,
+   "depois": -101,
+   "perda": 178,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+   "explicacao": "Com Nxe4, seu cavalo tomava o peão em e4. Você jogou Qe7 e deixou passar.",
+   "aceitos": [
+    "f6e4"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Bh3",
+   "melhor": "Bg4",
+   "melhor_uci": "f5g4",
+   "linha": "14... Bg4 15. Qe3 f5 16. Ned2 f4",
+   "resposta": "Ng3",
+   "antes": 161,
+   "depois": -33,
+   "perda": 194,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr1br1/p1p2p2/2ppq2p/4pb2/4N3/3P1N2/PPPQ1PPP/4RRK1 b - - 3 14",
+   "explicacao": "Bh3 piorou sua posição. Melhor era Bg4 (14... Bg4 15. Qe3 f5 16. Ned2 f4).",
+   "aceitos": [
+    "f5g4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Qg4",
+   "melhor": "Bg4",
+   "melhor_uci": "h3g4",
+   "linha": "15... Bg4 16. Nd4 Qd5 17. Nb3 c5",
+   "resposta": "Qe2",
+   "antes": -25,
+   "depois": -368,
+   "perda": 343,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr1br1/p1p2p2/2ppq2p/4p3/8/3P1NNb/PPPQ1PPP/4RRK1 b - - 5 15",
+   "explicacao": "Qg4 piorou sua posição. Melhor era Bg4 (15... Bg4 16. Nd4 Qd5 17. Nb3 c5).",
+   "aceitos": [
+    "h3g4"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Qxh3",
+   "melhor": "Qxf3",
+   "melhor_uci": "g4f3",
+   "linha": "16... Qxf3 17. Qe3 Qd5 18. Qe4 Qxe4",
+   "resposta": "Kh1",
+   "antes": 32,
+   "depois": -449,
+   "perda": 481,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1br1/p1p2p2/2pp3p/4p3/6q1/3P1NNP/PPPQ1P1P/4RRK1 b - - 0 16",
+   "explicacao": "Com Qxf3, sua dama tomava o cavalo em f3. Você jogou Qxh3 e deixou passar.",
+   "aceitos": [
+    "g4f3"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "fxe5",
+   "melhor": "Qxf3+",
+   "melhor_uci": "f5f3",
+   "linha": "24... Qxf3+ 25. Rg2 Rxe5 26. h3 Qxh3+",
+   "resposta": "Rg3",
+   "antes": 1500,
+   "depois": 954,
+   "perda": 546,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "2k1rb2/p1p5/2pp1p2/4Pq2/8/5N2/PPP2P1P/6RK b - - 0 24",
+   "explicacao": "Você tinha mate forçado começando com Qxf3+ (24... Qxf3+ 25. Rg2 Rxe5 26. h3 Qxh3+). Jogou fxe5.",
+   "aceitos": [
+    "f5f3"
+   ]
+  }
+ ]
+}

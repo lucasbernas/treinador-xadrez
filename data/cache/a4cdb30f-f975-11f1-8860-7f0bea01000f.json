@@ -1,0 +1,57 @@
+{
+ "id": "a4cdb30f-f975-11f1-8860-7f0bea01000f",
+ "link": "https://www.chess.com/game/live/a4cdb30f-f975-11f1-8860-7f0bea01000f",
+ "data": "2026-12-16",
+ "cor": "pretas",
+ "adversario": "tovedshd",
+ "meu_rating": 498,
+ "rating_adv": 504,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense",
+ "lances": 14,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 388.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 4,
+   "jogado": "Nxd5",
+   "melhor": "e4",
+   "melhor_uci": "e5e4",
+   "linha": "4... e4 5. Qe2 Bb4 6. O-O O-O",
+   "resposta": "Nxe5",
+   "antes": -17,
+   "depois": -172,
+   "perda": 155,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/3Pp3/2B5/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+   "explicacao": "Depois de Nxd5, o cavalo dele tomava o peão (Nxe5). Pergunte sempre: o que ele ameaça? O certo era e4.",
+   "aceitos": [
+    "e5e4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "O-O-O",
+   "melhor": "Nxc3",
+   "melhor_uci": "d5c3",
+   "linha": "8... Nxc3 9. Qd3 Bxc4 10. Qxc4 Nd5",
+   "resposta": "O-O",
+   "antes": 587,
+   "depois": -106,
+   "perda": 693,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r3kb1r/pppq1ppp/4b3/3n4/2BP4/2N5/PPP2PPP/R1BQK2R b KQkq - 1 8",
+   "explicacao": "Com Nxc3, seu cavalo tomava o cavalo em c3. Você jogou O-O-O e deixou passar.",
+   "aceitos": [
+    "d5c3"
+   ]
+  }
+ ]
+}

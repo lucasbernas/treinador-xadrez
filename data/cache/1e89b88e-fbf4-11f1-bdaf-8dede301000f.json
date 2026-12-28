@@ -1,0 +1,335 @@
+{
+ "id": "1e89b88e-fbf4-11f1-bdaf-8dede301000f",
+ "link": "https://www.chess.com/game/live/1e89b88e-fbf4-11f1-bdaf-8dede301000f",
+ "data": "2026-12-19",
+ "cor": "brancas",
+ "adversario": "vincpr0",
+ "meu_rating": 490,
+ "rating_adv": 488,
+ "resultado": "empate",
+ "termino": "Game drawn by stalemate",
+ "abertura": "Caro Kann Defense",
+ "lances": 62,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 34.5,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 18,
+   "jogado": "h3",
+   "melhor": "Qxf7+",
+   "melhor_uci": "c4f7",
+   "linha": "18. Qxf7+ Kh7 19. e5 Bh5 20. Qc4",
+   "resposta": "Be6",
+   "antes": 318,
+   "depois": -26,
+   "perda": 344,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2rqr1k1/pp1n1pp1/5n1p/2p5/2Q1P1b1/1BN2N2/PPP3PP/2KR3R w - - 2 18",
+   "explicacao": "Com Qxf7+, sua dama tomava o peão em f7. Você jogou h3 e deixou passar.",
+   "aceitos": [
+    "c4f7"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Nd5",
+   "melhor": "Qe2",
+   "melhor_uci": "c4e2",
+   "linha": "19. Qe2 Bxb3 20. cxb3 Re6 21. e5",
+   "resposta": "Bxd5",
+   "antes": -26,
+   "depois": -452,
+   "perda": 426,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2rqr1k1/pp1n1pp1/4bn1p/2p5/2Q1P3/1BN2N1P/PPP3P1/2KR3R w - - 1 19",
+   "explicacao": "Depois de Nd5, o bispo dele tomava o cavalo (Bxd5). Pergunte sempre: o que ele ameaça? O certo era Qe2.",
+   "aceitos": [
+    "c4e2",
+    "c4b5",
+    "c4f1"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Qb5",
+   "melhor": "Nxe5",
+   "melhor_uci": "f3e5",
+   "linha": "20. Nxe5 Bxd5 21. exd5 Rxe5 22. d6",
+   "resposta": "Nxe4",
+   "antes": 24,
+   "depois": -137,
+   "perda": 161,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2rqr1k1/pp3pp1/4bn1p/2pNn3/2Q1P3/1B3N1P/PPP3P1/2KR3R w - - 3 20",
+   "explicacao": "Com Nxe5, seu cavalo tomava o cavalo em e5. Você jogou Qb5 e deixou passar.",
+   "aceitos": [
+    "f3e5",
+    "c4c3"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Qe2",
+   "melhor": "Qxb7",
+   "melhor_uci": "b5b7",
+   "linha": "22. Qxb7 Bxd5 23. Bxd5 Nxd5 24. Rxd5",
+   "resposta": "Bxd5",
+   "antes": 108,
+   "depois": -430,
+   "perda": 538,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2rqr1k1/1p3pp1/p3bn1p/1QpN4/4P3/1B3P1P/PPP5/2KR3R w - - 0 22",
+   "explicacao": "Com Qxb7, sua dama tomava o peão em b7. Você jogou Qe2 e deixou passar.",
+   "aceitos": [
+    "b5b7"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Rhg1",
+   "melhor": "Ne3",
+   "melhor_uci": "d5e3",
+   "linha": "23. Ne3 Qc7 24. Bxe6 fxe6 25. Qh2",
+   "resposta": "c4",
+   "antes": -4,
+   "depois": -365,
+   "perda": 361,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2rqr1k1/5pp1/p3bn1p/1ppN4/4P3/1B3P1P/PPP1Q3/2KR3R w - - 0 23",
+   "explicacao": "Rhg1 piorou sua posição. Melhor era Ne3 (23. Ne3 Qc7 24. Bxe6 fxe6 25. Qh2).",
+   "aceitos": [
+    "d5e3",
+    "d5f4"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "exd5",
+   "melhor": "Bxd5",
+   "melhor_uci": "b3d5",
+   "linha": "24. Bxd5 Qf6 25. Qe3 Rcd8 26. Bc6",
+   "resposta": "Bf5",
+   "antes": -25,
+   "depois": -242,
+   "perda": 217,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2rqr1k1/5pp1/p3b2p/1ppn4/4P3/1B3P1P/PPP1Q3/2KR2R1 w - - 0 24",
+   "explicacao": "Com Bxd5, seu bispo tomava o cavalo em d5. Você jogou exd5 e deixou passar.",
+   "aceitos": [
+    "b3d5",
+    "e2g2"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "Qd6",
+   "melhor": "d6",
+   "melhor_uci": "d5d6",
+   "linha": "26. d6 Rcd8 27. Bd5 g5 28. Bc6",
+   "resposta": "c4",
+   "antes": 161,
+   "depois": -514,
+   "perda": 675,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2r1r1k1/5pp1/p6p/1ppP4/7q/1B3P1b/PPP4Q/2KR2R1 w - - 2 26",
+   "explicacao": "Qd6 piorou sua posição. Melhor era d6 (26. d6 Rcd8 27. Bd5 g5 28. Bc6).",
+   "aceitos": [
+    "c2c3",
+    "d5d6"
+   ]
+  },
+  {
+   "lance": 29,
+   "jogado": "Rge1",
+   "melhor": "Qxh6",
+   "melhor_uci": "a6h6",
+   "linha": "29. Qxh6 Qe3+ 30. Qxe3 Rxe3 31. Rd4",
+   "resposta": "Rxe1",
+   "antes": -543,
+   "depois": -1239,
+   "perda": 696,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r1r1k1/5pp1/Q6p/3P4/p1p5/5P1b/PPP2q2/2KR2R1 w - - 1 29",
+   "explicacao": "Com Qxh6, sua dama tomava o peão em h6. Você jogou Rge1 e deixou passar.",
+   "aceitos": [
+    "a6h6"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "Qxc8+",
+   "melhor": "Qa5",
+   "melhor_uci": "a6a5",
+   "linha": "30. Qa5 Rxd1+ 31. Kxd1 Qxf3+ 32. Kc1",
+   "resposta": "Bxc8",
+   "antes": -1247,
+   "depois": -1500,
+   "perda": 253,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2r3k1/5pp1/Q6p/3P4/p1p5/5P1b/PPP2q2/2KRr3 w - - 0 30",
+   "explicacao": "Depois de Qxc8+, o bispo dele tomava a dama (Bxc8). Pergunte sempre: o que ele ameaça? O certo era Qa5.",
+   "aceitos": [
+    "a6a5",
+    "b2b3",
+    "a6b6"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "Qxh3",
+   "melhor": "Qe8",
+   "melhor_uci": "c8e8",
+   "linha": "31. Qe8 Rxe8 32. d6 Qxf3 33. a3",
+   "resposta": "Qe3+",
+   "antes": -1118,
+   "depois": -1500,
+   "perda": 382,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "2Q5/5ppk/7p/3P4/p1p5/5P1b/PPP2q2/2KRr3 w - - 1 31",
+   "explicacao": "Depois de Qxh3, ele tinha mate começando com Qe3+. O certo era Qe8.",
+   "aceitos": [
+    "b2b3"
+   ]
+  },
+  {
+   "lance": 35,
+   "jogado": "axb3",
+   "melhor": "cxb3",
+   "melhor_uci": "c2b3",
+   "linha": "35. cxb3 Qd4+ 36. Ke2 a3 37. Qe4",
+   "resposta": "Qd4+",
+   "antes": -53,
+   "depois": -561,
+   "perda": 508,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/5pk1/7p/3P1Qp1/p7/1p3P2/P1P2q2/3K4 w - - 0 35",
+   "explicacao": "Com cxb3, seu peão tomava o peão em b3. Você jogou axb3 e deixou passar.",
+   "aceitos": [
+    "c2b3",
+    "f5e5"
+   ]
+  },
+  {
+   "lance": 46,
+   "jogado": "Qh7+",
+   "melhor": "Qd5+",
+   "melhor_uci": "g8d5",
+   "linha": "46. Qd5+ Kg6 47. Ke4 f5+ 48. Ke5",
+   "resposta": "Ke6",
+   "antes": 1500,
+   "depois": 729,
+   "perda": 771,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "6Q1/8/5p2/5k1p/8/5K2/8/8 w - - 4 46",
+   "explicacao": "Você tinha mate forçado começando com Qd5+ (46. Qd5+ Kg6 47. Ke4 f5+ 48. Ke5). Jogou Qh7+.",
+   "aceitos": [
+    "g8d5"
+   ]
+  },
+  {
+   "lance": 47,
+   "jogado": "Qg7+",
+   "melhor": "Qg8+",
+   "melhor_uci": "h7g8",
+   "linha": "47. Qg8+ Kf5 48. Qd5+ Kg6 49. Ke4",
+   "resposta": "Kf5",
+   "antes": 1500,
+   "depois": 780,
+   "perda": 720,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "8/7Q/5p2/6kp/8/5K2/8/8 w - - 6 47",
+   "explicacao": "Você tinha mate forçado começando com Qg8+ (47. Qg8+ Kf5 48. Qd5+ Kg6 49. Ke4). Jogou Qg7+.",
+   "aceitos": [
+    "h7g8",
+    "h7e4",
+    "h7d7"
+   ]
+  },
+  {
+   "lance": 48,
+   "jogado": "Kg3",
+   "melhor": "Qe7",
+   "melhor_uci": "g7e7",
+   "linha": "48. Qe7 h4 49. Qe4+ Kg5 50. Qg4+",
+   "resposta": "Ke5",
+   "antes": 936,
+   "depois": 716,
+   "perda": 220,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "8/6Q1/5p2/5k1p/8/5K2/8/8 w - - 8 48",
+   "explicacao": "Kg3 piorou sua posição. Melhor era Qe7 (48. Qe7 h4 49. Qe4+ Kg5 50. Qg4+).",
+   "aceitos": [
+    "g7e7"
+   ]
+  },
+  {
+   "lance": 51,
+   "jogado": "Kf4",
+   "melhor": "Qh8",
+   "melhor_uci": "g7h8",
+   "linha": "51. Qh8 Ke5 52. Kf3 Kf5 53. Qg7",
+   "resposta": "Kd5",
+   "antes": 1088,
+   "depois": 807,
+   "perda": 281,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "8/6Q1/4kp2/8/6K1/8/8/8 w - - 3 51",
+   "explicacao": "Kf4 piorou sua posição. Melhor era Qh8 (51. Qh8 Ke5 52. Kf3 Kf5 53. Qg7).",
+   "aceitos": [
+    "g4f4"
+   ]
+  },
+  {
+   "lance": 53,
+   "jogado": "Qxf5+",
+   "melhor": "Qg2+",
+   "melhor_uci": "g6g2",
+   "linha": "53. Qg2+ Kc5 54. Qb2 Kd5 55. Kxf5",
+   "resposta": "Kc4",
+   "antes": 1500,
+   "depois": 741,
+   "perda": 759,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/8/6Q1/3k1p2/5K2/8/8/8 w - - 2 53",
+   "explicacao": "Com Qg2+, sua dama dava xeque em g2. Você jogou Qxf5+ e deixou passar.",
+   "aceitos": [
+    "g6g7",
+    "g6b6"
+   ]
+  }
+ ]
+}

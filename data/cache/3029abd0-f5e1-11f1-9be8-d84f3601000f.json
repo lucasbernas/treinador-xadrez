@@ -1,0 +1,176 @@
+{
+ "id": "3029abd0-f5e1-11f1-9be8-d84f3601000f",
+ "link": "https://www.chess.com/game/live/3029abd0-f5e1-11f1-9be8-d84f3601000f",
+ "data": "2026-12-12",
+ "cor": "pretas",
+ "adversario": "Waldobebe1",
+ "meu_rating": 448,
+ "rating_adv": 467,
+ "resultado": "derrota",
+ "termino": "Waldobebe1 won by checkmate",
+ "abertura": "Queens Pawn Opening Accelerated London System 2...Nc6",
+ "lances": 25,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 190.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "O-O-O",
+   "melhor": "Nh5",
+   "melhor_uci": "f6h5",
+   "linha": "7... Nh5 8. Nbd2 Nxf4 9. exf4 Bh6",
+   "resposta": "b4",
+   "antes": -57,
+   "depois": -247,
+   "perda": 190,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r3kb1r/pppqpp1p/2n1bnp1/3p4/3P1B2/2PBPN2/PP3PPP/RN1Q1RK1 b kq - 4 7",
+   "explicacao": "O-O-O piorou sua posição. Melhor era Nh5 (7... Nh5 8. Nbd2 Nxf4 9. exf4 Bh6).",
+   "aceitos": [
+    "f6h5"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Bg4",
+   "melhor": "Ne8",
+   "melhor_uci": "f6e8",
+   "linha": "11... Ne8 12. Bxg7 Nxg7 13. a4 h5",
+   "resposta": "f3",
+   "antes": -211,
+   "depois": -382,
+   "perda": 171,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr3r/pppqppb1/4bnpp/3pB3/1P1P4/2PBP3/P2N1PPP/R2Q1RK1 b - - 0 11",
+   "explicacao": "Bg4 piorou sua posição. Melhor era Ne8 (11... Ne8 12. Bxg7 Nxg7 13. a4 h5).",
+   "aceitos": [
+    "f6h5",
+    "f6e8",
+    "c8b8"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Bh5",
+   "melhor": "Bf5",
+   "melhor_uci": "g4f5",
+   "linha": "12... Bf5 13. e4 Be6 14. Nb3 Qa4",
+   "resposta": "Nb3",
+   "antes": -332,
+   "depois": -496,
+   "perda": 164,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr3r/pppqppb1/5npp/3pB3/1P1P2b1/2PBPP2/P2N2PP/R2Q1RK1 b - - 0 12",
+   "explicacao": "Bh5 piorou sua posição. Melhor era Bf5 (12... Bf5 13. e4 Be6 14. Nb3 Qa4).",
+   "aceitos": [
+    "g4f5",
+    "g4e6"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Rhf8",
+   "melhor": "Ne8",
+   "melhor_uci": "f6e8",
+   "linha": "14... Ne8 15. Bxg7 Nxg7 16. Rc1 Bg6",
+   "resposta": "Nb3",
+   "antes": -346,
+   "depois": -544,
+   "perda": 198,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr3r/pppqppb1/5n1p/3pB1pb/PPPP4/3BPP2/3N2PP/R2Q1RK1 b - - 0 14",
+   "explicacao": "Rhf8 piorou sua posição. Melhor era Ne8 (14... Ne8 15. Bxg7 Nxg7 16. Rc1 Bg6).",
+   "aceitos": [
+    "f6e8",
+    "d5c4",
+    "h8g8"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "c6",
+   "melhor": "Ne8",
+   "melhor_uci": "f6e8",
+   "linha": "15... Ne8 16. Bxg7 Nxg7 17. b5 Qe6",
+   "resposta": "b5",
+   "antes": -372,
+   "depois": -538,
+   "perda": 166,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr1r2/pppqppb1/5n1p/2PpB1pb/PP1P4/3BPP2/3N2PP/R2Q1RK1 b - - 0 15",
+   "explicacao": "c6 piorou sua posição. Melhor era Ne8 (15... Ne8 16. Bxg7 Nxg7 17. b5 Qe6).",
+   "aceitos": [
+    "f6e8"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "h5",
+   "melhor": "gxf3",
+   "melhor_uci": "g4f3",
+   "linha": "20... gxf3 21. Qa5 Ne8 22. Bf4 fxg2",
+   "resposta": "Qa5",
+   "antes": -739,
+   "depois": -908,
+   "perda": 169,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1r2/pp2ppb1/4qnbp/1BPpB3/P2P2p1/2Q1PP2/3N2PP/R4RK1 b - - 5 20",
+   "explicacao": "Com gxf3, seu peão tomava o peão em f3. Você jogou h5 e deixou passar.",
+   "aceitos": [
+    "f6e8"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Ne8",
+   "melhor": "Bxe3+",
+   "melhor_uci": "h6e3",
+   "linha": "22... Bxe3+ 23. Kh1 bxc6 24. Bxc6 Bxd2",
+   "resposta": "cxb7+",
+   "antes": -954,
+   "depois": -1209,
+   "perda": 255,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1r2/pp2pp2/2P1qnbb/1B1pB2p/P2P2p1/2Q1PP2/3N2PP/2R2RK1 b - - 0 22",
+   "explicacao": "Com Bxe3+, seu bispo tomava o peão em e3. Você jogou Ne8 e deixou passar.",
+   "aceitos": [
+    "h6e3"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Qxc6",
+   "melhor": "Ka6",
+   "melhor_uci": "b7a6",
+   "linha": "24... Ka6 25. Nb3 Bxe3+ 26. Qxe3 Qxc6",
+   "resposta": "Qxc6#",
+   "antes": -1267,
+   "depois": -1500,
+   "perda": 233,
+   "grave": false,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "3rnr2/pk2pp2/2B1q1bb/3pB2p/P2P2p1/2Q1PP2/3N2PP/2R2RK1 b - - 1 24",
+   "explicacao": "Depois de Qxc6, ele tinha mate começando com Qxc6#. O certo era Ka6.",
+   "aceitos": [
+    "b7a6"
+   ]
+  }
+ ]
+}

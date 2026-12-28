@@ -1,0 +1,229 @@
+{
+ "id": "15d3c74a-013d-11f2-924d-f9fbe301000f",
+ "link": "https://www.chess.com/game/live/15d3c74a-013d-11f2-924d-f9fbe301000f",
+ "data": "2026-12-26",
+ "cor": "brancas",
+ "adversario": "SF963",
+ "meu_rating": 479,
+ "rating_adv": 487,
+ "resultado": "derrota",
+ "termino": "SF963 won by resignation",
+ "abertura": "Vienna Game Max Lange Defense 3.Bc4",
+ "lances": 37,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 10.7,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "d3",
+   "melhor": "Nd5",
+   "melhor_uci": "c3d5",
+   "linha": "6. Nd5 Qd8 7. d4 exd4 8. Bxh6",
+   "resposta": "Ne7",
+   "antes": 560,
+   "depois": 310,
+   "perda": 250,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1b1k2r/pppp1ppp/2n2q1n/2b1p3/2B1P3/2N2N2/PPPP1PPP/R1BQ1RK1 w kq - 8 6",
+   "explicacao": "d3 piorou sua posição. Melhor era Nd5 (6. Nd5 Qd8 7. d4 exd4 8. Bxh6).",
+   "aceitos": [
+    "c3d5"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Bg5",
+   "melhor": "Nxc7+",
+   "melhor_uci": "d5c7",
+   "linha": "8. Nxc7+ Ke7 9. b4 Bg4 10. bxc5",
+   "resposta": "Bg4",
+   "antes": 675,
+   "depois": 192,
+   "perda": 483,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b1k2r/ppp2ppp/2np2qn/2bNp3/2B1P3/3P1N2/PPP2PPP/R1BQ1RK1 w kq - 2 8",
+   "explicacao": "Com Nxc7+, seu cavalo tomava o peão em c7. Você jogou Bg5 e deixou passar.",
+   "aceitos": [
+    "d5c7"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Bh4",
+   "melhor": "Bxh6",
+   "melhor_uci": "g5h6",
+   "linha": "9. Bxh6 Bh3 10. Nh4 Qxh6 11. Nxc7+",
+   "resposta": "Bb6",
+   "antes": 451,
+   "depois": 161,
+   "perda": 290,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b1k2r/ppp3pp/2np1pqn/2bNp1B1/2B1P3/3P1N2/PPP2PPP/R2Q1RK1 w kq - 0 9",
+   "explicacao": "Com Bxh6, seu bispo tomava o cavalo em h6. Você jogou Bh4 e deixou passar.",
+   "aceitos": [
+    "g5h6"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Qxg4",
+   "melhor": "gxh3",
+   "melhor_uci": "g2h3",
+   "linha": "12. gxh3 Qxd1 13. Raxd1 f4 14. Bxf4",
+   "resposta": "Bxg4",
+   "antes": 707,
+   "depois": 273,
+   "perda": 434,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3k2r/ppp3pp/2np3n/2bNpp2/2B1P1qN/3P2Bb/PPP2PPP/R2Q1RK1 w kq - 2 12",
+   "explicacao": "Com gxh3, seu peão tomava o bispo em h3. Você jogou Qxg4 e deixou passar.",
+   "aceitos": [
+    "g2h3"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "a3",
+   "melhor": "Nxf5",
+   "melhor_uci": "h4f5",
+   "linha": "16. Nxf5 Nxf5 17. exf5 Nd4 18. Be6",
+   "resposta": "f4",
+   "antes": 740,
+   "depois": 384,
+   "perda": 356,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "N2k1r2/pp4pp/2np3n/2b1pp1b/2B1P2N/3P2BP/PPP2PP1/R4RK1 w - - 1 16",
+   "explicacao": "Com Nxf5, seu cavalo tomava o peão em f5. Você jogou a3 e deixou passar.",
+   "aceitos": [
+    "h4f5"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "b4",
+   "melhor": "gxf3",
+   "melhor_uci": "g2f3",
+   "linha": "19. gxf3 Nd4 20. Kg2 Nxf3 21. c3",
+   "resposta": "Bd4",
+   "antes": 699,
+   "depois": 531,
+   "perda": 168,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "N2k1r2/pp4pp/2np3n/2b1p3/2B1P3/P2P1b1P/1PP2PPB/R4RK1 w - - 0 19",
+   "explicacao": "Com gxf3, seu peão tomava o bispo em f3. Você jogou b4 e deixou passar.",
+   "aceitos": [
+    "g2f3"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "b5",
+   "melhor": "exf7+",
+   "melhor_uci": "e6f7",
+   "linha": "30. exf7+ Kd7 31. Be6+ Ke7 32. Bxf5+",
+   "resposta": "Ng5",
+   "antes": 1360,
+   "depois": 957,
+   "perda": 403,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "N7/ppB1knpp/2n1P3/5r1b/1PBpR3/P2P3P/5PP1/4R1K1 w - - 3 30",
+   "explicacao": "Com exf7+, seu peão tomava o cavalo em f7. Você jogou b5 e deixou passar.",
+   "aceitos": [
+    "e6f7"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "Rxe5",
+   "melhor": "exf7",
+   "melhor_uci": "e6f7",
+   "linha": "31. exf7 Bxf7 32. Bxe5 Rxe5 33. Rxe5+",
+   "resposta": "Rxe5",
+   "antes": 1128,
+   "depois": 944,
+   "perda": 184,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "N7/ppB1knpp/4P3/1P2nr1b/2BpR3/P2P3P/5PP1/4R1K1 w - - 1 31",
+   "explicacao": "Com exf7, seu peão tomava o cavalo em f7. Você jogou Rxe5 e deixou passar.",
+   "aceitos": [
+    "e6f7"
+   ]
+  },
+  {
+   "lance": 32,
+   "jogado": "a4",
+   "melhor": "Bxe5",
+   "melhor_uci": "c7e5",
+   "linha": "32. Bxe5 Rxe5 33. Rxe5 g5 34. Re1",
+   "resposta": "Nxc4",
+   "antes": 945,
+   "depois": 593,
+   "perda": 352,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "N7/ppB1k1pp/4P3/1P2nr1b/2Bp4/P2P3P/5PP1/4R1K1 w - - 0 32",
+   "explicacao": "Com Bxe5, seu bispo tomava o cavalo em e5. Você jogou a4 e deixou passar.",
+   "aceitos": [
+    "c7e5"
+   ]
+  },
+  {
+   "lance": 33,
+   "jogado": "Re2",
+   "melhor": "Bxd3",
+   "melhor_uci": "c4d3",
+   "linha": "33. Bxd3 Rf8 34. Bg3 Rxa8 35. Bh4+",
+   "resposta": "Bxe2",
+   "antes": 866,
+   "depois": -285,
+   "perda": 1151,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "N7/ppB1k1pp/4P3/1P3r1b/P1Bp4/3n3P/5PP1/4R1K1 w - - 0 33",
+   "explicacao": "Com Bxd3, seu bispo tomava o cavalo em d3. Você jogou Re2 e deixou passar.",
+   "aceitos": [
+    "c7d8",
+    "c4d3"
+   ]
+  },
+  {
+   "lance": 36,
+   "jogado": "Nd5+",
+   "melhor": "Nc8+",
+   "melhor_uci": "b6c8",
+   "linha": "36. Nc8+ Kf6 37. e7 Rf1+ 38. Kh2",
+   "resposta": "Kxe6",
+   "antes": 297,
+   "depois": -382,
+   "perda": 679,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/1pB1k1pp/1N2P3/8/P1Bp4/3n3P/4brP1/6K1 w - - 0 36",
+   "explicacao": "Com Nc8+, seu cavalo dava xeque em c8. Você jogou Nd5+ e deixou passar.",
+   "aceitos": [
+    "b6c8"
+   ]
+  }
+ ]
+}

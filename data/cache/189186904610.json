@@ -1,0 +1,119 @@
+{
+ "id": "189186904610",
+ "link": "https://www.chess.com/game/live/189186904610",
+ "data": "2026-12-09",
+ "cor": "pretas",
+ "adversario": "BOchooo",
+ "meu_rating": 500,
+ "rating_adv": 502,
+ "resultado": "derrota",
+ "termino": "won on time",
+ "abertura": "",
+ "lances": 34,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": true,
+ "tempo_final": null,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "Nbd7",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "7... exd4 8. Nxd4 Re8 9. Bg5 Nbd7",
+   "resposta": "dxc5",
+   "antes": 35,
+   "depois": -387,
+   "perda": 422,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pp3ppp/2pp1n2/2b1p3/2BPP3/2N2N2/PPP2PPP/R1BQ1RK1 b - - 0 7",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou Nbd7 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Ng4",
+   "melhor": "h6",
+   "melhor_uci": "h7h6",
+   "linha": "13... h6 14. Be3 Qa5 15. Bb3 b5",
+   "resposta": "Rxd7",
+   "antes": -507,
+   "depois": -675,
+   "perda": 168,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1r1k1/pp1n1ppp/2pR1n2/2q1p1B1/2B1P3/2NQ1N2/PPP2PPP/5RK1 b - - 2 13",
+   "explicacao": "Depois de Ng4, a torre dele tomava o cavalo (Rxd7). Pergunte sempre: o que ele ameaça? O certo era h6.",
+   "aceitos": [
+    "d7b6",
+    "h7h6",
+    "b7b5"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "h6",
+   "melhor": "Rf8",
+   "melhor_uci": "e8f8",
+   "linha": "16... Rf8 17. Bb3 Nf4 18. Qd1 a5",
+   "resposta": "Bxf7+",
+   "antes": -585,
+   "depois": -858,
+   "perda": 273,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1r1k1/pp1n1ppp/2pR4/2q1p1Nn/2B1P2B/2NQ3P/PPP2PP1/5RK1 b - - 4 16",
+   "explicacao": "Depois de h6, o bispo dele tomava o peão (Bxf7+). Pergunte sempre: o que ele ameaça? O certo era Rf8.",
+   "aceitos": [
+    "e8f8",
+    "e8e7"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Ng3",
+   "melhor": "hxg5",
+   "melhor_uci": "h6g5",
+   "linha": "18... hxg5 19. Bxg5 Nf4 20. Bxf4 exf4",
+   "resposta": "Nf7+",
+   "antes": -802,
+   "depois": -1245,
+   "perda": 443,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b1B2k/pp1n2p1/2pR3p/2q1p1Nn/4P2B/2NQ3P/PPP2PP1/5RK1 b - - 0 18",
+   "explicacao": "Com hxg5, seu peão tomava o cavalo em g5. Você jogou Ng3 e deixou passar.",
+   "aceitos": [
+    "h6g5"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "c5",
+   "melhor": "a6",
+   "melhor_uci": "a7a6",
+   "linha": "30... a6 31. Rd1 Qxe7 32. Qxe7 c5",
+   "resposta": "Qxf8+",
+   "antes": -943,
+   "depois": -1130,
+   "perda": 187,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "3Q1nk1/p3Bqp1/2p5/1p2p3/1P2P2P/P1N5/2P2PP1/4R1K1 b - - 0 30",
+   "explicacao": "Depois de c5, a dama dele tomava o cavalo (Qxf8+). Pergunte sempre: o que ele ameaça? O certo era a6.",
+   "aceitos": [
+    "a7a6",
+    "f7e7",
+    "f7f4"
+   ]
+  }
+ ]
+}

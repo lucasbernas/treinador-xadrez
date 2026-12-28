@@ -1,0 +1,171 @@
+{
+ "id": "188973899850",
+ "link": "https://www.chess.com/game/live/188973899850",
+ "data": "2026-12-07",
+ "cor": "brancas",
+ "adversario": "jlopatko",
+ "meu_rating": 588,
+ "rating_adv": 615,
+ "resultado": "derrota",
+ "termino": "won by resignation",
+ "abertura": "",
+ "lances": 35,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": null,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 4,
+   "jogado": "Bb3",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "4. exd5 Nxd5 5. Nf3 Nc6 6. O-O",
+   "resposta": "dxe4",
+   "antes": 58,
+   "depois": -142,
+   "perda": 200,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq - 0 4",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou Bb3 e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Rd1",
+   "melhor": "Nxe4",
+   "melhor_uci": "c3e4",
+   "linha": "10. Nxe4 Bxe4 11. Bxf7+ Ke7 12. Bb3",
+   "resposta": "Nc5",
+   "antes": 0,
+   "depois": -265,
+   "perda": 265,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r3k2r/ppp2ppp/2nb4/4pb2/4n3/1BN2N2/PPP1KPPP/R1B4R w kq - 6 10",
+   "explicacao": "Com Nxe4, seu cavalo tomava o cavalo em e4. Você jogou Rd1 e deixou passar.",
+   "aceitos": [
+    "c3e4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Bd5",
+   "melhor": "Nxe4",
+   "melhor_uci": "c3e4",
+   "linha": "11. Nxe4 Bxe4 12. Ng5 Bg6 13. Nxf7",
+   "resposta": "Nxc3+",
+   "antes": -81,
+   "depois": -294,
+   "perda": 213,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/ppp2ppp/2nb4/4pb2/4n3/1BN2N2/PPP1KPPP/R1BR4 w - - 8 11",
+   "explicacao": "Com Nxe4, seu cavalo tomava o cavalo em e4. Você jogou Bd5 e deixou passar.",
+   "aceitos": [
+    "c3e4"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Nxe4",
+   "melhor": "Bxe4",
+   "melhor_uci": "d5e4",
+   "linha": "13. Bxe4 Rhe8 14. Kf3 Bd7 15. Rxd4",
+   "resposta": "Bxh2",
+   "antes": 208,
+   "depois": 12,
+   "perda": 196,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/ppp2ppp/3b4/3B1b2/3pn3/2N5/PPP1KPPP/R1BR4 w - - 0 13",
+   "explicacao": "Com Bxe4, seu bispo tomava o cavalo em e4. Você jogou Nxe4 e deixou passar.",
+   "aceitos": [
+    "d5e4"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "f3",
+   "melhor": "Rxd4",
+   "melhor_uci": "d1d4",
+   "linha": "14. Rxd4 Be5 15. Rd3 c6 16. Bxf7",
+   "resposta": "Rxd5",
+   "antes": 46,
+   "depois": -311,
+   "perda": 357,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/ppp2ppp/8/3B1b2/3pN3/8/PPP1KPPb/R1BR4 w - - 0 14",
+   "explicacao": "Com Rxd4, sua torre tomava o peão em d4. Você jogou f3 e deixou passar.",
+   "aceitos": [
+    "d1d4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Ng5",
+   "melhor": "g3",
+   "melhor_uci": "g2g3",
+   "linha": "15. g3 Re8 16. Kf2 Bxe4 17. fxe4",
+   "resposta": "Bxc2",
+   "antes": -297,
+   "depois": -533,
+   "perda": 236,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2k4r/ppp2ppp/8/3r1b2/3pN3/5P2/PPP1K1Pb/R1BR4 w - - 0 15",
+   "explicacao": "Depois de Ng5, o bispo dele tomava o peão (Bxc2). Pergunte sempre: o que ele ameaça? O certo era g3.",
+   "aceitos": [
+    "g2g3"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Kd3",
+   "melhor": "Kf3",
+   "melhor_uci": "e2f3",
+   "linha": "18. Kf3 Re6 19. g3 h5 20. Kg2",
+   "resposta": "Rg4",
+   "antes": -375,
+   "depois": -531,
+   "perda": 156,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2k5/ppp2ppp/8/3r4/3pr3/8/PPP1K1Pb/R1BR4 w - - 0 18",
+   "explicacao": "Kd3 piorou sua posição. Melhor era Kf3 (18. Kf3 Re6 19. g3 h5 20. Kg2).",
+   "aceitos": [
+    "e2f3"
+   ]
+  },
+  {
+   "lance": 32,
+   "jogado": "Rf1",
+   "melhor": "c4",
+   "melhor_uci": "c3c4",
+   "linha": "32. c4 Rde5 33. cxb5 Rxb5 34. Rb1",
+   "resposta": "dxc3+",
+   "antes": -276,
+   "depois": -640,
+   "perda": 364,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/6R1/1kp5/1p1r4/p2p1p2/2P1r3/PP1K2P1/2R5 w - - 0 32",
+   "explicacao": "Depois de Rf1, o peão dele tomava o peão (dxc3+). Pergunte sempre: o que ele ameaça? O certo era c4.",
+   "aceitos": [
+    "c3c4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "id": "5b33f18e-ffcf-11f1-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/5b33f18e-ffcf-11f1-9b36-feb61c01000f",
+ "data": "2026-12-24",
+ "cor": "pretas",
+ "adversario": "ApdMaks",
+ "meu_rating": 487,
+ "rating_adv": 495,
+ "resultado": "derrota",
+ "termino": "ApdMaks won on time",
+ "abertura": "Center Game Accepted Paulsen Attack",
+ "lances": 45,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": true,
+ "tempo_final": 0.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 14,
+   "jogado": "Qd6",
+   "melhor": "Qh4",
+   "melhor_uci": "d4h4",
+   "linha": "14... Qh4 15. Qxh4 Bxh4 16. Be4 f5",
+   "resposta": "Bh6",
+   "antes": 89,
+   "depois": -117,
+   "perda": 206,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r4rk1/ppp1bppp/4b3/4p3/1n1q4/2NBB1Q1/PPP2PPP/R4RK1 b - - 7 14",
+   "explicacao": "Qd6 piorou sua posição. Melhor era Qh4 (14... Qh4 15. Qxh4 Bxh4 16. Be4 f5).",
+   "aceitos": [
+    "d4h4",
+    "d4d8"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Nd5",
+   "melhor": "Nxd3",
+   "melhor_uci": "b4d3",
+   "linha": "15... Nxd3 16. Rxd3 Qb4 17. a3 Qc4",
+   "resposta": "Bh6",
+   "antes": 22,
+   "depois": -326,
+   "perda": 348,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/ppp1bppp/3qb3/4p3/1n6/2NBB1Q1/PPP2PPP/3R1RK1 b - - 9 15",
+   "explicacao": "Com Nxd3, seu cavalo tomava o bispo em d3. Você jogou Nd5 e deixou passar.",
+   "aceitos": [
+    "b4d3"
+   ]
+  },
+  {
+   "lance": 28,
+   "jogado": "g5",
+   "melhor": "e4",
+   "melhor_uci": "e5e4",
+   "linha": "28... e4 29. Kh2 Rfd8 30. Rxd8 Rxd8",
+   "resposta": "Rxe5",
+   "antes": 700,
+   "depois": 336,
+   "perda": 364,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r4r2/p3b1k1/1pp1b1p1/4pp1p/2P4P/1P4P1/P4P2/3RRBK1 b - - 1 28",
+   "explicacao": "Depois de g5, a torre dele tomava o peão (Rxe5). Pergunte sempre: o que ele ameaça? O certo era e4.",
+   "aceitos": [
+    "e5e4",
+    "g7f6"
+   ]
+  },
+  {
+   "lance": 33,
+   "jogado": "Kh6",
+   "melhor": "Kf7",
+   "melhor_uci": "g7f7",
+   "linha": "33... Kf7 34. Kh2 h4 35. gxh4 Be7",
+   "resposta": "Rd6",
+   "antes": 793,
+   "depois": 639,
+   "perda": 154,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r5r1/p5k1/1pp1bb2/5p1p/2P1pP2/1P4PB/P7/3RR1K1 b - - 2 33",
+   "explicacao": "Kh6 piorou sua posição. Melhor era Kf7 (33... Kf7 34. Kh2 h4 35. gxh4 Be7).",
+   "aceitos": [
+    "g7f7",
+    "a8e8",
+    "f6e7"
+   ]
+  },
+  {
+   "lance": 35,
+   "jogado": "a6",
+   "melhor": "Be7",
+   "melhor_uci": "h4e7",
+   "linha": "35... Be7 36. Kh2 Kg7 37. Re2 Kf7",
+   "resposta": "Rd6",
+   "antes": 755,
+   "depois": 597,
+   "perda": 158,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r5r1/p7/1pp1b2k/5p1p/2P1pP1b/1P2R1PB/P5K1/3R4 b - - 6 35",
+   "explicacao": "a6 piorou sua posição. Melhor era Be7 (35... Be7 36. Kh2 Kg7 37. Re2 Kf7).",
+   "aceitos": [
+    "a8d8",
+    "h4e7",
+    "g8d8"
+   ]
+  },
+  {
+   "lance": 36,
+   "jogado": "c5",
+   "melhor": "Be7",
+   "melhor_uci": "h4e7",
+   "linha": "36... Be7 37. Rxe4 fxe4 38. Bxe6 Rad8",
+   "resposta": "Rd6",
+   "antes": 739,
+   "depois": 142,
+   "perda": 597,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r5r1/8/ppp1b2k/5p1p/2P1pP1b/1P2R1PB/P6K/3R4 b - - 1 36",
+   "explicacao": "c5 piorou sua posição. Melhor era Be7 (36... Be7 37. Rxe4 fxe4 38. Bxe6 Rad8).",
+   "aceitos": [
+    "h4e7",
+    "a8d8"
+   ]
+  },
+  {
+   "lance": 37,
+   "jogado": "Rg7",
+   "melhor": "Rgd8",
+   "melhor_uci": "g8d8",
+   "linha": "37... Rgd8 38. Rxd8 Rxd8 39. Bf1 Kg7",
+   "resposta": "Rd6",
+   "antes": 178,
+   "depois": -77,
+   "perda": 255,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r5r1/8/pp2b2k/2p2p1p/2P1pP1P/1P2R2B/P6K/3R4 b - - 0 37",
+   "explicacao": "Rg7 piorou sua posição. Melhor era Rgd8 (37... Rgd8 38. Rxd8 Rxd8 39. Bf1 Kg7).",
+   "aceitos": [
+    "a8d8",
+    "g8d8",
+    "h6g7"
+   ]
+  },
+  {
+   "lance": 38,
+   "jogado": "Re8",
+   "melhor": "Rg6",
+   "melhor_uci": "g7g6",
+   "linha": "38... Rg6 39. Rg3 Re8 40. Rxb6 a5",
+   "resposta": "Bxf5",
+   "antes": -53,
+   "depois": -645,
+   "perda": 592,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r7/6r1/pp1Rb2k/2p2p1p/2P1pP1P/1P2R2B/P6K/8 b - - 2 38",
+   "explicacao": "Depois de Re8, o bispo dele tomava o peão (Bxf5). Pergunte sempre: o que ele ameaça? O certo era Rg6.",
+   "aceitos": [
+    "g7g6"
+   ]
+  },
+  {
+   "lance": 39,
+   "jogado": "Reg8",
+   "melhor": "Kg6",
+   "melhor_uci": "h6g6",
+   "linha": "39... Kg6 40. Rg3+ Kf6 41. Rg5 Rxg5",
+   "resposta": "Rxe6+",
+   "antes": -38,
+   "depois": -745,
+   "perda": 707,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "4r3/6r1/pR2b2k/2p2p1p/2P1pP1P/1P2R2B/P6K/8 b - - 0 39",
+   "explicacao": "Depois de Reg8, a torre dele tomava o bispo (Rxe6+). Pergunte sempre: o que ele ameaça? O certo era Kg6.",
+   "aceitos": [
+    "h6g6",
+    "g7g6"
+   ]
+  },
+  {
+   "lance": 40,
+   "jogado": "Kh7",
+   "melhor": "Rg6",
+   "melhor_uci": "g7g6",
+   "linha": "40... Rg6 41. Bxf5 Rxe6 42. Bxe6 Re8",
+   "resposta": "Bxf5+",
+   "antes": -731,
+   "depois": -987,
+   "perda": 256,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "6r1/6r1/p3R2k/2p2p1p/2P1pP1P/1P2R2B/P6K/8 b - - 0 40",
+   "explicacao": "Depois de Kh7, o bispo dele tomava o peão (Bxf5+). Pergunte sempre: o que ele ameaça? O certo era Rg6.",
+   "aceitos": [
+    "g7g6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "696a7778-fc34-11f1-97c4-5a9c4001000f",
+ "link": "https://www.chess.com/game/live/696a7778-fc34-11f1-97c4-5a9c4001000f",
+ "data": "2026-12-20",
+ "cor": "pretas",
+ "adversario": "rruuddrraann",
+ "meu_rating": 488,
+ "rating_adv": 482,
+ "resultado": "derrota",
+ "termino": "rruuddrraann won by resignation",
+ "abertura": "Englund Gambit",
+ "lances": 15,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 486.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 2,
+   "jogado": "f6",
+   "melhor": "e4",
+   "melhor_uci": "e5e4",
+   "linha": "2... e4 3. Nfd2 d5 4. c4 c6",
+   "resposta": "e4",
+   "antes": 42,
+   "depois": -197,
+   "perda": 239,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2",
+   "explicacao": "f6 piorou sua posição. Melhor era e4 (2... e4 3. Nfd2 d5 4. c4 c6).",
+   "aceitos": [
+    "e5e4",
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 3,
+   "jogado": "f5",
+   "melhor": "fxe5",
+   "melhor_uci": "f6e5",
+   "linha": "3... fxe5 4. Nxe5 Nf6 5. Nd3 d5",
+   "resposta": "Bf4",
+   "antes": -171,
+   "depois": -392,
+   "perda": 221,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkbnr/pppp2pp/5p2/4P3/8/5N2/PPP1PPPP/RNBQKB1R b KQkq - 0 3",
+   "explicacao": "Com fxe5, seu peão tomava o peão em e5. Você jogou f5 e deixou passar.",
+   "aceitos": [
+    "f6e5",
+    "b8c6"
+   ]
+  },
+  {
+   "lance": 6,
+   "jogado": "Nxe5",
+   "melhor": "d5",
+   "melhor_uci": "d7d5",
+   "linha": "6... d5 7. exd6 Bxd6 8. Bg5 Nge7",
+   "resposta": "Nxe5",
+   "antes": -394,
+   "depois": -751,
+   "perda": 357,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1bqkbnr/pppp2pp/2n5/4P3/4N3/5N2/PPP2PPP/R1BQKB1R b KQkq - 0 6",
+   "explicacao": "Depois de Nxe5, o cavalo dele tomava o cavalo (Nxe5). Pergunte sempre: o que ele ameaça? O certo era d5.",
+   "aceitos": [
+    "d7d5"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "gxf6",
+   "melhor": "Qxf6",
+   "melhor_uci": "d8f6",
+   "linha": "9... Qxf6 10. Qxd5 Bb4+ 11. c3 Rf8",
+   "resposta": "Qh5+",
+   "antes": -782,
+   "depois": -1177,
+   "perda": 395,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkb1r/ppp3pp/5N2/3pN3/2B5/8/PPP2PPP/R1BQK2R b KQkq - 0 9",
+   "explicacao": "Com Qxf6, sua dama tomava o cavalo em f6. Você jogou gxf6 e deixou passar.",
+   "aceitos": [
+    "d8f6"
+   ]
+  }
+ ]
+}

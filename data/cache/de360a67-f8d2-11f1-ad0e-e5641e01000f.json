@@ -1,0 +1,76 @@
+{
+ "id": "de360a67-f8d2-11f1-ad0e-e5641e01000f",
+ "link": "https://www.chess.com/game/live/de360a67-f8d2-11f1-ad0e-e5641e01000f",
+ "data": "2026-12-15",
+ "cor": "brancas",
+ "adversario": "jzmzal",
+ "meu_rating": 480,
+ "rating_adv": 473,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Vienna Game Max Lange Defense 3.Bc4",
+ "lances": 12,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 508.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "f4",
+   "melhor": "dxc4",
+   "melhor_uci": "d3c4",
+   "linha": "6. dxc4 g6 7. Be3 Qd7 8. f3",
+   "resposta": "Be6",
+   "antes": 42,
+   "depois": -677,
+   "perda": 719,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r2qkbnr/ppp2ppp/2np4/4p3/2b1P3/2NP4/PPPB1PPP/R2QK1NR w KQkq - 0 6",
+   "explicacao": "Com dxc4, seu peão tomava o bispo em c4. Você jogou f4 e deixou passar.",
+   "aceitos": [
+    "d3c4"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "Nf3",
+   "melhor": "dxc4",
+   "melhor_uci": "d3c4",
+   "linha": "7. dxc4 Qh4+ 8. Kf1 Nf6 9. Nf3",
+   "resposta": "Be6",
+   "antes": -146,
+   "depois": -621,
+   "perda": 475,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r2qkbnr/ppp2ppp/2np4/8/2b1Pp2/2NP4/PPPB2PP/R2QK1NR w KQkq - 0 7",
+   "explicacao": "Com dxc4, seu peão tomava o bispo em c4. Você jogou Nf3 e deixou passar.",
+   "aceitos": [
+    "d3c4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "O-O",
+   "melhor": "dxc4",
+   "melhor_uci": "d3c4",
+   "linha": "8. dxc4 Qd7 9. Bxf4 Be7 10. Qe2",
+   "resposta": "Be6",
+   "antes": 11,
+   "depois": -706,
+   "perda": 717,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r2qkb1r/ppp2ppp/2np1n2/8/2b1Pp2/2NP1N2/PPPB2PP/R2QK2R w KQkq - 2 8",
+   "explicacao": "Com dxc4, seu peão tomava o bispo em c4. Você jogou O-O e deixou passar.",
+   "aceitos": [
+    "d3c4"
+   ]
+  }
+ ]
+}

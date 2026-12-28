@@ -1,0 +1,60 @@
+{
+ "id": "6261d3e5-020f-11f2-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/6261d3e5-020f-11f2-9b36-feb61c01000f",
+ "data": "2026-12-27",
+ "cor": "pretas",
+ "adversario": "JogadorDeXadrez_7",
+ "meu_rating": 485,
+ "rating_adv": 447,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense Classical Millennium Attack 5...d5",
+ "lances": 16,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 453.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Nd7",
+   "melhor": "Qg5",
+   "melhor_uci": "d8g5",
+   "linha": "6... Qg5 7. Qe2 Qxg2 8. Qf3 Qxf3",
+   "resposta": "Nxd7",
+   "antes": 407,
+   "depois": 52,
+   "perda": 355,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/8/3pN3/4n3/3B4/PPPP1PPP/RNBQK2R b KQkq - 1 6",
+   "explicacao": "Depois de Nd7, o cavalo dele tomava o cavalo (Nxd7). Pergunte sempre: o que ele ameaça? O certo era Qg5.",
+   "aceitos": [
+    "d8g5",
+    "d8e7"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "g6",
+   "melhor": "Bd6",
+   "melhor_uci": "f8d6",
+   "linha": "8... Bd6 9. O-O O-O 10. Nc3 Re8",
+   "resposta": "Qxd5",
+   "antes": 150,
+   "depois": -18,
+   "perda": 168,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r2qkb1r/pppb1ppp/8/3p3Q/4n3/3B4/PPPP1PPP/RNB1K2R b KQkq - 1 8",
+   "explicacao": "Depois de g6, a dama dele tomava o peão (Qxd5). Pergunte sempre: o que ele ameaça? O certo era Bd6.",
+   "aceitos": [
+    "f8d6",
+    "e4c5",
+    "e4f6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "3e6a38aa-f973-11f1-a56b-a064ad01000f",
+ "link": "https://www.chess.com/game/live/3e6a38aa-f973-11f1-a56b-a064ad01000f",
+ "data": "2026-12-16",
+ "cor": "brancas",
+ "adversario": "Loter-67-Tung",
+ "meu_rating": 489,
+ "rating_adv": 474,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Vienna Game Max Lange Defense 3.Bc4 Bc5 4.d3 d6",
+ "lances": 29,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 92.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 8,
+   "jogado": "Nxf7",
+   "melhor": "Bxf7+",
+   "melhor_uci": "c4f7",
+   "linha": "8. Bxf7+ Ke7 9. Nxa4 h6 10. fxe5",
+   "resposta": "Qh4+",
+   "antes": 737,
+   "depois": 144,
+   "perda": 593,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r2qk1nr/ppp2ppp/3p4/2b1p1N1/b1BnPP2/2NP4/PPP3PP/R1BQK2R w KQkq - 5 8",
+   "explicacao": "Com Bxf7+, seu bispo tomava o peão em f7. Você jogou Nxf7 e deixou passar.",
+   "aceitos": [
+    "c4f7",
+    "c3a4"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Kd2",
+   "melhor": "Qxc2",
+   "melhor_uci": "d1c2",
+   "linha": "9. Qxc2 Bxc2 10. Nxd8 Kxd8 11. Kd2",
+   "resposta": "Be3+",
+   "antes": 590,
+   "depois": -126,
+   "perda": 716,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r2qk1nr/ppp2Npp/3p4/2b1p3/b1B1PP2/2NP4/PPn3PP/R1BQK2R w KQkq - 0 9",
+   "explicacao": "Com Qxc2, sua dama tomava o cavalo em c2. Você jogou Kd2 e deixou passar.",
+   "aceitos": [
+    "d1c2"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "fxe5",
+   "melhor": "Nxa4",
+   "melhor_uci": "c3a4",
+   "linha": "10. Nxa4 Ne3 11. Bb5+ c6 12. Qb3",
+   "resposta": "Be3+",
+   "antes": 218,
+   "depois": -1500,
+   "perda": 1718,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": true,
+   "fen": "r3k1nr/ppp2Npp/3p1q2/2b1p3/b1B1PP2/2NP4/PPnK2PP/R1BQ3R w kq - 2 10",
+   "explicacao": "Depois de fxe5, ele tinha mate começando com Be3+. O certo era Nxa4.",
+   "aceitos": [
+    "d1g4",
+    "c3a4"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Qf3",
+   "melhor": "Nxh8",
+   "melhor_uci": "f7h8",
+   "linha": "13. Nxh8 O-O-O 14. Kd1 Nh6 15. Rf1",
+   "resposta": "Nh6",
+   "antes": 642,
+   "depois": 466,
+   "perda": 176,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3k1nr/ppp2Npp/3p4/2b1P3/N1BqP3/3P4/PP1KQ1PP/n1B4R w kq - 1 13",
+   "explicacao": "Com Nxh8, seu cavalo tomava a torre em h8. Você jogou Qf3 e deixou passar.",
+   "aceitos": [
+    "f7h8"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "a3",
+   "melhor": "Qxg7",
+   "melhor_uci": "f7g7",
+   "linha": "17. Qxg7 c6 18. Kd1 b5 19. Bg5+",
+   "resposta": "Be7",
+   "antes": 1163,
+   "depois": 966,
+   "perda": 197,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2k2nr/ppp2Qpp/8/4p3/1bB1P3/2NP4/PP1K2PP/n1B4R w - - 2 17",
+   "explicacao": "Com Qxg7, sua dama tomava o peão em g7. Você jogou a3 e deixou passar.",
+   "aceitos": [
+    "f7g7"
+   ]
+  }
+ ]
+}

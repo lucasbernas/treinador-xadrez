@@ -1,0 +1,175 @@
+{
+ "id": "768f7002-fe26-11f1-98c5-81c62101000f",
+ "link": "https://www.chess.com/game/live/768f7002-fe26-11f1-98c5-81c62101000f",
+ "data": "2026-12-22",
+ "cor": "brancas",
+ "adversario": "santiago2306",
+ "meu_rating": 465,
+ "rating_adv": 499,
+ "resultado": "derrota",
+ "termino": "santiago2306 won by checkmate",
+ "abertura": "Vienna Game Max Lange Defense 3.Bc4",
+ "lances": 32,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 231.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 11,
+   "jogado": "Nd5",
+   "melhor": "Qf3",
+   "melhor_uci": "e2f3",
+   "linha": "11. Qf3 h6 12. Rg4 Qxh2 13. Ke2",
+   "resposta": "h6",
+   "antes": 483,
+   "depois": 253,
+   "perda": 230,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1b1nrk1/ppp2ppp/3p4/2b1pP2/2B1P2q/2NP4/PPP1QP1P/R1B1K1R1 w Q - 1 11",
+   "explicacao": "Nd5 piorou sua posição. Melhor era Qf3 (11. Qf3 h6 12. Rg4 Qxh2 13. Ke2).",
+   "aceitos": [
+    "c1g5",
+    "e2f3"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Rf1",
+   "melhor": "Qf1",
+   "melhor_uci": "e2f1",
+   "linha": "12. Qf1 b5 13. Bxb5 Bb7 14. Rh1",
+   "resposta": "Qh4",
+   "antes": 599,
+   "depois": 198,
+   "perda": 401,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1b1nrk1/ppp2ppp/3p4/2bNpP2/2B1P3/3P4/PPP1QP1q/R1B1K1R1 w Q - 0 12",
+   "explicacao": "Rf1 piorou sua posição. Melhor era Qf1 (12. Qf1 b5 13. Bxb5 Bb7 14. Rh1).",
+   "aceitos": [
+    "e2f1"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "f6",
+   "melhor": "Rg1",
+   "melhor_uci": "f1g1",
+   "linha": "13. Rg1 c6 14. Bg5 Qxf2+ 15. Qxf2",
+   "resposta": "Bg4",
+   "antes": 232,
+   "depois": -315,
+   "perda": 547,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1b1nrk1/ppp2ppp/3p4/2bNpP2/2B1P2q/3P4/PPP1QP2/R1B1KR2 w Q - 2 13",
+   "explicacao": "f6 piorou sua posição. Melhor era Rg1 (13. Rg1 c6 14. Bg5 Qxf2+ 15. Qxf2).",
+   "aceitos": [
+    "f1g1"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "b3",
+   "melhor": "c3",
+   "melhor_uci": "c2c3",
+   "linha": "18. c3 Bc5 19. Rh1 g6 20. Rdg1",
+   "resposta": "Qa6",
+   "antes": 423,
+   "depois": 100,
+   "perda": 323,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1b2rk1/ppp2ppp/1q6/3Bp3/3bP3/3P4/PPPBQP2/2KR1R2 w - - 1 18",
+   "explicacao": "b3 piorou sua posição. Melhor era c3 (18. c3 Bc5 19. Rh1 g6 20. Rdg1).",
+   "aceitos": [
+    "c2c3"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Rg1",
+   "melhor": "Rh1",
+   "melhor_uci": "f1h1",
+   "linha": "19. Rh1 Qa6 20. a4 Bxd5 21. exd5",
+   "resposta": "Bxd5",
+   "antes": 90,
+   "depois": -121,
+   "perda": 211,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r4rk1/ppp2ppp/1q2b3/3Bp3/3bP3/1P1P4/P1PBQP2/2KR1R2 w - - 1 19",
+   "explicacao": "Depois de Rg1, o bispo dele tomava o bispo (Bxd5). Pergunte sempre: o que ele ameaça? O certo era Rh1.",
+   "aceitos": [
+    "f1h1",
+    "c2c3"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Bh6",
+   "melhor": "c3",
+   "melhor_uci": "c2c3",
+   "linha": "20. c3 Bc5 21. Qh5 Ba3+ 22. Kc2",
+   "resposta": "g6",
+   "antes": 6,
+   "depois": -270,
+   "perda": 276,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r4rk1/ppp2ppp/q3b3/3Bp3/3bP3/1P1P4/P1PBQP2/2KR2R1 w - - 3 20",
+   "explicacao": "Bh6 piorou sua posição. Melhor era c3 (20. c3 Bc5 21. Qh5 Ba3+ 22. Kc2).",
+   "aceitos": [
+    "c2c3"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "Kc1",
+   "melhor": "Ke2",
+   "melhor_uci": "d2e2",
+   "linha": "30. Ke2 Qe1+ 31. Rgxe1 Be3 32. Qg7#",
+   "resposta": "Qa3+",
+   "antes": 1500,
+   "depois": 0,
+   "perda": 1500,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r4rk1/ppp2p1p/5QpB/3bp3/1q1bP3/1P1P4/P1PK1P2/3R2R1 w - - 6 30",
+   "explicacao": "Você tinha mate forçado começando com Ke2 (30. Ke2 Qe1+ 31. Rgxe1 Be3 32. Qg7#). Jogou Kc1.",
+   "aceitos": [
+    "d2e2",
+    "d2c1",
+    "c2c3"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "Kb1",
+   "melhor": "Kd2",
+   "melhor_uci": "c1d2",
+   "linha": "31. Kd2",
+   "resposta": "Qb2#",
+   "antes": 0,
+   "depois": -1500,
+   "perda": 1500,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r4rk1/ppp2p1p/5QpB/3bp3/3bP3/qP1P4/P1P2P2/2KR2R1 w - - 8 31",
+   "explicacao": "Depois de Kb1, ele tinha mate começando com Qb2#. O certo era Kd2.",
+   "aceitos": [
+    "c1d2"
+   ]
+  }
+ ]
+}

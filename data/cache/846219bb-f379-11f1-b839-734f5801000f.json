@@ -1,0 +1,176 @@
+{
+ "id": "846219bb-f379-11f1-b839-734f5801000f",
+ "link": "https://www.chess.com/game/live/846219bb-f379-11f1-b839-734f5801000f",
+ "data": "2026-12-09",
+ "cor": "brancas",
+ "adversario": "NHUryan",
+ "meu_rating": 527,
+ "rating_adv": 539,
+ "resultado": "derrota",
+ "termino": "NHUryan won by checkmate",
+ "abertura": "Bishops Opening Berlin Spielmann Attack 4...d6",
+ "lances": 35,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 38.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "h3",
+   "melhor": "Ne3",
+   "melhor_uci": "d5e3",
+   "linha": "6. Ne3 Nxe3 7. Bxe3 Bxe3 8. fxe3",
+   "resposta": "Nxf2",
+   "antes": -23,
+   "depois": -493,
+   "perda": 470,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqk2r/ppp2ppp/3p4/2bNp3/2B1P1n1/3P4/PPP2PPP/R1BQK1NR w KQkq - 2 6",
+   "explicacao": "Depois de h3, o cavalo dele tomava o peão (Nxf2). Pergunte sempre: o que ele ameaça? O certo era Ne3.",
+   "aceitos": [
+    "d5e3",
+    "g1h3",
+    "d1f3"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Nf6+",
+   "melhor": "Ne2",
+   "melhor_uci": "g1e2",
+   "linha": "8. Ne2 Bf2+ 9. Kd1 Be6 10. Bg5",
+   "resposta": "Qxf6",
+   "antes": -499,
+   "depois": -984,
+   "perda": 485,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqk2r/ppp2ppp/3p4/2bNp2Q/2B1P3/3P3P/PPP3P1/R1B1K1Nn w Qkq - 0 8",
+   "explicacao": "Depois de Nf6+, a dama dele tomava o cavalo (Qxf6). Pergunte sempre: o que ele ameaça? O certo era Ne2.",
+   "aceitos": [
+    "g1e2"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "g4",
+   "melhor": "Nxh4",
+   "melhor_uci": "f3h4",
+   "linha": "21. Nxh4 Ng3+ 22. Nxf5 Nxf5 23. Qg5",
+   "resposta": "O-O-O+",
+   "antes": -944,
+   "depois": -1117,
+   "perda": 173,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3k2r/2p2p1p/2p2qpQ/p3pb2/2P1n2b/1P1KBN1P/P5P1/2R5 w kq - 2 21",
+   "explicacao": "Com Nxh4, seu cavalo tomava o bispo em h4. Você jogou g4 e deixou passar.",
+   "aceitos": [
+    "h6h4",
+    "f3h4"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Kd2",
+   "melhor": "Bd4",
+   "melhor_uci": "e3d4",
+   "linha": "23. Bd4 exf3 24. Qe3+ Qe6 25. Qxe6+",
+   "resposta": "exf3",
+   "antes": -1017,
+   "depois": -1500,
+   "perda": 483,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r3k2r/2p2p1p/2p2qpQ/p4b2/2P1p1Pb/1PK1BN1P/P4n2/2R5 w kq - 0 23",
+   "explicacao": "Depois de Kd2, o peão dele tomava o cavalo (exf3). Pergunte sempre: o que ele ameaça? O certo era Bd4.",
+   "aceitos": [
+    "e3d4"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Rc3",
+   "melhor": "Bd4",
+   "melhor_uci": "e3d4",
+   "linha": "24. Bd4 O-O-O 25. Bxf6 Bxf6 26. Nh2",
+   "resposta": "exf3",
+   "antes": -823,
+   "depois": -1366,
+   "perda": 543,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r3k2r/2p2p1p/2p2qpQ/p4b2/2P1p1Pb/1P1nBN1P/P2K4/2R5 w kq - 2 24",
+   "explicacao": "Depois de Rc3, o peão dele tomava o cavalo (exf3). Pergunte sempre: o que ele ameaça? O certo era Bd4.",
+   "aceitos": [
+    "h6h4",
+    "e3d4"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "Qc5+",
+   "melhor": "gxf5",
+   "melhor_uci": "g4f5",
+   "linha": "30. gxf5 Nxa2 31. Nd3 Qxb3+ 32. Rc2",
+   "resposta": "Kg7",
+   "antes": -483,
+   "depois": -944,
+   "perda": 461,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "3r1k1r/2p2p1p/2p3p1/p4b2/1nP3P1/1P2Q2P/Pq1B4/2RKN3 w - - 1 30",
+   "explicacao": "Com gxf5, seu peão tomava o bispo em f5. Você jogou Qc5+ e deixou passar.",
+   "aceitos": [
+    "g4f5",
+    "e3h6"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "gxf5",
+   "melhor": "Qe3",
+   "melhor_uci": "c5e3",
+   "linha": "31. Qe3 Rhe8 32. Qc3+ Qxc3 33. Rxc3",
+   "resposta": "Qxd2#",
+   "antes": -929,
+   "depois": -1500,
+   "perda": 571,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "3r3r/2p2pkp/2p3p1/p1Q2b2/1nP3P1/1P5P/Pq1B4/2RKN3 w - - 3 31",
+   "explicacao": "Depois de gxf5, ele tinha mate começando com Qxd2#. O certo era Qe3.",
+   "aceitos": [
+    "c5e3"
+   ]
+  },
+  {
+   "lance": 34,
+   "jogado": "fxg6",
+   "melhor": "Qxd8+",
+   "melhor_uci": "e7d8",
+   "linha": "34. Qxd8+ Kf7 35. Qd7+ Kg8 36. Bh6",
+   "resposta": "Rxd2#",
+   "antes": 1500,
+   "depois": -1500,
+   "perda": 3000,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "3r2kr/2p1Q2p/2p2pp1/p4P2/1nP5/1P5P/q2B4/2RKN3 w - - 2 34",
+   "explicacao": "Depois de fxg6, ele tinha mate começando com Rxd2#. O certo era Qxd8+.",
+   "aceitos": [
+    "e7d8"
+   ]
+  }
+ ]
+}

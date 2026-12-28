@@ -1,0 +1,173 @@
+{
+ "id": "8d6e0408-ffca-11f1-8bb7-ac907501000f",
+ "link": "https://www.chess.com/game/live/8d6e0408-ffca-11f1-8bb7-ac907501000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "KhimiakR",
+ "meu_rating": 487,
+ "rating_adv": 519,
+ "resultado": "derrota",
+ "termino": "KhimiakR won by resignation",
+ "abertura": "Bishops Opening Berlin Defense 3.d3",
+ "lances": 23,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 277.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 8,
+   "jogado": "Bxa4",
+   "melhor": "Bc4",
+   "melhor_uci": "b3c4",
+   "linha": "8. Bc4 Be7 9. Nf3 c6 10. Nc3",
+   "resposta": "Rxa4",
+   "antes": 73,
+   "depois": -310,
+   "perda": 383,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rn1qkb1r/1bpp1ppp/5n2/1N2p3/p3P3/1B1P4/PPP1QPPP/R1B1K1NR w KQkq - 0 8",
+   "explicacao": "Depois de Bxa4, a torre dele tomava o bispo (Rxa4). Pergunte sempre: o que ele ameaça? O certo era Bc4.",
+   "aceitos": [
+    "b3c4"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Nc3",
+   "melhor": "f4",
+   "melhor_uci": "f2f4",
+   "linha": "9. f4 d6 10. Nf3 Be7 11. O-O",
+   "resposta": "Bb4",
+   "antes": -293,
+   "depois": -496,
+   "perda": 203,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "1n1qkb1r/1bpp1ppp/5n2/1N2p3/r3P3/3P4/PPP1QPPP/R1B1K1NR w KQk - 0 9",
+   "explicacao": "Nc3 piorou sua posição. Melhor era f4 (9. f4 d6 10. Nf3 Be7 11. O-O).",
+   "aceitos": [
+    "g1f3",
+    "f2f4",
+    "c2c4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "b4",
+   "melhor": "Bxf6",
+   "melhor_uci": "g5f6",
+   "linha": "15. Bxf6 gxf6 16. Nh4 Kh8 17. Nf5",
+   "resposta": "Nxd5",
+   "antes": 494,
+   "depois": -107,
+   "perda": 601,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/2pp1ppp/b2q1n2/2bNp1B1/4P3/P2P1N2/1PP1QPPP/R4RK1 w - - 5 15",
+   "explicacao": "Com Bxf6, seu bispo tomava o cavalo em f6. Você jogou b4 e deixou passar.",
+   "aceitos": [
+    "g5f6"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "c3",
+   "melhor": "Bxf6",
+   "melhor_uci": "g5f6",
+   "linha": "16. Bxf6 gxf6 17. c4 Nc6 18. c5",
+   "resposta": "Nxd5",
+   "antes": 434,
+   "depois": -378,
+   "perda": 812,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/2pp1ppp/bb1q1n2/3Np1B1/1P2P3/P2P1N2/2P1QPPP/R4RK1 w - - 1 16",
+   "explicacao": "Com Bxf6, seu bispo tomava o cavalo em f6. Você jogou c3 e deixou passar.",
+   "aceitos": [
+    "g5f6"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Bh4",
+   "melhor": "Bxf6",
+   "melhor_uci": "g5f6",
+   "linha": "17. Bxf6 Re8 18. c4 Bb7 19. c5",
+   "resposta": "Nxd5",
+   "antes": 648,
+   "depois": -473,
+   "perda": 1121,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/2pp1pp1/bb1q1n1p/3Np1B1/1P2P3/P1PP1N2/4QPPP/R4RK1 w - - 0 17",
+   "explicacao": "Com Bxf6, seu bispo tomava o cavalo em f6. Você jogou Bh4 e deixou passar.",
+   "aceitos": [
+    "g5f6"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "d4",
+   "melhor": "Nxf6+",
+   "melhor_uci": "d5f6",
+   "linha": "19. Nxf6+ Qxf6 20. a4 Ne7 21. Bxe5",
+   "resposta": "Bxe2",
+   "antes": -81,
+   "depois": -836,
+   "perda": 755,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/2pp1p2/bbnq1n1p/3Np1p1/1P2P3/P1PP1NB1/4QPPP/R4RK1 w - - 2 19",
+   "explicacao": "Com Nxf6+, seu cavalo tomava o cavalo em f6. Você jogou d4 e deixou passar.",
+   "aceitos": [
+    "d5f6"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "cxd4",
+   "melhor": "Bxd6",
+   "melhor_uci": "g3d6",
+   "linha": "20. Bxd6 Bxe2 21. Nxf6+ Kg7 22. Nxd7",
+   "resposta": "Qxd5",
+   "antes": 125,
+   "depois": -655,
+   "perda": 780,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/2pp1p2/bbnq1n1p/3N2p1/1P1pP3/P1P2NB1/4QPPP/R4RK1 w - - 0 20",
+   "explicacao": "Com Bxd6, seu bispo tomava a dama em d6. Você jogou cxd4 e deixou passar.",
+   "aceitos": [
+    "g3d6"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Nc3",
+   "melhor": "Nxf6+",
+   "melhor_uci": "d5f6",
+   "linha": "21. Nxf6+ Qxf6 22. b5 Nxd4 23. Nxd4",
+   "resposta": "Bxe2",
+   "antes": -341,
+   "depois": -895,
+   "perda": 554,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/2pp1p2/bbn1qn1p/3N2p1/1P1PP3/P4NB1/4QPPP/R4RK1 w - - 1 21",
+   "explicacao": "Com Nxf6+, seu cavalo tomava o cavalo em f6. Você jogou Nc3 e deixou passar.",
+   "aceitos": [
+    "d5f6"
+   ]
+  }
+ ]
+}

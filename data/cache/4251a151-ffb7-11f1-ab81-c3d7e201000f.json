@@ -1,0 +1,38 @@
+{
+ "id": "4251a151-ffb7-11f1-ab81-c3d7e201000f",
+ "link": "https://www.chess.com/game/live/4251a151-ffb7-11f1-ab81-c3d7e201000f",
+ "data": "2026-12-24",
+ "cor": "pretas",
+ "adversario": "daemon-targeryian",
+ "meu_rating": 471,
+ "rating_adv": 462,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won - game abandoned",
+ "abertura": "Petrovs Defense Classical Variation 3...d6",
+ "lances": 16,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 466.5,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "Bd6",
+   "melhor": "Nxh5",
+   "melhor_uci": "f6h5",
+   "linha": "5... Nxh5 6. d4 exd4 7. Nd1 Qd7",
+   "resposta": "Qg5",
+   "antes": 1020,
+   "depois": 690,
+   "perda": 330,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/4p2Q/4P3/2N5/PPPP1PPP/R1B1KB1R b KQkq - 1 5",
+   "explicacao": "Com Nxh5, seu cavalo tomava a dama em h5. Você jogou Bd6 e deixou passar.",
+   "aceitos": [
+    "f6h5"
+   ]
+  }
+ ]
+}

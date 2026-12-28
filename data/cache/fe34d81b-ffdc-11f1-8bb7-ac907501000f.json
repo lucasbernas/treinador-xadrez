@@ -1,0 +1,276 @@
+{
+ "id": "fe34d81b-ffdc-11f1-8bb7-ac907501000f",
+ "link": "https://www.chess.com/game/live/fe34d81b-ffdc-11f1-8bb7-ac907501000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "SkibidiAlphaLigmaSigma",
+ "meu_rating": 495,
+ "rating_adv": 510,
+ "resultado": "derrota",
+ "termino": "SkibidiAlphaLigmaSigma won on time",
+ "abertura": "Vienna Game Max Lange Defense 3.Bc4 Bc5",
+ "lances": 47,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": true,
+ "tempo_final": 0.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 10,
+   "jogado": "Bg5",
+   "melhor": "Re1",
+   "melhor_uci": "f1e1",
+   "linha": "10. Re1 Qe7 11. Qxd4 exd4 12. Rxe7+",
+   "resposta": "Bxf3",
+   "antes": 758,
+   "depois": 585,
+   "perda": 173,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r2qk2r/ppp2ppp/8/2PPp3/3n2b1/2N2N2/PPP2PPP/R1BQ1RK1 w kq - 1 10",
+   "explicacao": "Depois de Bg5, o bispo dele tomava o cavalo (Bxf3). Pergunte sempre: o que ele ameaça? O certo era Re1.",
+   "aceitos": [
+    "d1e1",
+    "f1e1"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "a4",
+   "melhor": "Kh1",
+   "melhor_uci": "g1h1",
+   "linha": "15. Kh1 cxd6 16. Rg1 dxc5 17. Bxc5",
+   "resposta": "Qg6+",
+   "antes": 625,
+   "depois": -1500,
+   "perda": 2125,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r3k2r/ppp3pp/3P1p2/2P1pq2/8/2N1BP1b/PPP2P1P/R2QR1K1 w kq - 1 15",
+   "explicacao": "Depois de a4, ele tinha mate começando com Qg6+. O certo era Kh1.",
+   "aceitos": [
+    "g1h1",
+    "d6d7"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Re7",
+   "melhor": "Bxh6",
+   "melhor_uci": "f4h6",
+   "linha": "21. Bxh6 gxh6 22. Re7 Rf8 23. Rae1",
+   "resposta": "Qg6",
+   "antes": 1384,
+   "depois": 908,
+   "perda": 476,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r3k1/ppP2rpp/5p1q/2PQ4/P4B2/5PNb/1PP2P1P/R3R1K1 w - - 5 21",
+   "explicacao": "Com Bxh6, seu bispo tomava a dama em h6. Você jogou Re7 e deixou passar.",
+   "aceitos": [
+    "f4h6"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Rxf7",
+   "melhor": "Qxf7+",
+   "melhor_uci": "d5f7",
+   "linha": "22. Qxf7+ Kh8 23. Qxg7#",
+   "resposta": "Qe5",
+   "antes": 1500,
+   "depois": 849,
+   "perda": 651,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "2r3k1/ppP1Rrpp/5p2/2PQ4/P4q2/5PNb/1PP2P1P/R5K1 w - - 0 22",
+   "explicacao": "Você tinha mate forçado começando com Qxf7+ (22. Qxf7+ Kh8 23. Qxg7#). Jogou Rxf7.",
+   "aceitos": [
+    "d5f7",
+    "a1e1"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Rd7+",
+   "melhor": "Rxf6+",
+   "melhor_uci": "f7f6",
+   "linha": "23. Rxf6+ Kh7 24. Rxf4 Rxc7 25. Rh4",
+   "resposta": "Kh8",
+   "antes": 1229,
+   "depois": 1000,
+   "perda": 229,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r3k1/ppP2Rp1/5p1p/2PQ4/P4q2/5PNb/1PP2P1P/R5K1 w - - 0 23",
+   "explicacao": "Com Rxf6+, sua torre tomava o peão em f6. Você jogou Rd7+ e deixou passar.",
+   "aceitos": [
+    "f7g7"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Qf5+",
+   "melhor": "Rxg7+",
+   "melhor_uci": "d7g7",
+   "linha": "24. Rxg7+ Kh8 25. Nh5 Qxc7 26. Rxc7",
+   "resposta": "Bxf5",
+   "antes": 1336,
+   "depois": -431,
+   "perda": 1767,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r5/ppPR2pk/5p1p/2PQ4/P4q2/5PNb/1PP2P1P/R5K1 w - - 2 24",
+   "explicacao": "Com Rxg7+, sua torre tomava o peão em g7. Você jogou Qf5+ e deixou passar.",
+   "aceitos": [
+    "d7g7"
+   ]
+  },
+  {
+   "lance": 27,
+   "jogado": "Ne4",
+   "melhor": "c8=Q",
+   "melhor_uci": "c7c8q",
+   "linha": "27. c8=Q Re7 28. Rxe7 Bxc8 29. Nxc8",
+   "resposta": "Bxd7",
+   "antes": 1079,
+   "depois": 615,
+   "perda": 464,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/ppPR2pk/3N1p1p/2P5/P7/5P1b/1PP1rP1P/R5K1 w - - 3 27",
+   "explicacao": "Depois de Ne4, o bispo dele tomava a torre (Bxd7). Pergunte sempre: o que ele ameaça? O certo era c8=Q.",
+   "aceitos": [
+    "c7c8q"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "Qg4",
+   "melhor": "Nxf6+",
+   "melhor_uci": "e4f6",
+   "linha": "31. Nxf6+ gxf6 32. Qg6+ Kf8 33. Qxf6+",
+   "resposta": "Re2",
+   "antes": 1398,
+   "depois": 1196,
+   "perda": 202,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "6k1/pp4p1/5p1p/2P2Q2/P3N3/5P2/1r3P1P/R5K1 w - - 2 31",
+   "explicacao": "Com Nxf6+, seu cavalo tomava o peão em f6. Você jogou Qg4 e deixou passar.",
+   "aceitos": [
+    "f5e6",
+    "f5c8",
+    "e4f6"
+   ]
+  },
+  {
+   "lance": 35,
+   "jogado": "f4",
+   "melhor": "Qf5#",
+   "melhor_uci": "c8f5",
+   "linha": "35. Qf5#",
+   "resposta": "Rxf4",
+   "antes": 1500,
+   "depois": 1165,
+   "perda": 335,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "2Q5/pp4p1/3N1pkp/2P5/P2r4/5P2/5P1P/4R1K1 w - - 10 35",
+   "explicacao": "Você tinha mate forçado começando com Qf5# (35. Qf5#). Jogou f4.",
+   "aceitos": [
+    "c8f5",
+    "c8b7",
+    "c8e8"
+   ]
+  },
+  {
+   "lance": 36,
+   "jogado": "Qc7",
+   "melhor": "Re7",
+   "melhor_uci": "e1e7",
+   "linha": "36. Re7 f5 37. Qe6+ Kh7 38. Kf1",
+   "resposta": "h5",
+   "antes": 1402,
+   "depois": 1155,
+   "perda": 247,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2Q5/pp4p1/3N1pkp/2P5/P4r2/8/5P1P/4R1K1 w - - 0 36",
+   "explicacao": "Qc7 piorou sua posição. Melhor era Re7 (36. Re7 f5 37. Qe6+ Kh7 38. Kf1).",
+   "aceitos": [
+    "c8e8"
+   ]
+  },
+  {
+   "lance": 37,
+   "jogado": "Nf7",
+   "melhor": "Qf7+",
+   "melhor_uci": "c7f7",
+   "linha": "37. Qf7+ Kg5 38. Qxg7+ Kh5 39. Qf7+",
+   "resposta": "Rxa4",
+   "antes": 1335,
+   "depois": 1132,
+   "perda": 203,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/1pQ3p1/3N1pkp/p1P5/P4r2/8/5P1P/4R1K1 w - - 0 37",
+   "explicacao": "Com Qf7+, sua dama dava xeque em f7. Você jogou Nf7 e deixou passar.",
+   "aceitos": [
+    "f2f3",
+    "g1f1"
+   ]
+  },
+  {
+   "lance": 45,
+   "jogado": "Qd5+",
+   "melhor": "Kc3",
+   "melhor_uci": "d2c3",
+   "linha": "45. Kc3 b5 46. Qxb5#",
+   "resposta": "Kxd5",
+   "antes": 1500,
+   "depois": 707,
+   "perda": 793,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "8/1p4p1/4Rp1p/p1k5/P7/3Q4/3K1P1P/8 w - - 0 45",
+   "explicacao": "Você tinha mate forçado começando com Kc3 (45. Kc3 b5 46. Qxb5#). Jogou Qd5+.",
+   "aceitos": [
+    "d2c3",
+    "d2c2",
+    "d3b5"
+   ]
+  },
+  {
+   "lance": 46,
+   "jogado": "Re5+",
+   "melhor": "Rb6",
+   "melhor_uci": "e6b6",
+   "linha": "46. Rb6 Ke4 47. Ke2 Kf5 48. Kf3",
+   "resposta": "Kxe5",
+   "antes": 701,
+   "depois": -557,
+   "perda": 1258,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/1p4p1/4Rp1p/p2k4/P7/8/3K1P1P/8 w - - 0 46",
+   "explicacao": "Depois de Re5+, o rei dele tomava a torre (Kxe5). Pergunte sempre: o que ele ameaça? O certo era Rb6.",
+   "aceitos": [
+    "e6b6"
+   ]
+  }
+ ]
+}

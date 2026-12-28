@@ -1,0 +1,58 @@
+{
+ "id": "56eccb22-ffd2-11f1-abce-4e823d01000f",
+ "link": "https://www.chess.com/game/live/56eccb22-ffd2-11f1-abce-4e823d01000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "Bayuku",
+ "meu_rating": 495,
+ "rating_adv": 472,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening",
+ "lances": 16,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 383.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "d3",
+   "melhor": "Nc3",
+   "melhor_uci": "b1c3",
+   "linha": "6. Nc3 Nc6 7. Nd5 Bd6 8. d4",
+   "resposta": "d6",
+   "antes": 367,
+   "depois": 172,
+   "perda": 195,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1k2r/pppp1ppp/7n/2b1p3/2B1P1q1/5N2/PPPPQPPP/RNB2RK1 w kq - 8 6",
+   "explicacao": "d3 piorou sua posição. Melhor era Nc3 (6. Nc3 Nc6 7. Nd5 Bd6 8. d4).",
+   "aceitos": [
+    "b1c3",
+    "f3e5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Qd5",
+   "melhor": "Qxc7",
+   "melhor_uci": "c5c7",
+   "linha": "10. Qxc7 O-O 11. Bxh6 Qh5 12. Qxd6",
+   "resposta": "Nxa1",
+   "antes": 705,
+   "depois": 463,
+   "perda": 242,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b1k2r/ppp2ppp/3p3n/2Q1p3/2B1P1q1/2NP1N2/PPn2PPP/R1B2RK1 w kq - 0 10",
+   "explicacao": "Com Qxc7, sua dama tomava o peão em c7. Você jogou Qd5 e deixou passar.",
+   "aceitos": [
+    "c5c7"
+   ]
+  }
+ ]
+}

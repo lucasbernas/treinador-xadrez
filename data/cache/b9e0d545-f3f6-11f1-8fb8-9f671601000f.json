@@ -1,0 +1,18 @@
+{
+ "id": "b9e0d545-f3f6-11f1-8fb8-9f671601000f",
+ "link": "https://www.chess.com/game/live/b9e0d545-f3f6-11f1-8fb8-9f671601000f",
+ "data": "2026-12-09",
+ "cor": "brancas",
+ "adversario": "ogplayerog",
+ "meu_rating": 500,
+ "rating_adv": 492,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...d6",
+ "lances": 12,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 443.7,
+ "tempo_inicial": 600,
+ "erros": []
+}

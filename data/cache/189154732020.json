@@ -1,0 +1,98 @@
+{
+ "id": "189154732020",
+ "link": "https://www.chess.com/game/live/189154732020",
+ "data": "2026-12-09",
+ "cor": "pretas",
+ "adversario": "LordofChaos476CE",
+ "meu_rating": 514,
+ "rating_adv": 549,
+ "resultado": "derrota",
+ "termino": "won by resignation",
+ "abertura": "",
+ "lances": 51,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": null,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Qd7",
+   "melhor": "Qe5",
+   "melhor_uci": "e7e5",
+   "linha": "9... Qe5 10. c4 Bd6 11. g3 h5",
+   "resposta": "Nxf6+",
+   "antes": 30,
+   "depois": -676,
+   "perda": 706,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r3kb1r/ppp1qp1p/2n2p2/3N1b2/4p3/8/PPPPBPPP/R1BQ1RK1 b kq - 5 9",
+   "explicacao": "Depois de Qd7, o cavalo dele tomava o peão (Nxf6+). Pergunte sempre: o que ele ameaça? O certo era Qe5.",
+   "aceitos": [
+    "e7e5"
+   ]
+  },
+  {
+   "lance": 37,
+   "jogado": "cxb4",
+   "melhor": "axb3",
+   "melhor_uci": "a4b3",
+   "linha": "37... axb3 38. axb3 Bg4 39. Kf4 Bd1",
+   "resposta": "Kxd4",
+   "antes": 182,
+   "depois": -14,
+   "perda": 196,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/4k3/2p5/2p2P2/pPPn4/3BKb2/P6P/8 b - b3 0 37",
+   "explicacao": "Com axb3, seu peão tomava en passant em b3. Você jogou cxb4 e deixou passar.",
+   "aceitos": [
+    "a4b3"
+   ]
+  },
+  {
+   "lance": 44,
+   "jogado": "b2+",
+   "melhor": "Bg4",
+   "melhor_uci": "d1g4",
+   "linha": "44... Bg4 45. Kb2 c5 46. Kxb3 Bd1+",
+   "resposta": "Kxd1",
+   "antes": -25,
+   "depois": -517,
+   "perda": 492,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/8/2p2k2/5P2/2P5/1p1B4/7P/2Kb4 b - - 9 44",
+   "explicacao": "Depois de b2+, o rei dele tomava o bispo (Kxd1). Pergunte sempre: o que ele ameaça? O certo era Bg4.",
+   "aceitos": [
+    "d1f3",
+    "d1g4",
+    "d1h5"
+   ]
+  },
+  {
+   "lance": 50,
+   "jogado": "Kf6",
+   "melhor": "Kd6",
+   "melhor_uci": "e5d6",
+   "linha": "50... Kd6 51. h6 Kd7 52. h7 Kc6",
+   "resposta": "h6",
+   "antes": -852,
+   "depois": -1500,
+   "perda": 648,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "8/8/8/2p1kP1P/2P5/4K3/8/1B6 b - - 0 50",
+   "explicacao": "Kf6 piorou sua posição. Melhor era Kd6 (50... Kd6 51. h6 Kd7 52. h7 Kc6).",
+   "aceitos": [
+    "e5d6",
+    "e5f6"
+   ]
+  }
+ ]
+}

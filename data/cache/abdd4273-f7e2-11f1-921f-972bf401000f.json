@@ -1,0 +1,76 @@
+{
+ "id": "abdd4273-f7e2-11f1-921f-972bf401000f",
+ "link": "https://www.chess.com/game/live/abdd4273-f7e2-11f1-921f-972bf401000f",
+ "data": "2026-12-14",
+ "cor": "brancas",
+ "adversario": "vinithsham",
+ "meu_rating": 464,
+ "rating_adv": 435,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening Berlin Defense 3.d3",
+ "lances": 11,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 533.7,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 4,
+   "jogado": "Bb5+",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "4. exd5 Nxd5 5. Nf3 Nc6 6. O-O",
+   "resposta": "c6",
+   "antes": 50,
+   "depois": -259,
+   "perda": 309,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq - 0 4",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou Bb5+ e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Qd2",
+   "melhor": "h3",
+   "melhor_uci": "h2h3",
+   "linha": "8. h3 Nf6 9. exd5 bxa4 10. Bxa4",
+   "resposta": "Bc5",
+   "antes": 95,
+   "depois": -116,
+   "perda": 211,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqkb1r/5ppp/2p5/pp1pp3/P3P1n1/1B1P4/1PP2PPP/RNBQK1NR w KQkq - 1 8",
+   "explicacao": "Qd2 piorou sua posição. Melhor era h3 (8. h3 Nf6 9. exd5 bxa4 10. Bxa4).",
+   "aceitos": [
+    "h2h3"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "g3",
+   "melhor": "Nf3",
+   "melhor_uci": "g1f3",
+   "linha": "9. Nf3 Qh5 10. exd5 b4 11. O-O",
+   "resposta": "Qd8",
+   "antes": 222,
+   "depois": -28,
+   "perda": 250,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1kb1r/5ppp/2p5/pp1pp3/P3P1nq/1B1P4/1PPQ1PPP/RNB1K1NR w KQkq - 3 9",
+   "explicacao": "g3 piorou sua posição. Melhor era Nf3 (9. Nf3 Qh5 10. exd5 b4 11. O-O).",
+   "aceitos": [
+    "g1f3"
+   ]
+  }
+ ]
+}

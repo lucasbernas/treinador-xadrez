@@ -1,0 +1,40 @@
+{
+ "id": "10eb0713-ffce-11f1-8bb7-ac907501000f",
+ "link": "https://www.chess.com/game/live/10eb0713-ffce-11f1-8bb7-ac907501000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "XxistoxX",
+ "meu_rating": 495,
+ "rating_adv": 491,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Vienna Game Max Lange Defense 3.Bc4",
+ "lances": 24,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 292.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 13,
+   "jogado": "Bf4",
+   "melhor": "dxe4",
+   "melhor_uci": "d3e4",
+   "linha": "13. dxe4 Bh5 14. Qc4 Rb8 15. Qa6+",
+   "resposta": "exd3",
+   "antes": 1244,
+   "depois": 1092,
+   "perda": 152,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1kq4/p1p2Q1p/2p3p1/8/4p1b1/2NP4/PPP2PPP/R1B1K1NR w KQ - 1 13",
+   "explicacao": "Com dxe4, seu peão tomava o peão em e4. Você jogou Bf4 e deixou passar.",
+   "aceitos": [
+    "d3e4",
+    "h2h3",
+    "c3e4"
+   ]
+  }
+ ]
+}

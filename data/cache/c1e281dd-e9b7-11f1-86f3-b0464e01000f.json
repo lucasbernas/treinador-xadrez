@@ -1,0 +1,116 @@
+{
+ "id": "c1e281dd-e9b7-11f1-86f3-b0464e01000f",
+ "link": "https://www.chess.com/game/live/c1e281dd-e9b7-11f1-86f3-b0464e01000f",
+ "data": "2026-11-26",
+ "cor": "pretas",
+ "adversario": "chaichisahb",
+ "meu_rating": 579,
+ "rating_adv": 540,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Kings Pawn Opening 1...e5",
+ "lances": 34,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 113.7,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "b6",
+   "melhor": "d5",
+   "melhor_uci": "d7d5",
+   "linha": "5... d5 6. Nc3 dxe4 7. Qg3 Re8",
+   "resposta": "Qf4",
+   "antes": 352,
+   "depois": 129,
+   "perda": 223,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbq1rk1/ppppbppp/5n2/6Q1/4P3/5P2/PPPP2PP/RNB1KBNR b KQ - 0 5",
+   "explicacao": "b6 piorou sua posição. Melhor era d5 (5... d5 6. Nc3 dxe4 7. Qg3 Re8).",
+   "aceitos": [
+    "f6e4"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "c6",
+   "melhor": "Ng4",
+   "melhor_uci": "f6g4",
+   "linha": "7... Ng4 8. Qh5 g6 9. Qxg4 Bxg4",
+   "resposta": "d6",
+   "antes": 546,
+   "depois": 147,
+   "perda": 399,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbq1rk1/p1p1bppp/1p3n2/3P2Q1/2B5/5P2/PPPP2PP/RNB1K1NR b KQ - 0 7",
+   "explicacao": "c6 piorou sua posição. Melhor era Ng4 (7... Ng4 8. Qh5 g6 9. Qxg4 Bxg4).",
+   "aceitos": [
+    "f6g4"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "b5",
+   "melhor": "Re8",
+   "melhor_uci": "f8e8",
+   "linha": "9... Re8 10. Nc3 Rxe3+ 11. dxe3 b5",
+   "resposta": "Be2",
+   "antes": 851,
+   "depois": 457,
+   "perda": 394,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbq1rk1/p4ppp/1ppb1n2/8/2B5/4QP2/PPPP2PP/RNB1K1NR b KQ - 1 9",
+   "explicacao": "b5 piorou sua posição. Melhor era Re8 (9... Re8 10. Nc3 Rxe3+ 11. dxe3 b5).",
+   "aceitos": [
+    "f8e8"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "c5",
+   "melhor": "Re8",
+   "melhor_uci": "f8e8",
+   "linha": "10... Re8 11. Nc3 Rxe3+ 12. dxe3 Bc7",
+   "resposta": "Ne2",
+   "antes": 845,
+   "depois": 680,
+   "perda": 165,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbq1rk1/p4ppp/2pb1n2/1p6/8/1B2QP2/PPPP2PP/RNB1K1NR b KQ - 1 10",
+   "explicacao": "c5 piorou sua posição. Melhor era Re8 (10... Re8 11. Nc3 Rxe3+ 12. dxe3 Bc7).",
+   "aceitos": [
+    "f8e8"
+   ]
+  },
+  {
+   "lance": 27,
+   "jogado": "Rd8",
+   "melhor": "Rxe4+",
+   "melhor_uci": "e8e4",
+   "linha": "27... Rxe4+ 28. Kd5 Bxh2 29. Kc6 Bg2",
+   "resposta": "Nxd6+",
+   "antes": 1500,
+   "depois": 1333,
+   "perda": 167,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4r3/p4kpp/3b4/1p4P1/2pKN1nq/2P4b/PP5P/R1B5 b - - 1 27",
+   "explicacao": "Com Rxe4+, sua torre tomava o cavalo em e4. Você jogou Rd8 e deixou passar.",
+   "aceitos": [
+    "g4e3",
+    "g4f6",
+    "g4f2"
+   ]
+  }
+ ]
+}

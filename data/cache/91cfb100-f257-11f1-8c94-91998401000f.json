@@ -1,0 +1,58 @@
+{
+ "id": "91cfb100-f257-11f1-8c94-91998401000f",
+ "link": "https://www.chess.com/game/live/91cfb100-f257-11f1-8c94-91998401000f",
+ "data": "2026-12-07",
+ "cor": "brancas",
+ "adversario": "EXO_CXMPP",
+ "meu_rating": 648,
+ "rating_adv": 638,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening Berlin Defense 3.d3 Bc5",
+ "lances": 16,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 397.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "d4",
+   "melhor": "Qe2",
+   "melhor_uci": "d1e2",
+   "linha": "6. Qe2 exf4 7. Bxf4 Qf6 8. Bc1",
+   "resposta": "exd4",
+   "antes": 18,
+   "depois": -164,
+   "perda": 182,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pppp1ppp/8/2b1p3/2B1PPn1/3P1N2/PPP3PP/RNBQK2R w KQ - 3 6",
+   "explicacao": "Depois de d4, o peão dele tomava o peão (exd4). Pergunte sempre: o que ele ameaça? O certo era Qe2.",
+   "aceitos": [
+    "d1e2",
+    "h1f1"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "b3",
+   "melhor": "b4",
+   "melhor_uci": "b2b4",
+   "linha": "13. b4 Qd6 14. f5 b5 15. Bf4",
+   "resposta": "Nc6",
+   "antes": 687,
+   "depois": 422,
+   "perda": 265,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "rnb2rk1/pppp1ppp/8/2qN4/2B1PP2/3P1N2/PP3bPP/R1BQ3K w - - 5 13",
+   "explicacao": "b3 piorou sua posição. Melhor era b4 (13. b4 Qd6 14. f5 b5 15. Bf4).",
+   "aceitos": [
+    "b2b4"
+   ]
+  }
+ ]
+}

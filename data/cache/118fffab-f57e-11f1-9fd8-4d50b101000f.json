@@ -1,0 +1,117 @@
+{
+ "id": "118fffab-f57e-11f1-9fd8-4d50b101000f",
+ "link": "https://www.chess.com/game/live/118fffab-f57e-11f1-9fd8-4d50b101000f",
+ "data": "2026-12-11",
+ "cor": "pretas",
+ "adversario": "briand-2010",
+ "meu_rating": 457,
+ "rating_adv": 450,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Vienna Game Falkbeer Variation 3.d4 exd4 4.Qxd4 Nc6",
+ "lances": 24,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 123.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 11,
+   "jogado": "Qd7",
+   "melhor": "Nd4",
+   "melhor_uci": "c6d4",
+   "linha": "11... Nd4 12. Qa4 Qb4+ 13. Qxb4 Bxb4+",
+   "resposta": "a3",
+   "antes": 436,
+   "depois": 126,
+   "perda": 310,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr1b1r/ppp1q1pp/2n1bp2/1Q6/4PB2/5P2/PPP3PP/R3KBNR b KQ - 1 11",
+   "explicacao": "Qd7 piorou sua posição. Melhor era Nd4 (11... Nd4 12. Qa4 Qb4+ 13. Qxb4 Bxb4+).",
+   "aceitos": [
+    "c6d4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "g5",
+   "melhor": "Bb4+",
+   "melhor_uci": "f8b4",
+   "linha": "12... Bb4+ 13. Kf1 Qd4 14. c3 Qxd3+",
+   "resposta": "Bd2",
+   "antes": 262,
+   "depois": 20,
+   "perda": 242,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1b1r/pppq2pp/2n1bp2/1Q6/4PB2/3B1P2/PPP3PP/R3K1NR b KQ - 3 12",
+   "explicacao": "Com Bb4+, seu bispo dava xeque em b4. Você jogou g5 e deixou passar.",
+   "aceitos": [
+    "f8b4"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Re8",
+   "melhor": "Bb4+",
+   "melhor_uci": "f8b4",
+   "linha": "13... Bb4+ 14. Kf1 Qd4 15. c3 Qxd3+",
+   "resposta": "O-O-O",
+   "antes": 265,
+   "depois": -64,
+   "perda": 329,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1b1r/pppq3p/2n1bp2/1Q4p1/4P3/3B1PB1/PPP3PP/R3K1NR b KQ - 1 13",
+   "explicacao": "Com Bb4+, seu bispo dava xeque em b4. Você jogou Re8 e deixou passar.",
+   "aceitos": [
+    "f8b4",
+    "a7a6"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Qe7",
+   "melhor": "Bxc4",
+   "melhor_uci": "a2c4",
+   "linha": "15... Bxc4 16. Qxc4 Qe6 17. Qxe6+ Rxe6",
+   "resposta": "Bxa2",
+   "antes": -27,
+   "depois": -706,
+   "perda": 679,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2k1rb1r/pppq3p/2n2p2/1Q4p1/2B1P3/5PB1/bPP3PP/2KR2NR b - - 1 15",
+   "explicacao": "Com Bxc4, seu bispo tomava o bispo em c4. Você jogou Qe7 e deixou passar.",
+   "aceitos": [
+    "a2c4"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "f5",
+   "melhor": "Qc5",
+   "melhor_uci": "e7c5",
+   "linha": "17... Qc5 18. Qf7 Re7 19. Qb3 Qb4",
+   "resposta": "Nd4",
+   "antes": -96,
+   "depois": -329,
+   "perda": 233,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2k1rb1r/ppp1q2p/2n2p2/6p1/2Q1P3/5PB1/1PP1N1PP/2KR3R b - - 0 17",
+   "explicacao": "f5 piorou sua posição. Melhor era Qc5 (17... Qc5 18. Qf7 Re7 19. Qb3 Qb4).",
+   "aceitos": [
+    "e7c5",
+    "h7h5",
+    "c6e5"
+   ]
+  }
+ ]
+}

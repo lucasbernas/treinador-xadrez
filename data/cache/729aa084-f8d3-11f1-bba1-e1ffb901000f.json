@@ -1,0 +1,18 @@
+{
+ "id": "729aa084-f8d3-11f1-bba1-e1ffb901000f",
+ "link": "https://www.chess.com/game/live/729aa084-f8d3-11f1-bba1-e1ffb901000f",
+ "data": "2026-12-15",
+ "cor": "pretas",
+ "adversario": "hichamhxi",
+ "meu_rating": 488,
+ "rating_adv": 462,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Kings Pawn Opening 1...e5",
+ "lances": 14,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 359.9,
+ "tempo_inicial": 600,
+ "erros": []
+}

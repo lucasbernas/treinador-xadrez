@@ -1,0 +1,18 @@
+{
+ "id": "9990b7bc-ffa9-11f1-b7f9-2465a601000f",
+ "link": "https://www.chess.com/game/live/9990b7bc-ffa9-11f1-b7f9-2465a601000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "Rana_201",
+ "meu_rating": 456,
+ "rating_adv": 414,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "French Defense",
+ "lances": 19,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 308.1,
+ "tempo_inicial": 600,
+ "erros": []
+}

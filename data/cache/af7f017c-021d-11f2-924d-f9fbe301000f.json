@@ -1,0 +1,175 @@
+{
+ "id": "af7f017c-021d-11f2-924d-f9fbe301000f",
+ "link": "https://www.chess.com/game/live/af7f017c-021d-11f2-924d-f9fbe301000f",
+ "data": "2026-12-27",
+ "cor": "pretas",
+ "adversario": "MirNajmi",
+ "meu_rating": 470,
+ "rating_adv": 509,
+ "resultado": "derrota",
+ "termino": "MirNajmi won by checkmate",
+ "abertura": "Kings Pawn Opening 1...e5",
+ "lances": 41,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 87.7,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "Nxe5",
+   "melhor": "g6",
+   "melhor_uci": "g7g6",
+   "linha": "7... g6 8. Qd1 d6 9. exd6 Bxd6",
+   "resposta": "Qxh5",
+   "antes": 47,
+   "depois": -480,
+   "perda": 527,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1bq1rk1/ppppbppp/2n5/4P2n/8/2N2Q2/PPPP1PPP/R1B1KBNR b KQ - 2 7",
+   "explicacao": "Depois de Nxe5, a dama dele tomava o cavalo (Qxh5). Pergunte sempre: o que ele ameaça? O certo era g6.",
+   "aceitos": [
+    "g7g6",
+    "c6d4"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Nc6",
+   "melhor": "Ng4",
+   "melhor_uci": "e5g4",
+   "linha": "9... Ng4 10. Qf3 c5 11. Nge2 cxd4",
+   "resposta": "Qxh5",
+   "antes": 58,
+   "depois": -547,
+   "perda": 605,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1bq1rk1/ppp1bppp/3p4/4n2n/3P4/2N5/PPP1QPPP/R1B1KBNR b KQ - 0 9",
+   "explicacao": "Depois de Nc6, a dama dele tomava o cavalo (Qxh5). Pergunte sempre: o que ele ameaça? O certo era Ng4.",
+   "aceitos": [
+    "e5g4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Bxf5",
+   "melhor": "g6",
+   "melhor_uci": "g7g6",
+   "linha": "12... g6 13. Bxg6 hxg6 14. Qf3 d5",
+   "resposta": "Qxf5",
+   "antes": -625,
+   "depois": -838,
+   "perda": 213,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1bq1rk1/ppp1bppp/3p4/5B1Q/8/2N5/PPP2PPP/R1B1K1NR b KQ - 0 12",
+   "explicacao": "Depois de Bxf5, a dama dele tomava o bispo (Qxf5). Pergunte sempre: o que ele ameaça? O certo era g6.",
+   "aceitos": [
+    "g7g6"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Re5",
+   "melhor": "Rxe2",
+   "melhor_uci": "e8e2",
+   "linha": "16... Rxe2 17. Ne3 Be5 18. Qg4 Rxe3",
+   "resposta": "Qd3",
+   "antes": -712,
+   "depois": -895,
+   "perda": 183,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2qr2k/ppp2ppp/3p1b2/3N1Q2/8/8/PPP1NPPP/R1B2RK1 b - - 6 16",
+   "explicacao": "Com Rxe2, sua torre tomava o cavalo em e2. Você jogou Re5 e deixou passar.",
+   "aceitos": [
+    "e8e2"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Qf7",
+   "melhor": "Qxe1",
+   "melhor_uci": "e6e1",
+   "linha": "25... Qxe1 26. Ba3 Bxa3 27. Qxa3 Qe5",
+   "resposta": "Rxe8+",
+   "antes": -613,
+   "depois": -904,
+   "perda": 291,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4r2k/pp4pp/2pBqp2/8/8/3Q3N/PbP2PPP/4RRK1 b - - 2 25",
+   "explicacao": "Com Qxe1, sua dama tomava a torre em e1. Você jogou Qf7 e deixou passar.",
+   "aceitos": [
+    "e6e1"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "Qb8",
+   "melhor": "Qe7",
+   "melhor_uci": "e8e7",
+   "linha": "30... Qe7 31. Ba3 Qf7 32. g4 h6",
+   "resposta": "Ne6+",
+   "antes": -904,
+   "depois": -1500,
+   "perda": 596,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "4q3/pp4kp/2p2pp1/4b3/5N2/3Q4/PBP2PPP/4R1K1 b - - 5 30",
+   "explicacao": "Depois de Qb8, o cavalo dele dava xeque em e6 (Ne6+). Pergunte sempre: o que ele ameaça? O certo era Qe7.",
+   "aceitos": [
+    "e8e7",
+    "g7g8",
+    "g7f8"
+   ]
+  },
+  {
+   "lance": 33,
+   "jogado": "Qg8",
+   "melhor": "Qd6",
+   "melhor_uci": "b8d6",
+   "linha": "33... Qd6 34. Nd8 Qxd8 35. Qh4+ g5",
+   "resposta": "Qf3+",
+   "antes": -857,
+   "depois": -1078,
+   "perda": 221,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "1q6/pp5p/2p1Nkp1/4p3/8/7Q/P1P2PPP/4R1K1 b - - 3 33",
+   "explicacao": "Depois de Qg8, a dama dele dava xeque em f3 (Qf3+). Pergunte sempre: o que ele ameaça? O certo era Qd6.",
+   "aceitos": [
+    "b8d6",
+    "h7h5"
+   ]
+  },
+  {
+   "lance": 35,
+   "jogado": "Kg5",
+   "melhor": "Kg7",
+   "melhor_uci": "f6g7",
+   "linha": "35... Kg7 36. Rxe5 Qxa2 37. Re1 Qa5",
+   "resposta": "Qe3+",
+   "antes": -970,
+   "depois": -1500,
+   "perda": 530,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "6q1/pp1N4/2p2kp1/4p2p/8/7Q/P1P2PPP/4R1K1 b - - 1 35",
+   "explicacao": "Depois de Kg5, ele tinha mate começando com Qe3+. O certo era Kg7.",
+   "aceitos": [
+    "f6g7"
+   ]
+  }
+ ]
+}

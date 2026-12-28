@@ -1,0 +1,154 @@
+{
+ "id": "8193aa51-fbfa-11f1-9122-60008701000f",
+ "link": "https://www.chess.com/game/live/8193aa51-fbfa-11f1-9122-60008701000f",
+ "data": "2026-12-19",
+ "cor": "pretas",
+ "adversario": "BillyBingBong23",
+ "meu_rating": 498,
+ "rating_adv": 495,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense Classical Cozio Attack",
+ "lances": 21,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 210.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "Bf5",
+   "melhor": "Qe7",
+   "melhor_uci": "d8e7",
+   "linha": "5... Qe7 6. d3 Nf6 7. Nc3 Nc6",
+   "resposta": "d3",
+   "antes": -26,
+   "depois": -615,
+   "perda": 589,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/3p4/8/4n3/5N2/PPPPQPPP/RNB1KB1R b KQkq - 1 5",
+   "explicacao": "Bf5 piorou sua posição. Melhor era Qe7 (5... Qe7 6. d3 Nf6 7. Nc3 Nc6).",
+   "aceitos": [
+    "d8e7"
+   ]
+  },
+  {
+   "lance": 6,
+   "jogado": "Bg6",
+   "melhor": "Bxg4",
+   "melhor_uci": "f5g4",
+   "linha": "6... Bxg4 7. Qxe4+ Qe7 8. Qxe7+ Bxe7",
+   "resposta": "d3",
+   "antes": -487,
+   "depois": -638,
+   "perda": 151,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rn1qkb1r/ppp2ppp/3p4/5b2/4n1P1/5N2/PPPPQP1P/RNB1KB1R b KQkq - 0 6",
+   "explicacao": "Com Bxg4, seu bispo tomava o peão em g4. Você jogou Bg6 e deixou passar.",
+   "aceitos": [
+    "f5e6",
+    "f5g4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Qe7",
+   "melhor": "Bb4+",
+   "melhor_uci": "f8b4",
+   "linha": "8... Bb4+ 9. Nc3 Qf6 10. Bd2 Bxc3",
+   "resposta": "dxe4",
+   "antes": -98,
+   "depois": -430,
+   "perda": 332,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rn1qkb1r/ppp2ppp/6b1/3p2N1/4n1P1/3P4/PPP1QP1P/RNB1KB1R b KQkq - 1 8",
+   "explicacao": "Com Bb4+, seu bispo dava xeque em b4. Você jogou Qe7 e deixou passar.",
+   "aceitos": [
+    "f8e7",
+    "f8b4"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "f6",
+   "melhor": "h6",
+   "melhor_uci": "h7h6",
+   "linha": "13... h6 14. Nc3 hxg5 15. Qf2 Qc5",
+   "resposta": "c3",
+   "antes": 491,
+   "depois": 321,
+   "perda": 170,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr1b1r/ppp1qppp/6b1/6N1/3nP1P1/8/PPPQ2BP/RNB1K2R b KQ - 4 13",
+   "explicacao": "f6 piorou sua posição. Melhor era h6 (13... h6 14. Nc3 hxg5 15. Qf2 Qc5).",
+   "aceitos": [
+    "h7h6"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Bc5+",
+   "melhor": "Qxe2+",
+   "melhor_uci": "e4e2",
+   "linha": "16... Qxe2+ 17. Kxe2 Nd4+ 18. Kf2 Nxc2",
+   "resposta": "Be3",
+   "antes": 916,
+   "depois": 732,
+   "perda": 184,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1b1r/ppp3pp/5pb1/8/4q1P1/5n2/PPP1QKBP/RNB4R b - - 1 16",
+   "explicacao": "Com Qxe2+, sua dama tomava a dama em e2. Você jogou Bc5+ e deixou passar.",
+   "aceitos": [
+    "e4e2"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Rhe8",
+   "melhor": "Qxe2+",
+   "melhor_uci": "e4e2",
+   "linha": "17... Qxe2+ 18. Kxe2 Nd4+ 19. Kf1 Nxc2",
+   "resposta": "Bxf3",
+   "antes": 1027,
+   "depois": 821,
+   "perda": 206,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/ppp3pp/5pb1/2b5/4q1P1/5n2/PPP1Q1BP/RNB2K1R b - - 3 17",
+   "explicacao": "Com Qxe2+, sua dama tomava a dama em e2. Você jogou Rhe8 e deixou passar.",
+   "aceitos": [
+    "e4e2"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Qf4",
+   "melhor": "Qd4",
+   "melhor_uci": "e4d4",
+   "linha": "18... Qd4 19. Qd2 Qc4+ 20. Kg2 Rxd2+",
+   "resposta": "Bxf4",
+   "antes": 857,
+   "depois": -635,
+   "perda": 1492,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2krr3/ppp3pp/5pb1/2b5/4q1P1/5B2/PPP1Q2P/RNB2K1R b - - 0 18",
+   "explicacao": "Depois de Qf4, o bispo dele tomava a dama (Bxf4). Pergunte sempre: o que ele ameaça? O certo era Qd4.",
+   "aceitos": [
+    "e4d4"
+   ]
+  }
+ ]
+}

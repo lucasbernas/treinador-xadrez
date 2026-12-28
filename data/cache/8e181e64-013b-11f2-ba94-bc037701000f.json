@@ -1,0 +1,114 @@
+{
+ "id": "8e181e64-013b-11f2-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/8e181e64-013b-11f2-ba94-bc037701000f",
+ "data": "2026-12-26",
+ "cor": "pretas",
+ "adversario": "Ecologialjet",
+ "meu_rating": 487,
+ "rating_adv": 455,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Queens Pawn Opening 1...d5 2.e3",
+ "lances": 30,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 234.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 15,
+   "jogado": "Qxb5",
+   "melhor": "Nbd7",
+   "melhor_uci": "b8d7",
+   "linha": "15... Nbd7 16. Bc3 Qe3+ 17. Qe2 Qb6",
+   "resposta": "Nc3",
+   "antes": 249,
+   "depois": 16,
+   "perda": 233,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "rn3rk1/p3bppp/5nb1/1PqP4/8/1B3P2/1P1B2PP/RN1QK1NR b KQ - 0 15",
+   "explicacao": "Qxb5 piorou sua posição. Melhor era Nbd7 (15... Nbd7 16. Bc3 Qe3+ 17. Qe2 Qb6).",
+   "aceitos": [
+    "b8d7"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Re8",
+   "melhor": "Bh4+",
+   "melhor_uci": "e7h4",
+   "linha": "19... Bh4+ 20. Kf1 Bxe4 21. Be3 Nd7",
+   "resposta": "Nf3",
+   "antes": 241,
+   "depois": 3,
+   "perda": 238,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/p3bppp/3q2b1/3P4/4P3/1B6/1P1B2PP/2RQK1NR b K - 0 19",
+   "explicacao": "Com Bh4+, seu bispo dava xeque em h4. Você jogou Re8 e deixou passar.",
+   "aceitos": [
+    "e7h4"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Bxh4+",
+   "melhor": "Bxe4",
+   "melhor_uci": "g6e4",
+   "linha": "22... Bxe4 23. Kf2 Rab8 24. Nf3 Qxd5",
+   "resposta": "Rxh4",
+   "antes": 659,
+   "depois": -113,
+   "perda": 772,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3r1k1/p2qbppp/6b1/3P4/4P2P/8/1P1B2P1/2RQK1NR b K - 0 22",
+   "explicacao": "Com Bxe4, seu bispo tomava o peão em e4. Você jogou Bxh4+ e deixou passar.",
+   "aceitos": [
+    "g6e4"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Qf6",
+   "melhor": "Bxf3",
+   "melhor_uci": "e4f3",
+   "linha": "25... Bxf3 26. Qxe7 Rxe7+ 27. Kf2 Bxd5",
+   "resposta": "Rxe4",
+   "antes": 302,
+   "depois": -872,
+   "perda": 1174,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3r1k1/p3qppp/8/3P4/4b2R/5N2/1P1BQ1P1/2R1K3 b - - 1 25",
+   "explicacao": "Com Bxf3, seu bispo tomava o cavalo em f3. Você jogou Qf6 e deixou passar.",
+   "aceitos": [
+    "e4f3"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "Qg6",
+   "melhor": "Bxf3",
+   "melhor_uci": "e4f3",
+   "linha": "26... Bxf3 27. Bxf6 Rxe2+ 28. Kf1 Rxg2",
+   "resposta": "Ne5",
+   "antes": 264,
+   "depois": -354,
+   "perda": 618,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3r1k1/p4ppp/5q2/3P4/4b2R/2B2N2/1P2Q1P1/2R1K3 b - - 3 26",
+   "explicacao": "Com Bxf3, seu bispo tomava o cavalo em f3. Você jogou Qg6 e deixou passar.",
+   "aceitos": [
+    "e4f3"
+   ]
+  }
+ ]
+}

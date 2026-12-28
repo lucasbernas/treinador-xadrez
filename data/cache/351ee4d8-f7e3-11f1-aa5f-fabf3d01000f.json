@@ -1,0 +1,158 @@
+{
+ "id": "351ee4d8-f7e3-11f1-aa5f-fabf3d01000f",
+ "link": "https://www.chess.com/game/live/351ee4d8-f7e3-11f1-aa5f-fabf3d01000f",
+ "data": "2026-12-14",
+ "cor": "pretas",
+ "adversario": "shaanchetrii",
+ "meu_rating": 456,
+ "rating_adv": 479,
+ "resultado": "derrota",
+ "termino": "shaanchetrii won on time",
+ "abertura": "Kings Indian Attack...3.Bg2 e5 4.d3 Nf6 5.O O",
+ "lances": 33,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": true,
+ "tempo_final": 0.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 2,
+   "jogado": "Nf6",
+   "melhor": "e4",
+   "melhor_uci": "e5e4",
+   "linha": "2... e4 3. Nh4 d5 4. d3 Nf6",
+   "resposta": "Nxe5",
+   "antes": -1,
+   "depois": -160,
+   "perda": 159,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/8/5NP1/PPPPPP1P/RNBQKB1R b KQkq - 1 2",
+   "explicacao": "Depois de Nf6, o cavalo dele tomava o peão (Nxe5). Pergunte sempre: o que ele ameaça? O certo era e4.",
+   "aceitos": [
+    "e5e4",
+    "b8c6"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Qf6",
+   "melhor": "Nf6",
+   "melhor_uci": "g4f6",
+   "linha": "8... Nf6 9. d4 exd4 10. exd4 Be7",
+   "resposta": "Nxd5",
+   "antes": -38,
+   "depois": -337,
+   "perda": 299,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1bq1rk1/ppp2ppp/2n5/2bpp3/6n1/P1NPPNP1/1PP2PBP/R1BQ1RK1 b - - 0 8",
+   "explicacao": "Depois de Qf6, o cavalo dele tomava o peão (Nxd5). Pergunte sempre: o que ele ameaça? O certo era Nf6.",
+   "aceitos": [
+    "f8e8",
+    "c8e6",
+    "g4f6"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Qe6",
+   "melhor": "Qd8",
+   "melhor_uci": "f6d8",
+   "linha": "9... Qd8 10. c4 Bd6 11. b4 a5",
+   "resposta": "Nxc7",
+   "antes": -363,
+   "depois": -593,
+   "perda": 230,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1b2rk1/ppp2ppp/2n2q2/2bNp3/6n1/P2PPNP1/1PP2PBP/R1BQ1RK1 b - - 0 9",
+   "explicacao": "Depois de Qe6, o cavalo dele tomava o peão (Nxc7). Pergunte sempre: o que ele ameaça? O certo era Qd8.",
+   "aceitos": [
+    "f6d8",
+    "f6d6"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Qd7",
+   "melhor": "f5",
+   "melhor_uci": "f7f5",
+   "linha": "10... f5 11. c3 fxe4 12. dxe4 h6",
+   "resposta": "h3",
+   "antes": -279,
+   "depois": -498,
+   "perda": 219,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1b2rk1/ppp2ppp/2n1q3/2bNp3/4P1n1/P2P1NP1/1PP2PBP/R1BQ1RK1 b - - 0 10",
+   "explicacao": "Qd7 piorou sua posição. Melhor era f5 (10... f5 11. c3 fxe4 12. dxe4 h6).",
+   "aceitos": [
+    "f7f5"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Qxb2",
+   "melhor": "Be6",
+   "melhor_uci": "c8e6",
+   "linha": "15... Be6 16. Qd4 f6 17. a4 Qe2",
+   "resposta": "Rab1",
+   "antes": 103,
+   "depois": -57,
+   "perda": 160,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1b2rk1/pp3ppp/8/1qPQn3/4PBn1/P5P1/1PP2PBP/R4RK1 b - - 2 15",
+   "explicacao": "Qxb2 piorou sua posição. Melhor era Be6 (15... Be6 16. Qd4 f6 17. a4 Qe2).",
+   "aceitos": [
+    "c8e6",
+    "e5c6",
+    "f8e8"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Ng4",
+   "melhor": "Nc6",
+   "melhor_uci": "e5c6",
+   "linha": "20... Nc6 21. Qc3 Be6 22. Rc5 f6",
+   "resposta": "h3",
+   "antes": 586,
+   "depois": 406,
+   "perda": 180,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1b2rk1/pp2qppp/8/3Rn3/4PP2/PQ4P1/2P3BP/5RK1 b - - 0 20",
+   "explicacao": "Ng4 piorou sua posição. Melhor era Nc6 (20... Nc6 21. Qc3 Be6 22. Rc5 f6).",
+   "aceitos": [
+    "e5c6"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Bxd5",
+   "melhor": "Qc5+",
+   "melhor_uci": "f8c5",
+   "linha": "25... Qc5+ 26. Kg2 Bxd5+ 27. Rxd5 Qxd5+",
+   "resposta": "Rxd5",
+   "antes": 1465,
+   "depois": 799,
+   "perda": 666,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "5qk1/pp3ppp/8/3BP3/5Pn1/Pb4P1/2P4P/3R2K1 b - - 1 25",
+   "explicacao": "Com Qc5+, sua dama dava xeque em c5. Você jogou Bxd5 e deixou passar.",
+   "aceitos": [
+    "f8c5"
+   ]
+  }
+ ]
+}

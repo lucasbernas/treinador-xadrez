@@ -1,0 +1,99 @@
+{
+ "id": "1ff218e8-fb6e-11f1-9122-60008701000f",
+ "link": "https://www.chess.com/game/live/1ff218e8-fb6e-11f1-9122-60008701000f",
+ "data": "2026-12-19",
+ "cor": "brancas",
+ "adversario": "Karlantony",
+ "meu_rating": 506,
+ "rating_adv": 469,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won - game abandoned",
+ "abertura": "Vienna Game Max Lange Defense 3.Bc4",
+ "lances": 19,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 400.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 10,
+   "jogado": "Qxf8+",
+   "melhor": "Qf7#",
+   "melhor_uci": "f3f7",
+   "linha": "10. Qf7#",
+   "resposta": "Kd7",
+   "antes": 1500,
+   "depois": 948,
+   "perda": 552,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": true,
+   "fen": "r2qkbnr/ppp4p/2n3p1/3pp3/2B1P3/2NP1Q2/PPP3PP/R1B2RK1 w kq - 0 10",
+   "explicacao": "Você tinha mate forçado começando com Qf7# (10. Qf7#). Jogou Qxf8+.",
+   "aceitos": [
+    "f3f7"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Bb5+",
+   "melhor": "Bxd5",
+   "melhor_uci": "c4d5",
+   "linha": "12. Bxd5 Qe8 13. Qe6+ Kd8 14. Qxe5",
+   "resposta": "c6",
+   "antes": 1110,
+   "depois": 939,
+   "perda": 171,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2q2nr/pppknQ1p/6p1/3pp3/2B1P3/2NP4/PPP3PP/R1B2RK1 w - - 3 12",
+   "explicacao": "Com Bxd5, seu bispo tomava o peão em d5. Você jogou Bb5+ e deixou passar.",
+   "aceitos": [
+    "e4d5",
+    "c4d5"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Nd5",
+   "melhor": "Nxe4",
+   "melhor_uci": "c3e4",
+   "linha": "14. Nxe4 Kc7 15. Bb3 Qe8 16. Bd2",
+   "resposta": "b5",
+   "antes": 980,
+   "depois": 761,
+   "perda": 219,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2q2nr/pp1knQ1p/2p3p1/4p3/B3p3/2NP4/PPP3PP/R1B2RK1 w - - 0 14",
+   "explicacao": "Com Nxe4, seu cavalo tomava o peão em e4. Você jogou Nd5 e deixou passar.",
+   "aceitos": [
+    "a4b3",
+    "c3e4"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Rf6+",
+   "melhor": "c4",
+   "melhor_uci": "c2c4",
+   "linha": "17. c4 exd3 18. Rac1 Qb6+ 19. Kh1",
+   "resposta": "Nxf6",
+   "antes": 801,
+   "depois": 600,
+   "perda": 201,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2q2nr/p3nQ1p/3k2p1/1B1pp1B1/4p3/3P4/PPP3PP/R4RK1 w - - 1 17",
+   "explicacao": "Depois de Rf6+, o cavalo dele tomava a torre (Nxf6). Pergunte sempre: o que ele ameaça? O certo era c4.",
+   "aceitos": [
+    "d3d4",
+    "c2c4",
+    "f7g7"
+   ]
+  }
+ ]
+}

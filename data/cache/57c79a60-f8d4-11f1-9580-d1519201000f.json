@@ -1,0 +1,231 @@
+{
+ "id": "57c79a60-f8d4-11f1-9580-d1519201000f",
+ "link": "https://www.chess.com/game/live/57c79a60-f8d4-11f1-9580-d1519201000f",
+ "data": "2026-12-15",
+ "cor": "pretas",
+ "adversario": "Mohand19872024",
+ "meu_rating": 480,
+ "rating_adv": 510,
+ "resultado": "derrota",
+ "termino": "Mohand19872024 won by checkmate",
+ "abertura": "Bishops Opening Berlin Defense",
+ "lances": 25,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 151.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 3,
+   "jogado": "Qe7",
+   "melhor": "d5",
+   "melhor_uci": "d7d5",
+   "linha": "3... d5 4. exd5 Bxg4 5. f3 Bh5",
+   "resposta": "Nc3",
+   "antes": 278,
+   "depois": 71,
+   "perda": 207,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P1P1/8/PPPP1P1P/RNBQK1NR b KQkq - 0 3",
+   "explicacao": "Qe7 piorou sua posição. Melhor era d5 (3... d5 4. exd5 Bxg4 5. f3 Bh5).",
+   "aceitos": [
+    "d7d5"
+   ]
+  },
+  {
+   "lance": 5,
+   "jogado": "Ng4",
+   "melhor": "Nfd7",
+   "melhor_uci": "f6d7",
+   "linha": "5... Nfd7 6. Be3 c6 7. a4 Nc5",
+   "resposta": "h3",
+   "antes": -20,
+   "depois": -480,
+   "perda": 460,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1kb1r/ppp1qppp/3p1n2/4p1P1/2B1P3/3P4/PPP2P1P/RNBQK1NR b KQkq - 0 5",
+   "explicacao": "Ng4 piorou sua posição. Melhor era Nfd7 (5... Nfd7 6. Be3 c6 7. a4 Nc5).",
+   "aceitos": [
+    "f6d7",
+    "f6g8"
+   ]
+  },
+  {
+   "lance": 6,
+   "jogado": "g6",
+   "melhor": "h6",
+   "melhor_uci": "h7h6",
+   "linha": "6... h6 7. Nc3 Nc6 8. Nd5 Qd7",
+   "resposta": "Ng1",
+   "antes": -10,
+   "depois": -225,
+   "perda": 215,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1kb1r/ppp1qppp/3p4/4p1P1/2B1P1n1/3P3N/PPP2P1P/RNBQK2R b KQkq - 2 6",
+   "explicacao": "g6 piorou sua posição. Melhor era h6 (6... h6 7. Nc3 Nc6 8. Nd5 Qd7).",
+   "aceitos": [
+    "h7h6"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Qd7",
+   "melhor": "Qd8",
+   "melhor_uci": "e7d8",
+   "linha": "8... Qd8 9. f3 Ne3 10. Bxe3 Bxh3",
+   "resposta": "f3",
+   "antes": -248,
+   "depois": -558,
+   "perda": 310,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1b1kb1r/ppp1qp1p/2np2p1/3Np1P1/2B1P1n1/3P3N/PPP2P1P/R1BQK2R b KQkq - 3 8",
+   "explicacao": "Qd7 piorou sua posição. Melhor era Qd8 (8... Qd8 9. f3 Ne3 10. Bxe3 Bxh3).",
+   "aceitos": [
+    "e7d8"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "hxg5",
+   "melhor": "Be7",
+   "melhor_uci": "f8e7",
+   "linha": "10... Be7 11. Nf2 hxg5 12. c3 Na5",
+   "resposta": "Nf6+",
+   "antes": -659,
+   "depois": -968,
+   "perda": 309,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1b1kb1r/pppq1p2/2np2pp/3Np1P1/2B1P1P1/3P3N/PPP4P/R1BQK2R b KQkq - 0 10",
+   "explicacao": "Depois de hxg5, o cavalo dele dava xeque em f6 (Nf6+). Pergunte sempre: o que ele ameaça? O certo era Be7.",
+   "aceitos": [
+    "f8e7"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Rxh3",
+   "melhor": "Bg7",
+   "melhor_uci": "f8g7",
+   "linha": "11... Bg7 12. Nf2 f6 13. Be3 Qd8",
+   "resposta": "Nf6+",
+   "antes": -687,
+   "depois": -851,
+   "perda": 164,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1kb1r/pppq1p2/2np2p1/3Np1B1/2B1P1P1/3P3N/PPP4P/R2QK2R b KQkq - 0 11",
+   "explicacao": "Depois de Rxh3, o cavalo dele dava xeque em f6 (Nf6+). Pergunte sempre: o que ele ameaça? O certo era Bg7.",
+   "aceitos": [
+    "f8g7"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Bxg4+",
+   "melhor": "Nf3",
+   "melhor_uci": "g5f3",
+   "linha": "19... Nf3 20. Qg2 Nxe5 21. Qxh3 Bxg4+",
+   "resposta": "Qxg4",
+   "antes": -185,
+   "depois": -685,
+   "perda": 500,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1bk4/ppp2p2/3p2pb/1P2P1n1/2B1P1P1/7r/P1P1K2P/R5QR b - - 0 19",
+   "explicacao": "Depois de Bxg4+, a dama dele tomava o bispo (Qxg4). Pergunte sempre: o que ele ameaça? O certo era Nf3.",
+   "aceitos": [
+    "g5f3",
+    "c8e6",
+    "c8d7"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Rh5",
+   "melhor": "Re3",
+   "melhor_uci": "h3e3",
+   "linha": "21... Re3 22. Qxe3 Bxe3 23. Rhe1 Nd2",
+   "resposta": "h4",
+   "antes": 345,
+   "depois": -84,
+   "perda": 429,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r2k4/ppp2p2/3p2pb/1P2P3/2B1n1b1/7r/P1P3KP/R5QR b - - 1 21",
+   "explicacao": "Rh5 piorou sua posição. Melhor era Re3 (21... Re3 22. Qxe3 Bxe3 23. Rhe1 Nd2).",
+   "aceitos": [
+    "h3e3"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Nxd6",
+   "melhor": "Bh3+",
+   "melhor_uci": "g4h3",
+   "linha": "22... Bh3+ 23. Kf3 Nd2+ 24. Kf2 Nxc4",
+   "resposta": "h4",
+   "antes": 438,
+   "depois": -192,
+   "perda": 630,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2k4/ppp2p2/3P2pb/1P5r/2B1n1b1/8/P1P3KP/R5QR b - - 0 22",
+   "explicacao": "Com Bh3+, seu bispo dava xeque em h3. Você jogou Nxd6 e deixou passar.",
+   "aceitos": [
+    "g4h3"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Ke8",
+   "melhor": "Bh3+",
+   "melhor_uci": "g4h3",
+   "linha": "23... Bh3+ 24. Kf3 Kd7 25. Rad1 Bg5",
+   "resposta": "Rhe1+",
+   "antes": -125,
+   "depois": -742,
+   "perda": 617,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2k4/ppp2p2/3n2pb/1P5r/2BQ2b1/8/P1P3KP/R6R b - - 1 23",
+   "explicacao": "Com Bh3+, seu bispo dava xeque em h3. Você jogou Ke8 e deixou passar.",
+   "aceitos": [
+    "g4h3"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Kf8",
+   "melhor": "Kd8",
+   "melhor_uci": "e8d8",
+   "linha": "24... Kd8 25. h4 Bf5 26. Qf6+ Kd7",
+   "resposta": "Qh8#",
+   "antes": -629,
+   "depois": -1500,
+   "perda": 871,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r3k3/ppp2p2/3n2pb/1P5r/2BQ2b1/8/P1P3KP/4R2R b - - 3 24",
+   "explicacao": "Depois de Kf8, ele tinha mate começando com Qh8#. O certo era Kd8.",
+   "aceitos": [
+    "e8d8"
+   ]
+  }
+ ]
+}

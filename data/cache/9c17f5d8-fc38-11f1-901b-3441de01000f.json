@@ -1,0 +1,118 @@
+{
+ "id": "9c17f5d8-fc38-11f1-901b-3441de01000f",
+ "link": "https://www.chess.com/game/live/9c17f5d8-fc38-11f1-901b-3441de01000f",
+ "data": "2026-12-20",
+ "cor": "pretas",
+ "adversario": "rahul228925",
+ "meu_rating": 489,
+ "rating_adv": 496,
+ "resultado": "derrota",
+ "termino": "rahul228925 won by checkmate",
+ "abertura": "Caro Kann Defense 2.d4 d5",
+ "lances": 13,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 348.7,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "O-O",
+   "melhor": "h6",
+   "melhor_uci": "h7h6",
+   "linha": "7... h6 8. Nh3 Nbd7 9. Bb3 O-O",
+   "resposta": "Nd2",
+   "antes": 315,
+   "depois": 40,
+   "perda": 275,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqk2r/pp3ppp/2pbpn2/6N1/2BPp3/4B3/PPP2PPP/RN1QK2R b KQkq - 3 7",
+   "explicacao": "O-O piorou sua posição. Melhor era h6 (7... h6 8. Nh3 Nbd7 9. Bb3 O-O).",
+   "aceitos": [
+    "h7h6",
+    "b7b5"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "b6",
+   "melhor": "b5",
+   "melhor_uci": "b7b5",
+   "linha": "8... b5 9. Bb3 Nd5 10. Qc1 f5",
+   "resposta": "fxe4",
+   "antes": 334,
+   "depois": 73,
+   "perda": 261,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pp3ppp/2pbpn2/6N1/2BPp3/4BP2/PPP3PP/RN1QK2R b KQ - 0 8",
+   "explicacao": "Depois de b6, o peão dele tomava o peão (fxe4). Pergunte sempre: o que ele ameaça? O certo era b5.",
+   "aceitos": [
+    "b7b5",
+    "f6d5"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "c5",
+   "melhor": "h6",
+   "melhor_uci": "h7h6",
+   "linha": "9... h6 10. Nc3 hxg5 11. e5 Nd5",
+   "resposta": "e5",
+   "antes": 73,
+   "depois": -285,
+   "perda": 358,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbq1rk1/p4ppp/1ppbpn2/6N1/2BPP3/4B3/PPP3PP/RN1QK2R b KQ - 0 9",
+   "explicacao": "c5 piorou sua posição. Melhor era h6 (9... h6 10. Nc3 hxg5 11. e5 Nd5).",
+   "aceitos": [
+    "h7h6",
+    "b6b5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Ba6",
+   "melhor": "h6",
+   "melhor_uci": "h7h6",
+   "linha": "10... h6 11. exf6 hxg5 12. Nc3 Qxf6",
+   "resposta": "Bxa6",
+   "antes": -306,
+   "depois": -555,
+   "perda": 249,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/p4ppp/1p1bpn2/2p1P1N1/2BP4/4B3/PPP3PP/RN1QK2R b KQ - 0 10",
+   "explicacao": "Depois de Ba6, o bispo dele tomava o bispo (Bxa6). Pergunte sempre: o que ele ameaça? O certo era h6.",
+   "aceitos": [
+    "h7h6",
+    "c5d4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Bb7",
+   "melhor": "Qf5",
+   "melhor_uci": "f6f5",
+   "linha": "12... Qf5 13. Qxf5 exf5 14. Bxa6 Nxa6",
+   "resposta": "Qxh7#",
+   "antes": -474,
+   "depois": -1500,
+   "perda": 1026,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "rn3rk1/p4ppp/bp1bpq2/2p3N1/2BP4/3QB3/PPP3PP/RN2K2R b KQ - 1 12",
+   "explicacao": "Depois de Bb7, ele tinha mate começando com Qxh7#. O certo era Qf5.",
+   "aceitos": [
+    "f6f5"
+   ]
+  }
+ ]
+}

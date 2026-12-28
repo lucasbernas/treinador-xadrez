@@ -1,0 +1,190 @@
+{
+ "id": "7c571e65-ffba-11f1-ab81-c3d7e201000f",
+ "link": "https://www.chess.com/game/live/7c571e65-ffba-11f1-ab81-c3d7e201000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "Sanchri08",
+ "meu_rating": 479,
+ "rating_adv": 457,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Bishops Opening Boi Variation",
+ "lances": 29,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 156.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Bb3",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "6. exd5 Qe7 7. Nxe5 Nd7 8. Nd3",
+   "resposta": "d4",
+   "antes": 471,
+   "depois": -43,
+   "perda": 514,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnb1k1nr/pp3ppp/2p2q2/2bpp3/2B1P3/2N2N2/PPPPQPPP/R1B1K2R w KQkq - 0 6",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou Bb3 e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "O-O",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "7. exd5 Bxf3 8. gxf3 Qe7 9. Rg1",
+   "resposta": "d4",
+   "antes": 355,
+   "depois": -122,
+   "perda": 477,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rn2k1nr/pp3ppp/2p2q2/2bpp3/4P1b1/1BN2N2/PPPPQPPP/R1B1K2R w KQkq - 2 7",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou O-O e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "d3",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "8. exd5 Bxf3 9. Qxf3 Qxf3 10. gxf3",
+   "resposta": "d4",
+   "antes": 171,
+   "depois": 3,
+   "perda": 168,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rn2k2r/pp3ppp/2p2q1n/2bpp3/4P1b1/1BN2N2/PPPPQPPP/R1B2RK1 w kq - 4 8",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou d3 e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Bg5",
+   "melhor": "g4",
+   "melhor_uci": "g2g4",
+   "linha": "10. g4 Nxg4 11. Ng5 Bxf2+ 12. Kh1",
+   "resposta": "Bxf3",
+   "antes": 302,
+   "depois": -515,
+   "perda": 817,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rn3rk1/pp3ppp/2p2q1n/2bpp2b/4P3/1BNP1N1P/PPP1QPP1/R1B2RK1 w - - 1 10",
+   "explicacao": "Depois de Bg5, o bispo dele tomava o cavalo (Bxf3). Pergunte sempre: o que ele ameaça? O certo era g4.",
+   "aceitos": [
+    "g2g4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Kh1",
+   "melhor": "hxg4",
+   "melhor_uci": "h3g4",
+   "linha": "12. hxg4 Bxg4 13. Nxe5 Qxg5 14. Qxg4",
+   "resposta": "Nxf2+",
+   "antes": 4,
+   "depois": -533,
+   "perda": 537,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/pp3ppp/2p3q1/2bpp1Bb/4P1n1/1BNP1N1P/PPP1QP2/R4RK1 w - - 0 12",
+   "explicacao": "Com hxg4, seu peão tomava o cavalo em g4. Você jogou Kh1 e deixou passar.",
+   "aceitos": [
+    "h3g4"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "hxg4",
+   "melhor": "Nh4",
+   "melhor_uci": "f3h4",
+   "linha": "14. Nh4 Nf6 15. Qe1 Nxe4 16. Nxg6",
+   "resposta": "Bxg4",
+   "antes": 475,
+   "depois": 41,
+   "perda": 434,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/pp3ppp/1bp3q1/4p1Bb/4N1n1/1B1P1N1P/PPP1QP2/R4R1K w - - 1 14",
+   "explicacao": "Depois de hxg4, o bispo dele tomava o peão (Bxg4). Pergunte sempre: o que ele ameaça? O certo era Nh4.",
+   "aceitos": [
+    "f3h4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Rg1",
+   "melhor": "Kg2",
+   "melhor_uci": "h1g2",
+   "linha": "15. Kg2 Nd7 16. Rh1 Nc5 17. Nh4",
+   "resposta": "Qh5+",
+   "antes": 58,
+   "depois": -484,
+   "perda": 542,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/pp3ppp/1bp3q1/4p1B1/4N1b1/1B1P1N2/PPP1QP2/R4R1K w - - 0 15",
+   "explicacao": "Depois de Rg1, a dama dele dava xeque em h5 (Qh5+). Pergunte sempre: o que ele ameaça? O certo era Kg2.",
+   "aceitos": [
+    "h1g2"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "d4",
+   "melhor": "Rxg6+",
+   "melhor_uci": "g1g6",
+   "linha": "26. Rxg6+ hxg6 27. Rh8#",
+   "resposta": "g5",
+   "antes": 1500,
+   "depois": -463,
+   "perda": 1963,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r4rk1/pp3p1p/nbp3p1/4B3/8/1B1P4/PPPq1P1R/6RK w - - 0 26",
+   "explicacao": "Você tinha mate forçado começando com Rxg6+ (26. Rxg6+ hxg6 27. Rh8#). Jogou d4.",
+   "aceitos": [
+    "g1g6"
+   ]
+  },
+  {
+   "lance": 27,
+   "jogado": "c3",
+   "melhor": "Rxh5",
+   "melhor_uci": "h2h5",
+   "linha": "27. Rxh5 Qh6 28. Rxh6 Bd8 29. Rgxg6#",
+   "resposta": "Qd3",
+   "antes": 1500,
+   "depois": -798,
+   "perda": 2298,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r4rk1/pp3p2/nbp3p1/4B2p/3P4/1B6/PPPq1P1R/6RK w - - 0 27",
+   "explicacao": "Você tinha mate forçado começando com Rxh5 (27. Rxh5 Qh6 28. Rxh6 Bd8 29. Rgxg6#). Jogou c3.",
+   "aceitos": [
+    "h2h5"
+   ]
+  }
+ ]
+}

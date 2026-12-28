@@ -1,0 +1,18 @@
+{
+ "id": "8d611924-006e-11f2-abce-4e823d01000f",
+ "link": "https://www.chess.com/game/live/8d611924-006e-11f2-abce-4e823d01000f",
+ "data": "2026-12-25",
+ "cor": "pretas",
+ "adversario": "IvanPerun7",
+ "meu_rating": 464,
+ "rating_adv": 424,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Kings Pawn Opening 1...e5",
+ "lances": 15,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 527.8,
+ "tempo_inicial": 600,
+ "erros": []
+}

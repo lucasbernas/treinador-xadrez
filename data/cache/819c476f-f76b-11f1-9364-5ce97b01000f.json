@@ -1,0 +1,78 @@
+{
+ "id": "819c476f-f76b-11f1-9364-5ce97b01000f",
+ "link": "https://www.chess.com/game/live/819c476f-f76b-11f1-9364-5ce97b01000f",
+ "data": "2026-12-14",
+ "cor": "pretas",
+ "adversario": "Degox16",
+ "meu_rating": 448,
+ "rating_adv": 451,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Queens Pawn Opening Chigorin Variation 2...Nf6",
+ "lances": 24,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 251.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "e6",
+   "melhor": "e5",
+   "melhor_uci": "e7e5",
+   "linha": "5... e5 6. dxe5 Qxd1+ 7. Nxd1 Nxe4",
+   "resposta": "Nf3",
+   "antes": 19,
+   "depois": -139,
+   "perda": 158,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqkb1r/pp2pppp/2p2n2/8/3PP3/2N5/PPP3PP/R1BQKBNR b KQkq - 0 5",
+   "explicacao": "e6 piorou sua posição. Melhor era e5 (5... e5 6. dxe5 Qxd1+ 7. Nxd1 Nxe4).",
+   "aceitos": [
+    "e7e5"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Ne3",
+   "melhor": "Nxc3",
+   "melhor_uci": "d5c3",
+   "linha": "11... Nxc3 12. bxc3 Nxd3+ 13. Qxd3 Bd7",
+   "resposta": "Bxe3",
+   "antes": -72,
+   "depois": -806,
+   "perda": 734,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1bq1rk1/pp2bppp/2p1p3/3nP1B1/1n1P3P/2NB1N2/PPP1Q1P1/R3K2R b KQ - 6 11",
+   "explicacao": "Com Nxc3, seu cavalo tomava o cavalo em c3. Você jogou Ne3 e deixou passar.",
+   "aceitos": [
+    "c6c5",
+    "c8d7",
+    "b4d3"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Nf4+",
+   "melhor": "Nxc3+",
+   "melhor_uci": "d5c3",
+   "linha": "20... Nxc3+ 21. bxc3 Bxe4 22. Rag1 Rab8",
+   "resposta": "Kd1",
+   "antes": 1065,
+   "depois": 876,
+   "perda": 189,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/pb5p/4p1p1/1BpnP1q1/3PQ3/P1N5/1PP1K1P1/R6R b - - 1 20",
+   "explicacao": "Com Nxc3+, seu cavalo tomava o cavalo em c3. Você jogou Nf4+ e deixou passar.",
+   "aceitos": [
+    "d5c3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "250c33f8-00d4-11f2-924d-f9fbe301000f",
+ "link": "https://www.chess.com/game/live/250c33f8-00d4-11f2-924d-f9fbe301000f",
+ "data": "2026-12-26",
+ "cor": "brancas",
+ "adversario": "Chris879Apple",
+ "meu_rating": 472,
+ "rating_adv": 462,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Scandinavian Defense",
+ "lances": 22,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 321.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 10,
+   "jogado": "Bd3",
+   "melhor": "Nd5",
+   "melhor_uci": "c3d5",
+   "linha": "10. Nd5 Kf7 11. Nxc7 Qc6 12. Nxa8",
+   "resposta": "Bg7",
+   "antes": 914,
+   "depois": 475,
+   "perda": 439,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1kbn1/ppp1p2r/4q2p/4B1p1/4P3/2N2N2/PPP3PP/R2QKB1R w KQq - 2 10",
+   "explicacao": "Bd3 piorou sua posição. Melhor era Nd5 (10. Nd5 Kf7 11. Nxc7 Qc6 12. Nxa8).",
+   "aceitos": [
+    "c3d5"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Qe2",
+   "melhor": "Nd5",
+   "melhor_uci": "c3d5",
+   "linha": "11. Nd5 Kf7 12. Nxc7 Qb6 13. Nxa8",
+   "resposta": "c6",
+   "antes": 994,
+   "depois": 724,
+   "perda": 270,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "rnb1kbn1/1pp1p2r/p3q2p/4B1p1/4P3/2NB1N2/PPP3PP/R2QK2R w KQq - 0 11",
+   "explicacao": "Qe2 piorou sua posição. Melhor era Nd5 (11. Nd5 Kf7 12. Nxc7 Qb6 13. Nxa8).",
+   "aceitos": [
+    "c3d5"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "O-O-O",
+   "melhor": "Nd5",
+   "melhor_uci": "c3d5",
+   "linha": "12. Nd5 Ra7 13. Nxc7+ Rxc7 14. Bxc7",
+   "resposta": "g4",
+   "antes": 790,
+   "depois": 618,
+   "perda": 172,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "rnb1kbn1/2p1p2r/p3q2p/1p2B1p1/4P3/2NB1N2/PPP1Q1PP/R3K2R w KQq - 0 12",
+   "explicacao": "O-O-O piorou sua posição. Melhor era Nd5 (12. Nd5 Ra7 13. Nxc7+ Rxc7 14. Bxc7).",
+   "aceitos": [
+    "c3d5"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Bc4",
+   "melhor": "Bb5+",
+   "melhor_uci": "d3b5",
+   "linha": "14. Bb5+ axb5 15. Qxb5+ Nc6 16. Nf6#",
+   "resposta": "Qd6",
+   "antes": 1500,
+   "depois": 1158,
+   "perda": 342,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "rnb2bn1/2pkp2r/p3q2p/3NB1p1/1p2P3/3B1N2/PPP1Q1PP/2KR3R w - - 2 14",
+   "explicacao": "Você tinha mate forçado começando com Bb5+ (14. Bb5+ axb5 15. Qxb5+ Nc6 16. Nf6#). Jogou Bc4.",
+   "aceitos": [
+    "d3b5"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Nxe7+",
+   "melhor": "Nf6#",
+   "melhor_uci": "d5f6",
+   "linha": "15. Nf6#",
+   "resposta": "Kxe7",
+   "antes": 1500,
+   "depois": 931,
+   "perda": 569,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "rnb2bn1/2pkp2r/p1q4p/3NB1p1/1pB1P3/5N2/PPP1Q1PP/2KR3R w - - 4 15",
+   "explicacao": "Você tinha mate forçado começando com Nf6# (15. Nf6#). Jogou Nxe7+.",
+   "aceitos": [
+    "d5f6",
+    "d5c7"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Bg3",
+   "melhor": "Bxg8",
+   "melhor_uci": "c4g8",
+   "linha": "17. Bxg8 b3 18. axb3 Qb5 19. Qf2",
+   "resposta": "Qg6",
+   "antes": 902,
+   "depois": 675,
+   "perda": 227,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b2bn1/2pnk2r/p1q4p/4B1p1/1pB1P3/5N2/PPP1Q1PP/2KR1R2 w - - 2 17",
+   "explicacao": "Com Bxg8, seu bispo tomava o cavalo em g8. Você jogou Bg3 e deixou passar.",
+   "aceitos": [
+    "c4g8"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Bxe5",
+   "melhor": "Nxe5",
+   "melhor_uci": "f3e5",
+   "linha": "19. Nxe5 Qd5 20. Bxd5 Bf6 21. Bxa8",
+   "resposta": "Bb7",
+   "antes": 1500,
+   "depois": 1061,
+   "perda": 439,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b3n1/2p1k1br/p1q4p/4n1p1/1pB5/5NB1/PPP1Q1PP/2KR1R2 w - - 0 19",
+   "explicacao": "Com Nxe5, seu cavalo tomava o cavalo em e5. Você jogou Bxe5 e deixou passar.",
+   "aceitos": [
+    "f3e5"
+   ]
+  }
+ ]
+}

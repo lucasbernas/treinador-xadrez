@@ -1,0 +1,18 @@
+{
+ "id": "9dce06f8-fcae-11f1-9f33-71682101000f",
+ "link": "https://www.chess.com/game/live/9dce06f8-fcae-11f1-9f33-71682101000f",
+ "data": "2026-12-20",
+ "cor": "brancas",
+ "adversario": "budhell",
+ "meu_rating": 481,
+ "rating_adv": 455,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening Berlin Spielmann Attack",
+ "lances": 10,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 493.3,
+ "tempo_inicial": 600,
+ "erros": []
+}

@@ -1,0 +1,175 @@
+{
+ "id": "ab6a4ba1-ffa6-11f1-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/ab6a4ba1-ffa6-11f1-9b36-feb61c01000f",
+ "data": "2026-12-24",
+ "cor": "pretas",
+ "adversario": "080808ab",
+ "meu_rating": 448,
+ "rating_adv": 470,
+ "resultado": "derrota",
+ "termino": "080808ab won by checkmate",
+ "abertura": "Center Game",
+ "lances": 22,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 234.5,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 2,
+   "jogado": "f6",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "2... exd4 3. Nf3 Bb4+ 4. Nbd2 Nf6",
+   "resposta": "Nf3",
+   "antes": 5,
+   "depois": -169,
+   "perda": 174,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou f6 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 5,
+   "jogado": "Nb4",
+   "melhor": "Nxd4",
+   "melhor_uci": "c6d4",
+   "linha": "5... Nxd4 6. Nxd4 exd4 7. Qxd4 Nc6",
+   "resposta": "dxe5",
+   "antes": -121,
+   "depois": -512,
+   "perda": 391,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkb1r/ppppn1pp/2n2p2/1B2p3/3PP3/2N2N2/PPP2PPP/R1BQK2R b KQkq - 5 5",
+   "explicacao": "Com Nxd4, seu cavalo tomava o peão em d4. Você jogou Nb4 e deixou passar.",
+   "aceitos": [
+    "e5d4",
+    "c6d4",
+    "a7a6"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "cxd5",
+   "melhor": "Nxd5",
+   "melhor_uci": "e7d5",
+   "linha": "10... Nxd5 11. Qe2 Bb4+ 12. c3 Be7",
+   "resposta": "Bb5+",
+   "antes": -606,
+   "depois": -784,
+   "perda": 178,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkb1r/pp2n1pp/2p5/3NN3/2B5/8/PPP2PPP/R1BQK2R b KQkq - 0 10",
+   "explicacao": "Com Nxd5, seu cavalo tomava o cavalo em d5. Você jogou cxd5 e deixou passar.",
+   "aceitos": [
+    "e7d5"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Bd7",
+   "melhor": "Nc6",
+   "melhor_uci": "e7c6",
+   "linha": "11... Nc6 12. Nxc6 bxc6 13. Bxc6+ Bd7",
+   "resposta": "Bxd7+",
+   "antes": -844,
+   "depois": -1001,
+   "perda": 157,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1bqkb1r/pp2n1pp/8/1B1pN3/8/8/PPP2PPP/R1BQK2R b KQkq - 1 11",
+   "explicacao": "Depois de Bd7, o bispo dele tomava o bispo (Bxd7+). Pergunte sempre: o que ele ameaça? O certo era Nc6.",
+   "aceitos": [
+    "e7c6"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Kf7",
+   "melhor": "Qa5+",
+   "melhor_uci": "d8a5",
+   "linha": "12... Qa5+ 13. c3 Qxb5 14. Nxf8 Rxf8",
+   "resposta": "Qf3+",
+   "antes": -270,
+   "depois": -1024,
+   "perda": 754,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2qkb1r/pp1Nn1pp/8/1B1p4/8/8/PPP2PPP/R1BQK2R b KQkq - 0 12",
+   "explicacao": "Com Qa5+, sua dama dava xeque em a5. Você jogou Kf7 e deixou passar.",
+   "aceitos": [
+    "d8a5"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Qb6",
+   "melhor": "Qa6",
+   "melhor_uci": "b5a6",
+   "linha": "16... Qa6 17. Qf3 Rg8 18. O-O-O Qxa4",
+   "resposta": "O-O",
+   "antes": -748,
+   "depois": -938,
+   "perda": 190,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r4b1r/pp2n1pp/4k3/1q1pN3/P4B2/2P5/1P3PPP/R2QK2R b KQ - 0 16",
+   "explicacao": "Qb6 piorou sua posição. Melhor era Qa6 (16... Qa6 17. Qf3 Rg8 18. O-O-O Qxa4).",
+   "aceitos": [
+    "b5e8"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Bd6",
+   "melhor": "Qa6",
+   "melhor_uci": "b6a6",
+   "linha": "19... Qa6 20. Nd3 Kf7 21. Be5 g6",
+   "resposta": "Qxd5+",
+   "antes": -695,
+   "depois": -1500,
+   "perda": 805,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "3r1b1r/pp4pp/1q2k3/3pNn2/P4B2/2P2Q2/1P3PPP/3RK2R b K - 6 19",
+   "explicacao": "Depois de Bd6, ele tinha mate começando com Qxd5+. O certo era Qa6.",
+   "aceitos": [
+    "b6a6",
+    "g7g5"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "d4",
+   "melhor": "Bxe5",
+   "melhor_uci": "d6e5",
+   "linha": "20... Bxe5 21. cxd5+ Kd7 22. Bxe5 Qb4+",
+   "resposta": "Qd5+",
+   "antes": -324,
+   "depois": -1500,
+   "perda": 1176,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "3r3r/pp4pp/1q1bk3/3pNn2/P1P2B2/5Q2/1P3PPP/3RK2R b K - 0 20",
+   "explicacao": "Depois de d4, ele tinha mate começando com Qd5+. O certo era Bxe5.",
+   "aceitos": [
+    "d6e5",
+    "b6a5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "ba3a7312-fc28-11f1-9122-60008701000f",
+ "link": "https://www.chess.com/game/live/ba3a7312-fc28-11f1-9122-60008701000f",
+ "data": "2026-12-20",
+ "cor": "pretas",
+ "adversario": "mac42479",
+ "meu_rating": 505,
+ "rating_adv": 467,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Kings Pawn Opening 1...e5",
+ "lances": 23,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 214.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Re8",
+   "melhor": "Qe7",
+   "melhor_uci": "d8e7",
+   "linha": "9... Qe7 10. Qe2 Re8 11. Bxd5 Qxe5",
+   "resposta": "Nxd5",
+   "antes": 249,
+   "depois": -39,
+   "perda": 288,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1bq1rk1/pp3ppp/n1p5/2bnB3/8/1PN3P1/P1PP1PBP/RN1QK2R b KQ - 1 9",
+   "explicacao": "Depois de Re8, o cavalo dele tomava o cavalo (Nxd5). Pergunte sempre: o que ele ameaça? O certo era Qe7.",
+   "aceitos": [
+    "d8e7"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Bf5",
+   "melhor": "Nxf4",
+   "melhor_uci": "d5f4",
+   "linha": "10... Nxf4 11. d4 Rxe5+ 12. Kf1 Nxg2",
+   "resposta": "Nxd5",
+   "antes": 976,
+   "depois": 273,
+   "perda": 703,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqr1k1/pp3ppp/n1p5/2bnB3/5P2/1PN3P1/P1PP2BP/RN1QK2R b KQ - 0 10",
+   "explicacao": "Com Nxf4, seu cavalo tomava o peão em f4. Você jogou Bf5 e deixou passar.",
+   "aceitos": [
+    "d5f4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "g5",
+   "melhor": "Rxe5+",
+   "melhor_uci": "e8e5",
+   "linha": "15... Rxe5+ 16. Qe2 Rxe2+ 17. Kxe2 Qg2+",
+   "resposta": "Qe2",
+   "antes": 1500,
+   "depois": 844,
+   "perda": 656,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r3r1k1/pp3ppp/8/2bqBb2/5P2/1P4P1/P1PP3P/R2QKR2 b Q - 1 15",
+   "explicacao": "Você tinha mate forçado começando com Rxe5+ (15... Rxe5+ 16. Qe2 Rxe2+ 17. Kxe2 Qg2+). Jogou g5.",
+   "aceitos": [
+    "e8e5"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Re8",
+   "melhor": "Qa1+",
+   "melhor_uci": "e5a1",
+   "linha": "20... Qa1+ 21. Ke2 Re8+ 22. Kf3 Qxf1#",
+   "resposta": "Qxg5+",
+   "antes": 1500,
+   "depois": 743,
+   "perda": 757,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r5k1/pp3p1p/8/2b1qbpQ/8/1P4P1/P1PP3P/3K1R2 b - - 3 20",
+   "explicacao": "Você tinha mate forçado começando com Qa1+ (20... Qa1+ 21. Ke2 Re8+ 22. Kf3 Qxf1#). Jogou Re8.",
+   "aceitos": [
+    "e5a1"
+   ]
+  }
+ ]
+}

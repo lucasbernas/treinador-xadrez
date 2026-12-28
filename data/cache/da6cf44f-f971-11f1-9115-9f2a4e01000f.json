@@ -1,0 +1,155 @@
+{
+ "id": "da6cf44f-f971-11f1-9115-9f2a4e01000f",
+ "link": "https://www.chess.com/game/live/da6cf44f-f971-11f1-9115-9f2a4e01000f",
+ "data": "2026-12-16",
+ "cor": "pretas",
+ "adversario": "Gurman_rltaladro",
+ "meu_rating": 481,
+ "rating_adv": 518,
+ "resultado": "derrota",
+ "termino": "Gurman_rltaladro won by resignation",
+ "abertura": "Petrovs Defense Three Knights Game",
+ "lances": 27,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 292.5,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 4,
+   "jogado": "Nxe4",
+   "melhor": "Qe7",
+   "melhor_uci": "d8e7",
+   "linha": "4... Qe7 5. d4 d6 6. Nf3 Nxe4",
+   "resposta": "Nxe4",
+   "antes": -93,
+   "depois": -571,
+   "perda": 478,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/pp1p1ppp/2p2n2/4N3/4P3/2N5/PPPP1PPP/R1BQKB1R b KQkq - 0 4",
+   "explicacao": "Depois de Nxe4, o cavalo dele tomava o cavalo (Nxe4). Pergunte sempre: o que ele ameaça? O certo era Qe7.",
+   "aceitos": [
+    "d8e7",
+    "f8b4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Be6",
+   "melhor": "Bxd3",
+   "melhor_uci": "f5d3",
+   "linha": "8... Bxd3 9. cxd3 Qe7+ 10. Kf1 h6",
+   "resposta": "Nxe6",
+   "antes": -579,
+   "depois": -822,
+   "perda": 243,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rn1qkb1r/pp3ppp/2p5/3p1bN1/8/3B1N2/PPPP1PPP/R1BQK2R b KQkq - 1 8",
+   "explicacao": "Com Bxd3, seu bispo tomava o bispo em d3. Você jogou Be6 e deixou passar.",
+   "aceitos": [
+    "f5d3"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Bd6",
+   "melhor": "h5",
+   "melhor_uci": "h7h5",
+   "linha": "16... h5 17. Bf5 hxg4 18. Bxg4 Bd6",
+   "resposta": "Bf5",
+   "antes": -409,
+   "depois": -642,
+   "perda": 233,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr3r/pp1nb2p/2p2q2/3p2p1/6P1/3B1N2/PP1P1P1P/R1BQR1K1 b - - 0 16",
+   "explicacao": "Bd6 piorou sua posição. Melhor era h5 (16... h5 17. Bf5 hxg4 18. Bxg4 Bd6).",
+   "aceitos": [
+    "h7h5"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "g4",
+   "melhor": "Qxf5",
+   "melhor_uci": "f6f5",
+   "linha": "18... Qxf5 19. d4 Rdf8 20. Kh1 Rxh5",
+   "resposta": "Bxg4",
+   "antes": 674,
+   "depois": -307,
+   "perda": 981,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/pp1n4/2pb1q2/3p1BpP/8/5N2/PP1P1P1P/R1BQR1K1 b - - 0 18",
+   "explicacao": "Com Qxf5, sua dama tomava o bispo em f5. Você jogou g4 e deixou passar.",
+   "aceitos": [
+    "f6f5"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Qg5",
+   "melhor": "Rdg8",
+   "melhor_uci": "d8g8",
+   "linha": "19... Rdg8 20. h3 Rxg4+ 21. hxg4 Qf4",
+   "resposta": "Nxg5",
+   "antes": -296,
+   "depois": -1177,
+   "perda": 881,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2kr3r/pp1n4/2pb1q2/3p3P/6B1/5N2/PP1P1P1P/R1BQR1K1 b - - 0 19",
+   "explicacao": "Depois de Qg5, o cavalo dele tomava a dama (Nxg5). Pergunte sempre: o que ele ameaça? O certo era Rdg8.",
+   "aceitos": [
+    "d8g8",
+    "h8g8"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Rdf8",
+   "melhor": "Bf4",
+   "melhor_uci": "d6f4",
+   "linha": "21... Bf4 22. Nxd8 Kxd8 23. Re6 Ne5",
+   "resposta": "Nxd6+",
+   "antes": -1097,
+   "depois": -1276,
+   "perda": 179,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2kr2r1/pp1n1N2/2pb4/3p3P/6B1/8/PP1P1P1P/R1BQR1K1 b - - 2 21",
+   "explicacao": "Depois de Rdf8, o cavalo dele tomava o bispo (Nxd6+). Pergunte sempre: o que ele ameaça? O certo era Bf4.",
+   "aceitos": [
+    "c8c7"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Nxh5",
+   "melhor": "Rg7",
+   "melhor_uci": "g8g7",
+   "linha": "24... Rg7 25. d3 Nxg4 26. hxg4 Rh7",
+   "resposta": "Qe7",
+   "antes": -1315,
+   "depois": -1500,
+   "perda": 185,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "1k3rr1/pp6/2pN1n2/3p3P/6B1/7P/PP1PQP2/R1B1R1K1 b - - 0 24",
+   "explicacao": "Nxh5 piorou sua posição. Melhor era Rg7 (24... Rg7 25. d3 Nxg4 26. hxg4 Rh7).",
+   "aceitos": [
+    "g8g7",
+    "f6g4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "2873f0b3-022c-11f2-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/2873f0b3-022c-11f2-ba94-bc037701000f",
+ "data": "2026-12-27",
+ "cor": "brancas",
+ "adversario": "MantasRazas",
+ "meu_rating": 462,
+ "rating_adv": 457,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Modern Defense with 1 e4 2.Bc4 Bg7",
+ "lances": 20,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 358.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 3,
+   "jogado": "b3",
+   "melhor": "d4",
+   "melhor_uci": "d2d4",
+   "linha": "3. d4 d6 4. Nf3 Nf6 5. Qe2",
+   "resposta": "Bxa1",
+   "antes": 40,
+   "depois": -598,
+   "perda": 638,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqk1nr/ppppppbp/6p1/8/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3",
+   "explicacao": "Depois de b3, o bispo dele tomava a torre (Bxa1). Pergunte sempre: o que ele ameaça? O certo era d4.",
+   "aceitos": [
+    "d2d4",
+    "g1f3",
+    "b1c3"
+   ]
+  },
+  {
+   "lance": 5,
+   "jogado": "Qf3",
+   "melhor": "Ne2",
+   "melhor_uci": "g1e2",
+   "linha": "5. Ne2 Nxe4 6. Nd2 Nc3 7. Nxc3",
+   "resposta": "Bxd4",
+   "antes": -567,
+   "depois": -821,
+   "perda": 254,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqk2r/pppppp1p/5np1/8/2BPP3/1P6/P1P2PPP/bNBQK1NR w Kkq - 1 5",
+   "explicacao": "Depois de Qf3, o bispo dele tomava o peão (Bxd4). Pergunte sempre: o que ele ameaça? O certo era Ne2.",
+   "aceitos": [
+    "g1e2",
+    "c2c3",
+    "e4e5"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Re1",
+   "melhor": "Nxd5",
+   "melhor_uci": "c3d5",
+   "linha": "13. Nxd5 Nc6 14. c4 f6 15. Ba3",
+   "resposta": "Nc6",
+   "antes": -32,
+   "depois": -271,
+   "perda": 239,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn1qk2r/1p3p1p/p5p1/3ppb2/8/1PN2Q2/P1P2PPP/1NB2RK1 w kq - 2 13",
+   "explicacao": "Com Nxd5, seu cavalo tomava o peão em d5. Você jogou Re1 e deixou passar.",
+   "aceitos": [
+    "c3d5"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Nbc3",
+   "melhor": "Nxf6+",
+   "melhor_uci": "d5f6",
+   "linha": "15. Nxf6+ Kf8 16. Ng4+ Bf5 17. Bh6+",
+   "resposta": "O-O",
+   "antes": 766,
+   "depois": -83,
+   "perda": 849,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn1qk2r/1p5p/p4pp1/3Np3/8/1P3Q2/P1b2PPP/1NB1R1K1 w kq - 0 15",
+   "explicacao": "Com Nxf6+, seu cavalo tomava o peão em f6. Você jogou Nbc3 e deixou passar.",
+   "aceitos": [
+    "d5f6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "d8caa1b1-f25b-11f1-8c94-91998401000f",
+ "link": "https://www.chess.com/game/live/d8caa1b1-f25b-11f1-8c94-91998401000f",
+ "data": "2026-12-07",
+ "cor": "brancas",
+ "adversario": "nadeemns123",
+ "meu_rating": 607,
+ "rating_adv": 638,
+ "resultado": "derrota",
+ "termino": "nadeemns123 won by resignation",
+ "abertura": "Scandinavian Defense Closed 2...d4 3.Nce2 c5",
+ "lances": 11,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 354.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Nfxd4",
+   "melhor": "Nexd4",
+   "melhor_uci": "e2d4",
+   "linha": "6. Nexd4 cxd3 7. Bxd3 a6 8. O-O",
+   "resposta": "cxd3",
+   "antes": 497,
+   "depois": 235,
+   "perda": 262,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkbnr/p3pppp/8/1p6/2ppP3/3P1N2/PPP1NPPP/R1BQKB1R w KQkq - 0 6",
+   "explicacao": "Com Nexd4, seu cavalo tomava o peão em d4. Você jogou Nfxd4 e deixou passar.",
+   "aceitos": [
+    "d3c4",
+    "e2d4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Qa4+",
+   "melhor": "Bf4",
+   "melhor_uci": "c1f4",
+   "linha": "8. Bf4 e6 9. Rc1 Bd7 10. g3",
+   "resposta": "Bd7",
+   "antes": 464,
+   "depois": 200,
+   "perda": 264,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqkbnr/p3pppp/8/8/1p1NP3/3P4/PP2NPPP/R1BQKB1R w KQkq - 0 8",
+   "explicacao": "Qa4+ piorou sua posição. Melhor era Bf4 (8. Bf4 e6 9. Rc1 Bd7 10. g3).",
+   "aceitos": [
+    "c1f4"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Nb3",
+   "melhor": "Qb7",
+   "melhor_uci": "b4b7",
+   "linha": "10. Qb7 Nf6 11. Qxa8 Bb4+ 12. Kd1",
+   "resposta": "Bxb4+",
+   "antes": 159,
+   "depois": -1039,
+   "perda": 1198,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rn1qkbnr/p2b1ppp/8/4p3/1Q1NP3/3P4/PP2NPPP/R1B1KB1R w KQkq - 0 10",
+   "explicacao": "Depois de Nb3, o bispo dele tomava a dama (Bxb4+). Pergunte sempre: o que ele ameaça? O certo era Qb7.",
+   "aceitos": [
+    "b4b7"
+   ]
+  }
+ ]
+}

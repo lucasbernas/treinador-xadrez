@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2f3a2a">
+<title>Treinador de xadrez</title>
+<meta name="claude:search" content="Treinador pessoal de xadrez com problemas feitos a partir dos erros das próprias partidas, revisados com repetição espaçada. Tem um tabuleiro para tocar e mover, filtros por tipo de erro, gráficos de evolução semanal e rating, e a lista de partidas analisadas. Parecido com um app de puzzles de xadrez com análise de motor.">
+
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1f1f1d;--tx2:#6b6a65;--ln:rgba(0,0,0,.09);--ok:#1D9E75;--okbg:#e1f5ee;--bad:#E24B4A;--badbg:#fcebeb;--warn:#EF9F27;--acc:#185FA5;--lt:#EBECD0;--dk:#779556}
+@media(prefers-color-scheme:dark){:root{--bg:#161615;--card:#1f1f1e;--tx:#ecebe7;--tx2:#a3a29c;--ln:rgba(255,255,255,.1);--okbg:#0b3a2c;--badbg:#3d1414}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(env(safe-area-inset-top) + 10px) 16px 8px;border-bottom:.5px solid var(--ln)}
+header h1{font-size:18px;font-weight:500;margin:0}header p{margin:0;font-size:12px;color:var(--tx2)}
+nav{display:flex;gap:6px;margin-top:8px}nav button{flex:1}
+main{max-width:520px;margin:0 auto;padding:14px 14px calc(env(safe-area-inset-bottom) + 30px)}
+button{font:inherit;font-size:14px;color:var(--tx);background:transparent;border:.5px solid var(--ln);border-radius:8px;padding:9px 10px;cursor:pointer}
+button.on,button.primary{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.card{background:var(--card);border:.5px solid var(--ln);border-radius:12px;padding:14px;margin-bottom:12px}
+.muted{color:var(--tx2);font-size:13px}.row{display:flex;gap:8px;align-items:center}.grow{flex:1}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.chips button{font-size:12px;padding:5px 10px;border-radius:999px}
+.board{position:relative;display:grid;grid-template-columns:repeat(8,1fr);width:100%;aspect-ratio:1;border-radius:6px;overflow:hidden;user-select:none;touch-action:manipulation}
+.sq{position:relative;display:flex;align-items:center;justify-content:center;font-size:min(10.5vw,52px);line-height:1}
+.sq.l{background:var(--lt)}.sq.d{background:var(--dk)}
+.sq .pc{font-variant-emoji:text}.pc.w{color:#fff;-webkit-text-stroke:1.2px #222}.pc.b{color:#1a1a1a}
+.sq.sel{box-shadow:inset 0 0 0 4px rgba(239,159,39,.95)}.sq.dot::after{content:"";position:absolute;width:26%;height:26%;border-radius:50%;background:rgba(0,0,0,.22)}
+.sq.good{box-shadow:inset 0 0 0 4px var(--ok)}.sq.bad{box-shadow:inset 0 0 0 4px var(--bad)}.sq.from{background:#f2d36b}.sq.d.from{background:#c9b04a}
+.sq .co{position:absolute;font-size:9px;color:#444;bottom:1px;right:3px}.sq .ro{position:absolute;font-size:9px;color:#444;top:1px;left:3px}
+.fb{border-radius:8px;padding:10px 12px;margin-top:10px;font-size:14px}.fb.ok{background:var(--okbg);color:var(--ok)}.fb.bad{background:var(--badbg);color:var(--bad)}
+.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:var(--ln);color:var(--tx2)}
+.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.metric{background:var(--card);border:.5px solid var(--ln);border-radius:10px;padding:12px}.metric b{display:block;font-size:22px;font-weight:500}.metric span{font-size:12px;color:var(--tx2)}
+.bar{height:8px;border-radius:4px;background:var(--ln);overflow:hidden;margin:4px 0 10px}.bar i{display:block;height:100%;background:var(--bad)}
+.g{border-top:.5px solid var(--ln);padding:10px 0}.g:first-child{border-top:0}
+.res{font-size:12px;padding:2px 8px;border-radius:6px}.res.vitoria{background:var(--okbg);color:var(--ok)}.res.derrota{background:var(--badbg);color:var(--bad)}.res.empate{background:var(--ln)}
+a{color:var(--acc)}h2{font-size:16px;font-weight:500;margin:0 0 8px}canvas{max-width:100%}
+.fly{position:absolute;display:flex;align-items:center;justify-content:center;font-size:min(10.5vw,52px);line-height:1;z-index:3;pointer-events:none;will-change:transform}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Treinador de xadrez</h1>
+  <p id="sub">Carregando…</p>
+  <nav>
+    <button data-tab="treinar" class="on">Treinar</button>
+    <button data-tab="evolucao">Evolução</button>
+    <button data-tab="partidas">Partidas</button>
+  </nav>
+</header>
+<main>
+  <section id="treinar">
+    <div class="chips" id="filtros"></div>
+    <div class="card">
+      <div class="row" style="margin-bottom:8px">
+        <span class="tag" id="pz-cat"></span><span class="grow"></span><span class="muted" id="pz-fila"></span>
+      </div>
+      <p id="pz-titulo" style="margin:0 0 8px;font-weight:500"></p>
+      <div class="board" id="tab"></div>
+      <div id="pz-fb"></div>
+      <div class="row" style="margin-top:10px">
+        <button id="b-dica" class="grow">Dica</button>
+        <button id="b-ver" class="grow">Ver solução</button>
+        <button id="b-prox" class="grow primary">Próximo</button>
+      </div>
+    </div>
+    <div class="card">
+      <p class="muted" style="margin:0 0 8px">Seu progresso fica salvo neste aparelho. Para levar a outro aparelho, exporte aqui e importe lá.</p>
+      <div class="row"><button id="b-exp" class="grow">Exportar progresso</button><button id="b-imp" class="grow">Importar</button></div>
+      <input type="file" id="f-imp" accept=".json" class="hidden">
+    </div>
+  </section>
+
+  <section id="evolucao" class="hidden">
+    <div class="metrics" id="metricas"></div>
+    <div class="card"><h2>Raio-X: erros por partida</h2><div id="raiox"></div></div>
+    <div class="card"><h2>Evolução semanal</h2><p class="muted" style="margin-top:0">Erros por partida. A meta é a linha descer.</p><canvas id="c-evo" height="220"></canvas></div>
+    <div class="card"><h2>Rating</h2><canvas id="c-rat" height="180"></canvas></div>
+    <div class="card" id="card-rep"><h2>Erros de abertura repetidos</h2><div id="rep"></div></div>
+  </section>
+
+  <section id="partidas" class="hidden"><div class="card" id="lista"></div></section>
+</main>
+<script src="vendor/chess.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+{
+ "id": "589161c7-023d-11f2-8bb7-ac907501000f",
+ "link": "https://www.chess.com/game/live/589161c7-023d-11f2-8bb7-ac907501000f",
+ "data": "2026-12-27",
+ "cor": "pretas",
+ "adversario": "gugugagabanyoyapiyor",
+ "meu_rating": 454,
+ "rating_adv": 435,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Vienna Game Falkbeer Variation",
+ "lances": 25,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 404.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Qe7",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "6... exd4 7. Nb5 h6 8. e5 Re8",
+   "resposta": "dxe5",
+   "antes": 458,
+   "depois": -53,
+   "perda": 511,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pppp1pbp/5np1/4p1N1/3PP3/2N5/PPP2PPP/R1BQKB1R b KQ - 0 6",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou Qe7 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "Nc6",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "7... exd4 8. Qxd4 h6 9. Nf3 Nxe4",
+   "resposta": "d5",
+   "antes": 212,
+   "depois": 49,
+   "perda": 163,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnb2rk1/ppppqpbp/5np1/4p1N1/2BPP3/2N5/PPP2PPP/R1BQK2R b KQ - 2 7",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou Nc6 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Nh5",
+   "melhor": "Nxc2+",
+   "melhor_uci": "d4c2",
+   "linha": "9... Nxc2+ 10. Kd1 Nxa1 11. Nd5 Qd6",
+   "resposta": "g4",
+   "antes": 716,
+   "depois": 359,
+   "perda": 357,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b2rk1/ppppqpbp/5np1/4p1N1/2BnP3/2N4Q/PPP2PPP/R1B1K2R b KQ - 1 9",
+   "explicacao": "Com Nxc2+, seu cavalo tomava o peão em c2. Você jogou Nh5 e deixou passar.",
+   "aceitos": [
+    "d4c2",
+    "h7h6"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "d6",
+   "melhor": "exf4",
+   "melhor_uci": "e5f4",
+   "linha": "10... exf4 11. Bxf4 h6 12. Nd5 Qc5",
+   "resposta": "f5",
+   "antes": 701,
+   "depois": 245,
+   "perda": 456,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b2rk1/ppppqpbp/6p1/4p1Nn/2BnPP2/2N4Q/PPP3PP/R1B1K2R b KQ - 0 10",
+   "explicacao": "Com exf4, seu peão tomava o peão em f4. Você jogou d6 e deixou passar.",
+   "aceitos": [
+    "e5f4"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Rd8",
+   "melhor": "Qf3",
+   "melhor_uci": "f7f3",
+   "linha": "16... Qf3 17. Ne3 Qxh1 18. exd6 Bh6",
+   "resposta": "Nf6+",
+   "antes": 1467,
+   "depois": 1222,
+   "perda": 245,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r5k1/ppp2qbp/3p2p1/3NP2n/4P3/7P/PP1K3P/n1B4R b - - 1 16",
+   "explicacao": "Depois de Rd8, o cavalo dele dava xeque em f6 (Nf6+). Pergunte sempre: o que ele ameaça? O certo era Qf3.",
+   "aceitos": [
+    "f7f2",
+    "f7f3"
+   ]
+  }
+ ]
+}

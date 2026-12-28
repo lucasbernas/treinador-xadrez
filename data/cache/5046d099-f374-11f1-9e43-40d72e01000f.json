@@ -1,0 +1,60 @@
+{
+ "id": "5046d099-f374-11f1-9e43-40d72e01000f",
+ "link": "https://www.chess.com/game/live/5046d099-f374-11f1-9e43-40d72e01000f",
+ "data": "2026-12-09",
+ "cor": "brancas",
+ "adversario": "Wreyesn",
+ "meu_rating": 574,
+ "rating_adv": 619,
+ "resultado": "derrota",
+ "termino": "Wreyesn won by resignation",
+ "abertura": "Bishops Opening Berlin Defense 3.d3",
+ "lances": 8,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 562.5,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "d4",
+   "melhor": "Ne2",
+   "melhor_uci": "g1e2",
+   "linha": "6. Ne2 d5 7. exd5 Nxd5 8. O-O",
+   "resposta": "Nxe4",
+   "antes": 23,
+   "depois": -149,
+   "perda": 172,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pppp1ppp/5n2/4p3/2B1P3/2PP4/P1P2PPP/R1BQK1NR w KQ - 1 6",
+   "explicacao": "Depois de d4, o cavalo dele tomava o peão (Nxe4). Pergunte sempre: o que ele ameaça? O certo era Ne2.",
+   "aceitos": [
+    "d1f3",
+    "g1e2",
+    "c1g5"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "Qe2",
+   "melhor": "Ne2",
+   "melhor_uci": "g1e2",
+   "linha": "7. Ne2 d5 8. Bd3 Bg4 9. dxe5",
+   "resposta": "exd4",
+   "antes": -145,
+   "depois": -345,
+   "perda": 200,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pppp1ppp/8/4p3/2BPn3/2P5/P1P2PPP/R1BQK1NR w KQ - 0 7",
+   "explicacao": "Depois de Qe2, o peão dele tomava o peão (exd4). Pergunte sempre: o que ele ameaça? O certo era Ne2.",
+   "aceitos": [
+    "g1e2",
+    "c1a3"
+   ]
+  }
+ ]
+}

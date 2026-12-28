@@ -1,0 +1,118 @@
+{
+ "id": "68f8ae34-f3ee-11f1-9337-ac181801000f",
+ "link": "https://www.chess.com/game/live/68f8ae34-f3ee-11f1-9337-ac181801000f",
+ "data": "2026-12-09",
+ "cor": "pretas",
+ "adversario": "LordofChaos476CE",
+ "meu_rating": 514,
+ "rating_adv": 549,
+ "resultado": "derrota",
+ "termino": "LordofChaos476CE won on time",
+ "abertura": "Petrovs Defense Classical Variation",
+ "lances": 51,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": true,
+ "tempo_final": 0.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Qd7",
+   "melhor": "Qe5",
+   "melhor_uci": "e7e5",
+   "linha": "9... Qe5 10. Ne3 Bd6 11. g3 Bh3",
+   "resposta": "Nxf6+",
+   "antes": 62,
+   "depois": -801,
+   "perda": 863,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r3kb1r/ppp1qp1p/2n2p2/3N1b2/4p3/8/PPPPBPPP/R1BQ1RK1 b kq - 5 9",
+   "explicacao": "Depois de Qd7, o cavalo dele tomava o peão (Nxf6+). Pergunte sempre: o que ele ameaça? O certo era Qe5.",
+   "aceitos": [
+    "e7e5"
+   ]
+  },
+  {
+   "lance": 28,
+   "jogado": "Re2",
+   "melhor": "Bf7",
+   "melhor_uci": "d5f7",
+   "linha": "28... Bf7 29. Bg6 Rf8 30. Bxf7 Rxf7",
+   "resposta": "cxd5",
+   "antes": -992,
+   "depois": -1153,
+   "perda": 161,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "4r3/1k5B/2p5/p1pb4/2Pn1P2/3Q4/PP4PP/5R1K b - - 0 28",
+   "explicacao": "Depois de Re2, o peão dele tomava o bispo (cxd5). Pergunte sempre: o que ele ameaça? O certo era Bf7.",
+   "aceitos": [
+    "d5f7",
+    "d5e6",
+    "d5f3"
+   ]
+  },
+  {
+   "lance": 37,
+   "jogado": "cxb4",
+   "melhor": "axb3",
+   "melhor_uci": "a4b3",
+   "linha": "37... axb3 38. axb3 Bg4 39. b4 Bxf5",
+   "resposta": "Kxd4",
+   "antes": 289,
+   "depois": -6,
+   "perda": 295,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/4k3/2p5/2p2P2/pPPn4/3BKb2/P6P/8 b - b3 0 37",
+   "explicacao": "Com axb3, seu peão tomava en passant em b3. Você jogou cxb4 e deixou passar.",
+   "aceitos": [
+    "a4b3"
+   ]
+  },
+  {
+   "lance": 44,
+   "jogado": "b2+",
+   "melhor": "Bg4",
+   "melhor_uci": "d1g4",
+   "linha": "44... Bg4 45. Kb2 c5 46. Kxb3 Bd1+",
+   "resposta": "Kxd1",
+   "antes": -17,
+   "depois": -647,
+   "perda": 630,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/8/2p2k2/5P2/2P5/1p1B4/7P/2Kb4 b - - 9 44",
+   "explicacao": "Depois de b2+, o rei dele tomava o bispo (Kxd1). Pergunte sempre: o que ele ameaça? O certo era Bg4.",
+   "aceitos": [
+    "d1h5",
+    "d1g4",
+    "d1f3"
+   ]
+  },
+  {
+   "lance": 47,
+   "jogado": "Kg7",
+   "melhor": "Kf7",
+   "melhor_uci": "f6f7",
+   "linha": "47... Kf7 48. h5 Kf6 49. h6 Ke5",
+   "resposta": "Bd3",
+   "antes": -816,
+   "depois": -1034,
+   "perda": 218,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "8/8/5k2/2p2P2/2P4P/8/8/1B1K4 b - - 0 47",
+   "explicacao": "Kg7 piorou sua posição. Melhor era Kf7 (47... Kf7 48. h5 Kf6 49. h6 Ke5).",
+   "aceitos": [
+    "f6e7"
+   ]
+  }
+ ]
+}

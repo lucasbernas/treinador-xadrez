@@ -1,0 +1,79 @@
+{
+ "id": "69086057-f430-11f1-a9a1-2146e701000f",
+ "link": "https://www.chess.com/game/live/69086057-f430-11f1-a9a1-2146e701000f",
+ "data": "2026-12-10",
+ "cor": "brancas",
+ "adversario": "Icrackmyhbs",
+ "meu_rating": 488,
+ "rating_adv": 526,
+ "resultado": "derrota",
+ "termino": "Icrackmyhbs won by resignation",
+ "abertura": "Owens Defense",
+ "lances": 12,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 384.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Nc5",
+   "melhor": "a3",
+   "melhor_uci": "a2a3",
+   "linha": "9. a3 Nd5 10. Nf3 e6 11. Qe2",
+   "resposta": "Bxg2",
+   "antes": 72,
+   "depois": -438,
+   "perda": 510,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r2qkbnr/1bp1pppp/p7/1p6/1n2N3/1B1P4/PPP2PPP/R1BQK1NR w KQkq - 2 9",
+   "explicacao": "Depois de Nc5, o bispo dele tomava o peão (Bxg2). Pergunte sempre: o que ele ameaça? O certo era a3.",
+   "aceitos": [
+    "a2a3",
+    "g1f3",
+    "d1e2"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Nb7",
+   "melhor": "Qg4",
+   "melhor_uci": "d1g4",
+   "linha": "10. Qg4 Nxc2+ 11. Bxc2 Bxh1 12. f3",
+   "resposta": "Bxb7",
+   "antes": -436,
+   "depois": -850,
+   "perda": 414,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r2qkbnr/2p1pppp/p7/1pN5/1n6/1B1P4/PPP2PbP/R1BQK1NR w KQkq - 0 10",
+   "explicacao": "Depois de Nb7, o bispo dele tomava o cavalo (Bxb7). Pergunte sempre: o que ele ameaça? O certo era Qg4.",
+   "aceitos": [
+    "d1g4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "h3",
+   "melhor": "Nc5",
+   "melhor_uci": "b7c5",
+   "linha": "11. Nc5 Bxh1 12. Nf3 e6 13. Nxe6",
+   "resposta": "Qxb7",
+   "antes": -596,
+   "depois": -786,
+   "perda": 190,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "rq2kbnr/1Np1pppp/p7/1p6/1n6/1B1P4/PPP2PbP/R1BQK1NR w KQkq - 2 11",
+   "explicacao": "Depois de h3, a dama dele tomava o cavalo (Qxb7). Pergunte sempre: o que ele ameaça? O certo era Nc5.",
+   "aceitos": [
+    "b7c5",
+    "b7a5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "0c4c040b-fa97-11f1-a90b-3845dd01000f",
+ "link": "https://www.chess.com/game/live/0c4c040b-fa97-11f1-a90b-3845dd01000f",
+ "data": "2026-12-18",
+ "cor": "pretas",
+ "adversario": "rockurbody",
+ "meu_rating": 498,
+ "rating_adv": 502,
+ "resultado": "derrota",
+ "termino": "rockurbody won by resignation",
+ "abertura": "Petrovs Defense Three Knights Game",
+ "lances": 15,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 404.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "d5",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "6... exd4 7. Nxd4 d5 8. exd5 cxd5",
+   "resposta": "dxc5",
+   "antes": 2,
+   "depois": -330,
+   "perda": 332,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pp1p1ppp/2p2n2/2b1p3/2BPP3/2N2N2/PPP2PPP/R1BQ1RK1 b - - 0 6",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou d5 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Ng4",
+   "melhor": "cxd5",
+   "melhor_uci": "c6d5",
+   "linha": "8... cxd5 9. Ndb5 a6 10. Bg5 axb5",
+   "resposta": "Nf3",
+   "antes": -83,
+   "depois": -755,
+   "perda": 672,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pp3ppp/2p2n2/3Pp3/2BN4/2N5/PPP2PPP/R1BQ1RK1 b - - 0 8",
+   "explicacao": "Com cxd5, seu peão tomava o peão em d5. Você jogou Ng4 e deixou passar.",
+   "aceitos": [
+    "c6d5"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Nd4",
+   "melhor": "e4",
+   "melhor_uci": "e5e4",
+   "linha": "12... e4 13. Ne7+ Nxe7 14. Bxe7 exf3",
+   "resposta": "Ne7+",
+   "antes": -337,
+   "depois": -1033,
+   "perda": 696,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b2rk1/pp3ppp/2n3q1/3Np1B1/2B3n1/5N2/PPP2PPP/R2Q1RK1 b - - 3 12",
+   "explicacao": "Depois de Nd4, o cavalo dele dava xeque em e7 (Ne7+). Pergunte sempre: o que ele ameaça? O certo era e4.",
+   "aceitos": [
+    "e5e4"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Kg8",
+   "melhor": "fxg6",
+   "melhor_uci": "f7g6",
+   "linha": "14... fxg6 15. Nxd4 exd4 16. Bh4 h6",
+   "resposta": "Nxf8",
+   "antes": -982,
+   "depois": -1282,
+   "perda": 300,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b2r1k/pp3ppp/6N1/4p1B1/2Bn2n1/5N2/PPP2PPP/R2Q1RK1 b - - 0 14",
+   "explicacao": "Com fxg6, seu peão tomava o cavalo em g6. Você jogou Kg8 e deixou passar.",
+   "aceitos": [
+    "f7g6"
+   ]
+  }
+ ]
+}

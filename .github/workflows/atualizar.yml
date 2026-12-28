@@ -1,0 +1,60 @@
+name: Atualizar treinador
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # todo dia às 06:17 (horário de Brasília)
+  workflow_dispatch:         # botão "Run workflow" para rodar na hora
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: treinador
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Stockfish e dependências
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q stockfish
+          pip install -r requirements.txt
+
+      - name: Buscar partidas novas e analisar
+        env:
+          CHESS_USUARIO: ${{ vars.CHESS_USUARIO || 'TankeKnight' }}
+        run: python -m treinador atualizar
+
+      - name: Guardar análises (para não reanalisar amanhã)
+        run: |
+          git config user.name "treinador-bot"
+          git config user.email "treinador-bot@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "Atualiza análises [skip ci]"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  publicar:
+    needs: atualizar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

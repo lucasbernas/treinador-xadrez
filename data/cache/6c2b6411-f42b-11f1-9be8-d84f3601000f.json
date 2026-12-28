@@ -1,0 +1,139 @@
+{
+ "id": "6c2b6411-f42b-11f1-9be8-d84f3601000f",
+ "link": "https://www.chess.com/game/live/6c2b6411-f42b-11f1-9be8-d84f3601000f",
+ "data": "2026-12-09",
+ "cor": "pretas",
+ "adversario": "BOchooo",
+ "meu_rating": 488,
+ "rating_adv": 510,
+ "resultado": "derrota",
+ "termino": "BOchooo won on time",
+ "abertura": "Petrovs Defense",
+ "lances": 34,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": true,
+ "tempo_final": 1.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "Nbd7",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "7... exd4 8. Nxd4 Re8 9. Bg5 h6",
+   "resposta": "dxc5",
+   "antes": 43,
+   "depois": -574,
+   "perda": 617,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pp3ppp/2pp1n2/2b1p3/2BPP3/2N2N2/PPP2PPP/R1BQ1RK1 b - - 0 7",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou Nbd7 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Qa5",
+   "melhor": "b5",
+   "melhor_uci": "b7b5",
+   "linha": "11... b5 12. Bd3 h6 13. Bxf6 Nxf6",
+   "resposta": "Rxd6",
+   "antes": -533,
+   "depois": -700,
+   "perda": 167,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1bqr1k1/pp1n1ppp/2pp1n2/4p1B1/2B1P3/2N2N2/PPP1QPPP/3R1RK1 b - - 5 11",
+   "explicacao": "Depois de Qa5, a torre dele tomava o peão (Rxd6). Pergunte sempre: o que ele ameaça? O certo era b5.",
+   "aceitos": [
+    "b7b5",
+    "h7h6"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "h6",
+   "melhor": "Rf8",
+   "melhor_uci": "e8f8",
+   "linha": "16... Rf8 17. Bxf7+ Rxf7 18. Nxf7 Nf4",
+   "resposta": "Bxf7+",
+   "antes": -832,
+   "depois": -1060,
+   "perda": 228,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1r1k1/pp1n1ppp/2pR4/2q1p1Nn/2B1P2B/2NQ3P/PPP2PP1/5RK1 b - - 4 16",
+   "explicacao": "Depois de h6, o bispo dele tomava o peão (Bxf7+). Pergunte sempre: o que ele ameaça? O certo era Rf8.",
+   "aceitos": [
+    "e8f8"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Ng3",
+   "melhor": "Nf4",
+   "melhor_uci": "h5f4",
+   "linha": "18... Nf4 19. Nf7+ Kg8 20. Qd1 Nf6",
+   "resposta": "Nf7+",
+   "antes": -990,
+   "depois": -1315,
+   "perda": 325,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1B2k/pp1n2p1/2pR3p/2q1p1Nn/4P2B/2NQ3P/PPP2PP1/5RK1 b - - 0 18",
+   "explicacao": "Depois de Ng3, o cavalo dele dava xeque em f7 (Nf7+). Pergunte sempre: o que ele ameaça? O certo era Nf4.",
+   "aceitos": [
+    "h6g5",
+    "h5f4"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Nh5",
+   "melhor": "Nf8",
+   "melhor_uci": "d7f8",
+   "linha": "20... Nf8 21. Rd8 Nh1 22. Kxh1 Kh7",
+   "resposta": "Bxh5",
+   "antes": -1101,
+   "depois": -1352,
+   "perda": 251,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1B2k/pp1n2p1/2pR4/2q1p1B1/4P3/2NQ2nP/PPP2PP1/4R1K1 b - - 0 20",
+   "explicacao": "Depois de Nh5, o bispo dele tomava o cavalo (Bxh5). Pergunte sempre: o que ele ameaça? O certo era Nf8.",
+   "aceitos": [
+    "d7f8",
+    "b7b5",
+    "d7f6"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "c5",
+   "melhor": "g6",
+   "melhor_uci": "g7g6",
+   "linha": "30... g6 31. h5 Kg7 32. Bxf8+ Qxf8",
+   "resposta": "bxc5",
+   "antes": -1081,
+   "depois": -1238,
+   "perda": 157,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "3Q1nk1/p3Bqp1/2p5/1p2p3/1P2P2P/P1N5/2P2PP1/4R1K1 b - - 0 30",
+   "explicacao": "Depois de c5, o peão dele tomava o peão (bxc5). Pergunte sempre: o que ele ameaça? O certo era g6.",
+   "aceitos": [
+    "f7f4",
+    "g7g6",
+    "a7a6"
+   ]
+  }
+ ]
+}

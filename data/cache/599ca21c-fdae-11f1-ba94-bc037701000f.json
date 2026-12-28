@@ -1,0 +1,97 @@
+{
+ "id": "599ca21c-fdae-11f1-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/599ca21c-fdae-11f1-ba94-bc037701000f",
+ "data": "2026-12-22",
+ "cor": "brancas",
+ "adversario": "kirboww",
+ "meu_rating": 481,
+ "rating_adv": 450,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Vienna Game 2...d6 3.Bc4",
+ "lances": 23,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 326.5,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "O-O-O",
+   "melhor": "a4",
+   "melhor_uci": "a2a4",
+   "linha": "7. a4 O-O 8. Nge2 Bg4 9. Qg3",
+   "resposta": "Bg4",
+   "antes": -13,
+   "depois": -295,
+   "perda": 282,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqk2r/1p2bppp/p1pp1n2/4p1B1/2B1P3/2NP1Q2/PPP2PPP/R3K1NR w KQkq - 4 7",
+   "explicacao": "O-O-O piorou sua posição. Melhor era a4 (7. a4 O-O 8. Nge2 Bg4 9. Qg3).",
+   "aceitos": [
+    "a2a4",
+    "a2a3",
+    "g1e2"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Qxf7+",
+   "melhor": "Qg8+",
+   "melhor_uci": "h7g8",
+   "linha": "19. Qg8+ Bf8 20. Qxf7+ Kd8 21. Qxd7#",
+   "resposta": "Kd8",
+   "antes": 1500,
+   "depois": 1275,
+   "perda": 225,
+   "grave": false,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r3k3/3nbp1Q/p1p2p2/q3p3/1p2P1P1/1B6/PPP1NPP1/2KR2N1 w q - 3 19",
+   "explicacao": "Você tinha mate forçado começando com Qg8+ (19. Qg8+ Bf8 20. Qxf7+ Kd8 21. Qxd7#). Jogou Qxf7+.",
+   "aceitos": [
+    "h7g8"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Qe6",
+   "melhor": "Be6",
+   "melhor_uci": "b3e6",
+   "linha": "20. Be6 Ra7 21. Qg8+ Kc7 22. Rxd7+",
+   "resposta": "Ra7",
+   "antes": 1275,
+   "depois": 979,
+   "perda": 296,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r2k4/3nbQ2/p1p2p2/q3p3/1p2P1P1/1B6/PPP1NPP1/2KR2N1 w - - 1 20",
+   "explicacao": "Qe6 piorou sua posição. Melhor era Be6 (20. Be6 Ra7 21. Qg8+ Kc7 22. Rxd7+).",
+   "aceitos": [
+    "b3e6"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Ng3",
+   "melhor": "Qg8+",
+   "melhor_uci": "e6g8",
+   "linha": "21. Qg8+ Bf8 22. Qxf8#",
+   "resposta": "Qc8",
+   "antes": 1500,
+   "depois": 1008,
+   "perda": 492,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r2k4/2qnb3/p1p1Qp2/4p3/1p2P1P1/1B6/PPP1NPP1/2KR2N1 w - - 3 21",
+   "explicacao": "Você tinha mate forçado começando com Qg8+ (21. Qg8+ Bf8 22. Qxf8#). Jogou Ng3.",
+   "aceitos": [
+    "e6g8"
+   ]
+  }
+ ]
+}

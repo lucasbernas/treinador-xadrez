@@ -1,0 +1,229 @@
+{
+ "id": "9d41a050-f7de-11f1-86bc-b6ec9901000f",
+ "link": "https://www.chess.com/game/live/9d41a050-f7de-11f1-86bc-b6ec9901000f",
+ "data": "2026-12-14",
+ "cor": "pretas",
+ "adversario": "Bilhao",
+ "meu_rating": 448,
+ "rating_adv": 485,
+ "resultado": "derrota",
+ "termino": "Bilhao won by checkmate",
+ "abertura": "Petrovs Defense Classical Nimzowitsch Attack",
+ "lances": 33,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 44.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "Bf5",
+   "melhor": "Nxc3",
+   "melhor_uci": "e4c3",
+   "linha": "5... Nxc3 6. bxc3 Nd7 7. d4 Be7",
+   "resposta": "Qe2",
+   "antes": -24,
+   "depois": -567,
+   "perda": 543,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/3p4/8/4n3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 1 5",
+   "explicacao": "Com Nxc3, seu cavalo tomava o cavalo em c3. Você jogou Bf5 e deixou passar.",
+   "aceitos": [
+    "e4c3",
+    "e4f6"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "g6",
+   "melhor": "Qxh4",
+   "melhor_uci": "d8h4",
+   "linha": "7... Qxh4 8. g3 Qd8 9. O-O Nc6",
+   "resposta": "Nxf5",
+   "antes": 637,
+   "depois": -225,
+   "perda": 862,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rn1qkb1r/ppp2ppp/8/3p1b2/4n2N/2NB4/PPPP1PPP/R1BQK2R b KQkq - 1 7",
+   "explicacao": "Com Qxh4, sua dama tomava o cavalo em h4. Você jogou g6 e deixou passar.",
+   "aceitos": [
+    "d8h4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Bc5",
+   "melhor": "Qxh2+",
+   "melhor_uci": "h4h2",
+   "linha": "11... Qxh2+ 12. Kf1 Qh1+ 13. Ke2 Bg4+",
+   "resposta": "Qf3",
+   "antes": 1108,
+   "depois": 580,
+   "perda": 528,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn2k2r/ppp2p1p/3b2p1/5b2/4p2q/P2B4/1PPP1PPP/R1BQR1K1 b kq - 0 11",
+   "explicacao": "Com Qxh2+, sua dama tomava o peão em h2. Você jogou Bc5 e deixou passar.",
+   "aceitos": [
+    "h4h2"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Bd4",
+   "melhor": "exd3",
+   "melhor_uci": "e4d3",
+   "linha": "13... exd3 14. Qf3 Bd4 15. c3 Bg7",
+   "resposta": "Bxe4",
+   "antes": 939,
+   "depois": 772,
+   "perda": 167,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/ppp2p1p/6p1/2b2b2/1P2p2q/P2B4/2PPQPPP/R1B1R1K1 b - - 0 13",
+   "explicacao": "Com exd3, seu peão tomava o bispo em d3. Você jogou Bd4 e deixou passar.",
+   "aceitos": [
+    "e4d3"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Re8",
+   "melhor": "exd3",
+   "melhor_uci": "e4d3",
+   "linha": "14... exd3 15. g3 Qd8 16. Qf3 Bf6",
+   "resposta": "cxd4",
+   "antes": 940,
+   "depois": 350,
+   "perda": 590,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/ppp2p1p/6p1/5b2/1P1bp2q/P1PB4/3PQPPP/R1B1R1K1 b - - 0 14",
+   "explicacao": "Com exd3, seu peão tomava o bispo em d3. Você jogou Re8 e deixou passar.",
+   "aceitos": [
+    "e4d3"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Rad8",
+   "melhor": "exd3",
+   "melhor_uci": "e4d3",
+   "linha": "16... exd3 17. Qxe8+ Rxe8 18. Rxe8+ Kg7",
+   "resposta": "Bb5",
+   "antes": 477,
+   "depois": -28,
+   "perda": 505,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3r1k1/ppp2p1p/2n3p1/5b2/1P1Pp2q/P2B4/1B1PQPPP/R3R1K1 b - - 2 16",
+   "explicacao": "Com exd3, seu peão tomava o bispo em d3. Você jogou Rad8 e deixou passar.",
+   "aceitos": [
+    "e4d3"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Bf5",
+   "melhor": "Rxe2",
+   "melhor_uci": "e6e2",
+   "linha": "21... Rxe2 22. Re1 Qxh2+ 23. Kf1 Qg2#",
+   "resposta": "Qf2",
+   "antes": 1500,
+   "depois": 154,
+   "perda": 1346,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "3r2k1/p1p2p1p/2p1r1p1/8/1P1P2bq/P4P2/1B1PQ2P/R1R3K1 b - - 0 21",
+   "explicacao": "Você tinha mate forçado começando com Rxe2 (21... Rxe2 22. Re1 Qxh2+ 23. Kf1 Qg2#). Jogou Bf5.",
+   "aceitos": [
+    "e6e2"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Qe3+",
+   "melhor": "Qxg2+",
+   "melhor_uci": "g5g2",
+   "linha": "23... Qxg2+ 24. Kxg2 Re2+ 25. Kg3 Rxd2",
+   "resposta": "dxe3",
+   "antes": 212,
+   "depois": -742,
+   "perda": 954,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "3r2k1/p1p2p1p/2p1r1p1/5bq1/1P1P4/P4P2/1B1P2QP/R1R3K1 b - - 4 23",
+   "explicacao": "Com Qxg2+, sua dama tomava a dama em g2. Você jogou Qe3+ e deixou passar.",
+   "aceitos": [
+    "g5g2"
+   ]
+  },
+  {
+   "lance": 27,
+   "jogado": "Rxh2",
+   "melhor": "Rde8",
+   "melhor_uci": "d8e8",
+   "linha": "27... Rde8 28. Kg1 Bh3 29. Kh1 Bg2+",
+   "resposta": "Bc3",
+   "antes": 630,
+   "depois": 432,
+   "perda": 198,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "3r2k1/p1p2p1p/2p3p1/5b2/1P1P4/P4P2/1B1Pr2P/R1R2K2 b - - 2 27",
+   "explicacao": "Rxh2 piorou sua posição. Melhor era Rde8 (27... Rde8 28. Kg1 Bh3 29. Kh1 Bg2+).",
+   "aceitos": [
+    "d8e8"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "Rh5",
+   "melhor": "Re2",
+   "melhor_uci": "g2e2",
+   "linha": "31... Re2 32. Rc5 Rdxd2 33. Be5 Bg2+",
+   "resposta": "Re1",
+   "antes": 730,
+   "depois": 337,
+   "perda": 393,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "6k1/p1p2p1p/2p3p1/3r4/1P6/P4P1b/1BRP2r1/R6K b - - 5 31",
+   "explicacao": "Rh5 piorou sua posição. Melhor era Re2 (31... Re2 32. Rc5 Rdxd2 33. Be5 Bg2+).",
+   "aceitos": [
+    "g2e2"
+   ]
+  },
+  {
+   "lance": 32,
+   "jogado": "Rf2",
+   "melhor": "Kf8",
+   "melhor_uci": "g8f8",
+   "linha": "32... Kf8 33. Re5 f5 34. Bd4 Rg3",
+   "resposta": "Re8#",
+   "antes": 346,
+   "depois": -1500,
+   "perda": 1846,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "6k1/p1p2p1p/2p3p1/7r/1P6/P4P1b/1BRP2r1/4R2K b - - 7 32",
+   "explicacao": "Depois de Rf2, ele tinha mate começando com Re8#. O certo era Kf8.",
+   "aceitos": [
+    "f7f5"
+   ]
+  }
+ ]
+}

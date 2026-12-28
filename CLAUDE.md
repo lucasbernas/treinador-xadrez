@@ -1,0 +1,41 @@
+# Treinador de xadrez do Lucas
+
+Projeto pessoal de treino de xadrez. O usuário é **TankeKnight** (antes lucasbernas) no Chess.com (rápido de 10 min, rating ~450–600 em dez/2026). Responda sempre em **português**, de forma curta e direta.
+
+## Como o projeto funciona
+- `python -m treinador atualizar`: baixa as partidas pela API pública do Chess.com, analisa as novas com o Stockfish (cache em `data/cache/`) e gera `site/data/*.json`.
+- `python -m treinador atualizar --offline --pgn tests/exemplo`: roda sem internet, com as 12 partidas de exemplo.
+- `python -m treinador raio-x`: mostra o raio-X no terminal.
+- `python -m treinador servir`: abre o app em http://localhost:8000.
+- `site/` é o app mobile (PWA, HTML/JS puro, sem build). As bibliotecas ficam em `site/vendor/`.
+- `.github/workflows/atualizar.yml` roda tudo todo dia e publica no GitHub Pages.
+
+## Categorias de erro (o coração do projeto)
+Definidas em `treinador/analisar.py`:
+- `captura_perdida`: o melhor lance capturava ou dava xeque e ele não viu. **É o erro nº 1 dele.**
+- `ameaca_perdida`: depois do lance dele, o adversário tinha captura ou xeque.
+- `mate_perdido` / `mate_sofrido`
+- `posicional`
+Também por partida: roque até o lance 12, derrota por tempo, erros de abertura repetidos.
+
+## Regras que o Lucas já aprendeu (cobre quando ele repetir o erro)
+1. Checklist a cada lance: o que ele ameaça? Alguma peça minha está atacada? Posso capturar ou dar xeque?
+2. Contra xeque: capturar quem dá o xeque, bloquear, fugir (nessa ordem).
+3. Peão também captura.
+4. Brancas: 1.e4 e5 2.Bc4 Nf6 3.d3 d5 → 4.exd5.
+5. Pretas: peão em e5 e as brancas jogam d4 → exd4.
+6. Se o adversário joga ...f6 cedo: Qh5+ costuma ser forte. Nada de xadrez da esperança.
+7. Rocar até o lance 10 e abrir casa de fuga para o rei.
+8. Perdeu 2 seguidas, parar por hoje.
+
+Perfil completo e histórico: `docs/perfil.md`.
+
+## Ao explicar uma partida
+- Escolha os 2 a 4 momentos decisivos (use `data/cache/<id>.json`, que já tem os erros classificados).
+- Diga o que ele jogou, o que era melhor e por quê, em linguagem simples.
+- Termine com 1 ou 2 lições concretas.
+- Seja honesto: elogie o que foi bom, sem inflar.
+
+## Ao mexer no código
+- Mantenha o app sem etapa de build (HTML/JS puro) e funcionando bem no celular.
+- Depois de mudar a análise, rode `python -m treinador atualizar --offline --pgn tests/exemplo --forcar` e confira o raio-X.

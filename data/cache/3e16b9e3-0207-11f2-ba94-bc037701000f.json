@@ -1,0 +1,247 @@
+{
+ "id": "3e16b9e3-0207-11f2-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/3e16b9e3-0207-11f2-ba94-bc037701000f",
+ "data": "2026-12-27",
+ "cor": "brancas",
+ "adversario": "quanghuyelo100000",
+ "meu_rating": 478,
+ "rating_adv": 484,
+ "resultado": "empate",
+ "termino": "Game drawn by stalemate",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...Bc5 5.f4",
+ "lances": 47,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 29.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 10,
+   "jogado": "g3",
+   "melhor": "Kf1",
+   "melhor_uci": "e1f1",
+   "linha": "10. Kf1 d5 11. Qxd4 dxc4 12. Nf3",
+   "resposta": "Qxe4+",
+   "antes": 657,
+   "depois": -117,
+   "perda": 774,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1b2rk1/pppp1ppp/8/4P3/NbBnP2q/2P5/PP4PP/R1BQK1NR w KQ - 1 10",
+   "explicacao": "Depois de g3, a dama dele tomava o peão (Qxe4+). Pergunte sempre: o que ele ameaça? O certo era Kf1.",
+   "aceitos": [
+    "e1f1"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Ne2",
+   "melhor": "Kf1",
+   "melhor_uci": "e1f1",
+   "linha": "11. Kf1 Qxh1 12. Qxd4 Be7 13. Bd5",
+   "resposta": "Qxh1+",
+   "antes": -131,
+   "depois": -736,
+   "perda": 605,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b2rk1/pppp1ppp/8/4P3/NbBnq3/2P3P1/PP5P/R1BQK1NR w KQ - 0 11",
+   "explicacao": "Depois de Ne2, a dama dele tomava a torre (Qxh1+). Pergunte sempre: o que ele ameaça? O certo era Kf1.",
+   "aceitos": [
+    "e1f1"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "e6",
+   "melhor": "Kc3",
+   "melhor_uci": "d2c3",
+   "linha": "14. Kc3 Nc6 15. Bf4 Nxe5 16. Nd4",
+   "resposta": "dxe6",
+   "antes": -271,
+   "depois": -481,
+   "perda": 210,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1r1k1/pppp1ppp/8/4P3/NPBn4/6P1/PP1KN2q/R1BQ4 w - - 1 14",
+   "explicacao": "Depois de e6, o peão dele tomava o peão (dxe6). Pergunte sempre: o que ele ameaça? O certo era Kc3.",
+   "aceitos": [
+    "d2c3"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Bb5",
+   "melhor": "Kc3",
+   "melhor_uci": "d2c3",
+   "linha": "15. Kc3 Nxe2+ 16. Qxe2 Qxg3+ 17. Bd3",
+   "resposta": "Nxb5",
+   "antes": -569,
+   "depois": -882,
+   "perda": 313,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1r1k1/ppp2ppp/4P3/3p4/NPBn4/6P1/PP1KN2q/R1BQ4 w - - 0 15",
+   "explicacao": "Depois de Bb5, o cavalo dele tomava o bispo (Nxb5). Pergunte sempre: o que ele ameaça? O certo era Kc3.",
+   "aceitos": [
+    "d2c3"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Ke3",
+   "melhor": "Qg1",
+   "melhor_uci": "d1g1",
+   "linha": "18. Qg1 Qh6+ 19. Ke1 Qf6 20. Qf2",
+   "resposta": "Bg4+",
+   "antes": -951,
+   "depois": -1500,
+   "perda": 549,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r3r1k1/p1p2ppp/1p2b3/1n1p4/1P6/1N4P1/PP1KN2q/R1BQ4 w - - 0 18",
+   "explicacao": "Depois de Ke3, ele tinha mate começando com Bg4+. O certo era Qg1.",
+   "aceitos": [
+    "d1g1"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Kf3",
+   "melhor": "Kd2",
+   "melhor_uci": "e3d2",
+   "linha": "19. Kd2 Bg4 20. Kc2 Rxe2+ 21. Nd2",
+   "resposta": "h5",
+   "antes": -1340,
+   "depois": -1500,
+   "perda": 160,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "3rr1k1/p1p2ppp/1p2b3/1n1p4/1P6/1N2K1P1/PP2N2q/R1BQ4 w - - 2 19",
+   "explicacao": "Kf3 piorou sua posição. Melhor era Kd2 (19. Kd2 Bg4 20. Kc2 Rxe2+ 21. Nd2).",
+   "aceitos": [
+    "b3d4"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Bg5",
+   "melhor": "Nd2",
+   "melhor_uci": "b3d2",
+   "linha": "22. Nd2 Re5 23. Nd4 g5 24. Nf1",
+   "resposta": "Nc4",
+   "antes": -752,
+   "depois": -1500,
+   "perda": 748,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "3r2k1/p1p2ppp/1p1n4/3p4/1P2r3/1N3KP1/PP2N2q/R1BQ4 w - - 3 22",
+   "explicacao": "Depois de Bg5, ele tinha mate começando com Nc4. O certo era Nd2.",
+   "aceitos": [
+    "b3d2"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Nd2",
+   "melhor": "Ned4",
+   "melhor_uci": "e2d4",
+   "linha": "23. Ned4 Qh5+ 24. Kg2 Qxg5 25. Qf3",
+   "resposta": "Rxe2",
+   "antes": -872,
+   "depois": -1425,
+   "perda": 553,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "4r1k1/p1p2ppp/1p1n4/3p2B1/1P2r3/1N3KP1/PP2N2q/R2Q4 w - - 5 23",
+   "explicacao": "Depois de Nd2, a torre dele tomava o cavalo (Rxe2). Pergunte sempre: o que ele ameaça? O certo era Ned4.",
+   "aceitos": [
+    "e2c3"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Bf4",
+   "melhor": "Nxe4",
+   "melhor_uci": "d2e4",
+   "linha": "24. Nxe4 dxe4+ 25. Ke3 Rxg5 26. Qh1",
+   "resposta": "Rxe2",
+   "antes": -760,
+   "depois": -935,
+   "perda": 175,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "6k1/p1p2ppp/1p1n4/3pr1B1/1P2r3/5KP1/PP1NN2q/R2Q4 w - - 7 24",
+   "explicacao": "Com Nxe4, seu cavalo tomava a torre em e4. Você jogou Bf4 e deixou passar.",
+   "aceitos": [
+    "d2e4"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Kg2",
+   "melhor": "g4",
+   "melhor_uci": "g3g4",
+   "linha": "25. g4 Qh3+ 26. Ng3 Rxf4+ 27. Kxf4",
+   "resposta": "Rxe2+",
+   "antes": -548,
+   "depois": -1500,
+   "perda": 952,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "6k1/p1p2ppp/1p1n4/3pr2q/1P2rB2/5KP1/PP1NN3/R2Q4 w - - 9 25",
+   "explicacao": "Depois de Kg2, ele tinha mate começando com Rxe2+. O certo era g4.",
+   "aceitos": [
+    "g3g4"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "Rc1",
+   "melhor": "Qxd5",
+   "melhor_uci": "d1d5",
+   "linha": "31. Qxd5 g5 32. Bxc7 Rh5 33. Qxe4",
+   "resposta": "Rh1+",
+   "antes": 1087,
+   "depois": 810,
+   "perda": 277,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "6k1/p1p2ppp/1p6/3p4/1P2nB2/6Pr/PP6/R2Q2K1 w - - 3 31",
+   "explicacao": "Com Qxd5, sua dama tomava o peão em d5. Você jogou Rc1 e deixou passar.",
+   "aceitos": [
+    "d1d5"
+   ]
+  },
+  {
+   "lance": 32,
+   "jogado": "Bd2",
+   "melhor": "Qg4",
+   "melhor_uci": "d1g4",
+   "linha": "32. Qg4 Rh1+ 33. Kg2 Rxc1 34. Qc8+",
+   "resposta": "Rxg3+",
+   "antes": 823,
+   "depois": 611,
+   "perda": 212,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "6k1/p1p2p1p/1p6/3p2p1/1P2nB2/6Pr/PP6/2RQ2K1 w - - 0 32",
+   "explicacao": "Depois de Bd2, a torre dele tomava o peão (Rxg3+). Pergunte sempre: o que ele ameaça? O certo era Qg4.",
+   "aceitos": [
+    "d1d5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "189187780856",
+ "link": "https://www.chess.com/game/live/189187780856",
+ "data": "2026-12-09",
+ "cor": "pretas",
+ "adversario": "kingofkinky",
+ "meu_rating": 488,
+ "rating_adv": 482,
+ "resultado": "vitoria",
+ "termino": "won by checkmate",
+ "abertura": "",
+ "lances": 28,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": null,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 2,
+   "jogado": "c6",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "2... exd4 3. Qxd4 Nf6 4. Nc3 Nc6",
+   "resposta": "dxe5",
+   "antes": 5,
+   "depois": -164,
+   "perda": 169,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou c6 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "f5",
+   "melhor": "hxg6",
+   "melhor_uci": "h7g6",
+   "linha": "8... hxg6 9. exd6 Bxd6 10. O-O Re8",
+   "resposta": "exf6",
+   "antes": -48,
+   "depois": -577,
+   "perda": 529,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pp2bppp/2pp2B1/4P3/3P4/5N2/PPP2PPP/RNBQK2R b KQ - 0 8",
+   "explicacao": "Com hxg6, seu peão tomava o bispo em g6. Você jogou f5 e deixou passar.",
+   "aceitos": [
+    "h7g6",
+    "f7g6"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "h6",
+   "melhor": "hxg6",
+   "melhor_uci": "h7g6",
+   "linha": "9... hxg6 10. exd6 Bxd6 11. O-O f4",
+   "resposta": "O-O",
+   "antes": -191,
+   "depois": -627,
+   "perda": 436,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/pp2b1pp/2pp2B1/4Pp2/3P4/5N1P/PPP2PP1/RNBQK2R b KQ - 0 9",
+   "explicacao": "Com hxg6, seu peão tomava o bispo em g6. Você jogou h6 e deixou passar.",
+   "aceitos": [
+    "h7g6"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Qc7",
+   "melhor": "dxe5",
+   "melhor_uci": "d6e5",
+   "linha": "12... dxe5 13. dxe5 Ba6 14. h4 Kh8",
+   "resposta": "O-O",
+   "antes": -415,
+   "depois": -582,
+   "perda": 167,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1bq1rk1/p2nb1p1/1ppp2Bp/4Pp2/1P1P1B2/2P2N1P/P4PP1/RN1QK2R b KQ - 2 12",
+   "explicacao": "Com dxe5, seu peão tomava o peão em e5. Você jogou Qc7 e deixou passar.",
+   "aceitos": [
+    "c8a6",
+    "d6e5"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Raf8",
+   "melhor": "Nxe5",
+   "melhor_uci": "d7e5",
+   "linha": "19... Nxe5 20. Qe2 Rf7 21. f4 Qc6",
+   "resposta": "Nxf3",
+   "antes": 513,
+   "depois": 353,
+   "perda": 160,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r5k1/pbqnb3/1p5p/2p1P1p1/1P6/P1P1BrPP/3N1P2/R2Q1RK1 b - - 1 19",
+   "explicacao": "Com Nxe5, seu cavalo tomava o peão em e5. Você jogou Raf8 e deixou passar.",
+   "aceitos": [
+    "d7e5"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Nd3",
+   "melhor": "Rxg3+",
+   "melhor_uci": "f3g3",
+   "linha": "24... Rxg3+ 25. fxg3 Qh1+ 26. Kf2 Nd3#",
+   "resposta": "Bd4+",
+   "antes": 1500,
+   "depois": 82,
+   "perda": 1418,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "8/pb2b1k1/1pq4p/2P1n1p1/8/PQP1BrPP/4RP2/5RK1 b - - 3 24",
+   "explicacao": "Você tinha mate forçado começando com Rxg3+ (24... Rxg3+ 25. fxg3 Qh1+ 26. Kf2 Nd3#). Jogou Nd3.",
+   "aceitos": [
+    "f3g3",
+    "f3e3"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Rf6",
+   "melhor": "Kf8",
+   "melhor_uci": "g7f8",
+   "linha": "25... Kf8 26. Bg7+ Kxg7 27. Rxe7+ Kf8",
+   "resposta": "Rxe7+",
+   "antes": 84,
+   "depois": -564,
+   "perda": 648,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/pb2b1k1/1pq4p/2P3p1/3B4/PQPn1rPP/4RP2/5RK1 b - - 5 25",
+   "explicacao": "Depois de Rf6, a torre dele tomava o bispo (Rxe7+). Pergunte sempre: o que ele ameaça? O certo era Kf8.",
+   "aceitos": [
+    "g7f8"
+   ]
+  }
+ ]
+}

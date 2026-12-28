@@ -1,0 +1,95 @@
+{
+ "id": "c60281e5-ff47-11f1-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/c60281e5-ff47-11f1-9b36-feb61c01000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "bobbyyking",
+ "meu_rating": 456,
+ "rating_adv": 424,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won - game abandoned",
+ "abertura": "Bishops Opening Boi Variation",
+ "lances": 12,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 409.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "d3",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "5. exd5 Ne7 6. Qxe5 Qxe5+ 7. Nxe5",
+   "resposta": "dxc4",
+   "antes": 293,
+   "depois": -656,
+   "perda": 949,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnb1k1nr/ppp2ppp/5q2/2bpp3/2B1P3/5N2/PPPPQPPP/RNB1K2R w KQkq - 0 5",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou d3 e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "O-O",
+   "melhor": "cxb4",
+   "melhor_uci": "c3b4",
+   "linha": "9. cxb4 f6 10. Be3 Qxb4+ 11. Nc3",
+   "resposta": "f6",
+   "antes": 454,
+   "depois": 126,
+   "perda": 328,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnb1k1nr/ppp2p1p/3q4/4p1B1/1bP1P3/2P2N2/PP2QPPP/RN2K2R w KQkq - 1 9",
+   "explicacao": "Com cxb4, seu peão tomava o bispo em b4. Você jogou O-O e deixou passar.",
+   "aceitos": [
+    "c3b4"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Nbd2",
+   "melhor": "Rd1",
+   "melhor_uci": "f1d1",
+   "linha": "10. Rd1 Bxf2+ 11. Kh1 Qxd1+ 12. Qxd1",
+   "resposta": "Qe6",
+   "antes": 629,
+   "depois": -270,
+   "perda": 899,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1k1nr/ppp2p1p/3q4/2b1p1B1/2P1P3/2P2N2/PP2QPPP/RN3RK1 w kq - 3 10",
+   "explicacao": "Nbd2 piorou sua posição. Melhor era Rd1 (10. Rd1 Bxf2+ 11. Kh1 Qxd1+ 12. Qxd1).",
+   "aceitos": [
+    "f1d1"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "gxf3",
+   "melhor": "Nxf3",
+   "melhor_uci": "d2f3",
+   "linha": "12. Nxf3 Qe6 13. Rad1 Nf6 14. b4",
+   "resposta": "Qg6",
+   "antes": -179,
+   "depois": -735,
+   "perda": 556,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn2k1nr/ppp2p1p/3q4/2b1p1B1/2P1P3/2P2b1P/PP1NQPP1/R4RK1 w kq - 0 12",
+   "explicacao": "Com Nxf3, seu cavalo tomava o bispo em f3. Você jogou gxf3 e deixou passar.",
+   "aceitos": [
+    "d2f3"
+   ]
+  }
+ ]
+}

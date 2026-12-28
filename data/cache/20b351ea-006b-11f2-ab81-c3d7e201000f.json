@@ -1,0 +1,152 @@
+{
+ "id": "20b351ea-006b-11f2-ab81-c3d7e201000f",
+ "link": "https://www.chess.com/game/live/20b351ea-006b-11f2-ab81-c3d7e201000f",
+ "data": "2026-12-25",
+ "cor": "pretas",
+ "adversario": "dont_snap",
+ "meu_rating": 472,
+ "rating_adv": 504,
+ "resultado": "derrota",
+ "termino": "dont_snap won by resignation",
+ "abertura": "Petrovs Defense Classical Attack 5...d5",
+ "lances": 21,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 346.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "c6",
+   "melhor": "Nd7",
+   "melhor_uci": "b8d7",
+   "linha": "7... Nd7 8. Be2 Nxe5 9. dxe5 Qxe5",
+   "resposta": "Bd3",
+   "antes": 149,
+   "depois": -61,
+   "perda": 210,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1kb1r/ppp1qppp/8/3pN3/2PPn3/8/PP3PPP/RNBQKB1R b KQkq - 0 7",
+   "explicacao": "c6 piorou sua posição. Melhor era Nd7 (7... Nd7 8. Be2 Nxe5 9. dxe5 Qxe5).",
+   "aceitos": [
+    "b8d7"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "cxd5",
+   "melhor": "Qb4+",
+   "melhor_uci": "e7b4",
+   "linha": "8... Qb4+ 9. Nd2 Qxd4 10. Qe2 cxd5",
+   "resposta": "Bb5+",
+   "antes": 63,
+   "depois": -120,
+   "perda": 183,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnb1kb1r/pp2qppp/2p5/3PN3/3Pn3/8/PP3PPP/RNBQKB1R b KQkq - 0 8",
+   "explicacao": "Com Qb4+, sua dama dava xeque em b4. Você jogou cxd5 e deixou passar.",
+   "aceitos": [
+    "e7b4"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Nf6",
+   "melhor": "Nxc3",
+   "melhor_uci": "e4c3",
+   "linha": "9... Nxc3 10. bxc3 f6 11. Bb5+ Bd7",
+   "resposta": "Bb5+",
+   "antes": 255,
+   "depois": -301,
+   "perda": 556,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnb1kb1r/pp2qppp/8/3pN3/3Pn3/2N5/PP3PPP/R1BQKB1R b KQkq - 1 9",
+   "explicacao": "Com Nxc3, seu cavalo tomava o cavalo em c3. Você jogou Nf6 e deixou passar.",
+   "aceitos": [
+    "e4c3"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "a6",
+   "melhor": "Qc7",
+   "melhor_uci": "e7c7",
+   "linha": "11... Qc7 12. Qa4 Be7 13. Bxc6+ bxc6",
+   "resposta": "Nxc6",
+   "antes": -310,
+   "depois": -662,
+   "perda": 352,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1kb1r/pp2qppp/2n2n2/1B1pN3/3P4/2N5/PP3PPP/R1BQ1RK1 b kq - 5 11",
+   "explicacao": "Depois de a6, o cavalo dele tomava o cavalo (Nxc6). Pergunte sempre: o que ele ameaça? O certo era Qc7.",
+   "aceitos": [
+    "e7c7"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "bxc6",
+   "melhor": "Qc7",
+   "melhor_uci": "e7c7",
+   "linha": "12... Qc7 13. Re1+ Be6 14. Qa4 Qc8",
+   "resposta": "Bxc6+",
+   "antes": -689,
+   "depois": -963,
+   "perda": 274,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1kb1r/1p2qppp/p1N2n2/1B1p4/3P4/2N5/PP3PPP/R1BQ1RK1 b kq - 0 12",
+   "explicacao": "Depois de bxc6, o bispo dele tomava o peão (Bxc6+). Pergunte sempre: o que ele ameaça? O certo era Qc7.",
+   "aceitos": [
+    "e7c7"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Ne4",
+   "melhor": "Bxc6",
+   "melhor_uci": "d7c6",
+   "linha": "14... Bxc6 15. Rxe7+ Bxe7 16. Bf4 O-O",
+   "resposta": "Bxa8",
+   "antes": -608,
+   "depois": -961,
+   "perda": 353,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3kb1r/3bqppp/p1B2n2/3p4/3P4/2N5/PP3PPP/R1BQR1K1 b kq - 2 14",
+   "explicacao": "Com Bxc6, seu bispo tomava o bispo em c6. Você jogou Ne4 e deixou passar.",
+   "aceitos": [
+    "d7c6"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Qh4",
+   "melhor": "Qf5",
+   "melhor_uci": "f2f5",
+   "linha": "19... Qf5 20. Bc6+ Kd8 21. Bd2 Qg6",
+   "resposta": "Bg5",
+   "antes": -1142,
+   "depois": -1385,
+   "perda": 243,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "4kb1r/5ppp/p7/3B4/3PN3/8/PP3qPP/R1BQ3K b k - 0 19",
+   "explicacao": "Qh4 piorou sua posição. Melhor era Qf5 (19... Qf5 20. Bc6+ Kd8 21. Bd2 Qg6).",
+   "aceitos": [
+    "f2f5"
+   ]
+  }
+ ]
+}

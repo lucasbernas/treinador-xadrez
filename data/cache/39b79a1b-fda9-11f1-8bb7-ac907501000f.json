@@ -1,0 +1,176 @@
+{
+ "id": "39b79a1b-fda9-11f1-8bb7-ac907501000f",
+ "link": "https://www.chess.com/game/live/39b79a1b-fda9-11f1-8bb7-ac907501000f",
+ "data": "2026-12-22",
+ "cor": "pretas",
+ "adversario": "WhiteWebber",
+ "meu_rating": 473,
+ "rating_adv": 492,
+ "resultado": "derrota",
+ "termino": "WhiteWebber won by checkmate",
+ "abertura": "Center Game",
+ "lances": 78,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 58.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 2,
+   "jogado": "c6",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "2... exd4 3. Nf3 Bb4+ 4. c3 dxc3",
+   "resposta": "dxe5",
+   "antes": -5,
+   "depois": -214,
+   "perda": 209,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou c6 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Rc8",
+   "melhor": "Nc5",
+   "melhor_uci": "d7c5",
+   "linha": "11... Nc5 12. Nc3 Nxb3 13. axb3 Nxd5",
+   "resposta": "Nxa7",
+   "antes": -55,
+   "depois": -225,
+   "perda": 170,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/pb1nbppp/3p1n2/1N1Pp1B1/8/1B3N2/PPP2PPP/R2Q1RK1 b - - 0 11",
+   "explicacao": "Depois de Rc8, o cavalo dele tomava o peão (Nxa7). Pergunte sempre: o que ele ameaça? O certo era Nc5.",
+   "aceitos": [
+    "d7c5",
+    "a7a6",
+    "h7h6"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Rd5",
+   "melhor": "d5",
+   "melhor_uci": "d6d5",
+   "linha": "19... d5 20. c3 d4 21. cxd4 exd4",
+   "resposta": "Qe2",
+   "antes": -50,
+   "depois": -250,
+   "perda": 200,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "3q4/4bkpp/2np1n2/r3p3/P7/4B3/1PP2PPP/R2Q1RK1 b - - 0 19",
+   "explicacao": "Rd5 piorou sua posição. Melhor era d5 (19... d5 20. c3 d4 21. cxd4 exd4).",
+   "aceitos": [
+    "d6d5",
+    "a5a8"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Qb6",
+   "melhor": "Ne2+",
+   "melhor_uci": "d4e2",
+   "linha": "23... Ne2+ 24. Qxe2 Qxe2 25. b4 Nd7",
+   "resposta": "Bxf6",
+   "antes": 643,
+   "depois": -259,
+   "perda": 902,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/4bkpp/q2p1n2/3rp1B1/P2n4/1P1Q4/2P2PPP/R4RK1 b - - 4 23",
+   "explicacao": "Com Ne2+, seu cavalo dava xeque em e2. Você jogou Qb6 e deixou passar.",
+   "aceitos": [
+    "d4e2"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Qb4",
+   "melhor": "exd3",
+   "melhor_uci": "e4d3",
+   "linha": "25... exd3 26. axb6 Rxg5 27. b7 Nd7",
+   "resposta": "Bd2",
+   "antes": 354,
+   "depois": -202,
+   "perda": 556,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/4bkpp/1q1p1n2/P2r2B1/2Pnp3/1P1Q4/5PPP/R4RK1 b - - 0 25",
+   "explicacao": "Com exd3, seu peão tomava a dama em d3. Você jogou Qb4 e deixou passar.",
+   "aceitos": [
+    "d5g5",
+    "e4d3"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "Qxa4",
+   "melhor": "exd3",
+   "melhor_uci": "e4d3",
+   "linha": "26... exd3 27. Rxb4 Rxg5 28. a6 Ne2+",
+   "resposta": "cxd5",
+   "antes": 448,
+   "depois": -6,
+   "perda": 454,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/4bkpp/3p1n2/P2r2B1/RqPnp3/1P1Q4/5PPP/5RK1 b - - 2 26",
+   "explicacao": "Com exd3, seu peão tomava a dama em d3. Você jogou Qxa4 e deixou passar.",
+   "aceitos": [
+    "e4d3"
+   ]
+  },
+  {
+   "lance": 29,
+   "jogado": "Nxe7",
+   "melhor": "Kxe7",
+   "melhor_uci": "f7e7",
+   "linha": "29... Kxe7 30. Rd1 Nb4 31. Kf1 Ke6",
+   "resposta": "Rd1",
+   "antes": 54,
+   "depois": -275,
+   "perda": 329,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/4Bkpp/3p4/P2n4/P2n4/3p4/5PPP/5RK1 b - - 0 29",
+   "explicacao": "Com Kxe7, seu rei tomava o bispo em e7. Você jogou Nxe7 e deixou passar.",
+   "aceitos": [
+    "f7e7"
+   ]
+  },
+  {
+   "lance": 37,
+   "jogado": "Nd5",
+   "melhor": "Nac6",
+   "melhor_uci": "a7c6",
+   "linha": "37... Nac6 38. Rb7+ Kf6 39. a5 Ke6",
+   "resposta": "Rb7+",
+   "antes": -467,
+   "depois": -683,
+   "perda": 216,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/n3k1pp/1R6/8/Pn6/6P1/5P1P/5K2 b - - 1 37",
+   "explicacao": "Depois de Nd5, a torre dele dava xeque em b7 (Rb7+). Pergunte sempre: o que ele ameaça? O certo era Nac6.",
+   "aceitos": [
+    "a7c6",
+    "b4c6"
+   ]
+  }
+ ]
+}

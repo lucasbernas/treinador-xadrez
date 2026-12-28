@@ -1,0 +1,40 @@
+{
+ "id": "894abb6b-f377-11f1-87cf-51212801000f",
+ "link": "https://www.chess.com/game/live/894abb6b-f377-11f1-87cf-51212801000f",
+ "data": "2026-12-09",
+ "cor": "pretas",
+ "adversario": "leem14",
+ "meu_rating": 558,
+ "rating_adv": 578,
+ "resultado": "derrota",
+ "termino": "leem14 won by resignation",
+ "abertura": "Queens Pawn Opening Accelerated London System",
+ "lances": 10,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 503.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Qxf4",
+   "melhor": "g5",
+   "melhor_uci": "g7g5",
+   "linha": "9... g5 10. Bg3 h5 11. h4 Bb4",
+   "resposta": "exf4",
+   "antes": -30,
+   "depois": -826,
+   "perda": 796,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "2kr1bnr/ppp3pp/2n1pp2/3p1q2/2PP1B2/4PN2/PP1N1PPP/R2Q1RK1 b - - 1 9",
+   "explicacao": "Depois de Qxf4, o peão dele tomava a dama (exf4). Pergunte sempre: o que ele ameaça? O certo era g5.",
+   "aceitos": [
+    "g7g5",
+    "g8e7",
+    "c8b8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "57bac901-fc2e-11f1-9f33-71682101000f",
+ "link": "https://www.chess.com/game/live/57bac901-fc2e-11f1-9f33-71682101000f",
+ "data": "2026-12-20",
+ "cor": "brancas",
+ "adversario": "PatanjaliGupta",
+ "meu_rating": 513,
+ "rating_adv": 511,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Bishops Opening Boi Variation",
+ "lances": 7,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 552.5,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "Bh6",
+   "melhor": "f4",
+   "melhor_uci": "f2f4",
+   "linha": "5. f4 d6 6. f5 g6 7. Nge2",
+   "resposta": "Nxh6",
+   "antes": 103,
+   "depois": -667,
+   "perda": 770,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1bqk1nr/pppp2pp/2n2p2/2b1p3/2B1P3/2NP4/PPP2PPP/R1BQK1NR w KQkq - 2 5",
+   "explicacao": "Depois de Bh6, o cavalo dele tomava o bispo (Nxh6). Pergunte sempre: o que ele ameaça? O certo era f4.",
+   "aceitos": [
+    "g1e2",
+    "a2a3",
+    "f2f4"
+   ]
+  }
+ ]
+}

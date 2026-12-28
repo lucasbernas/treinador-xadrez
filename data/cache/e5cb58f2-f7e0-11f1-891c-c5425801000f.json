@@ -1,0 +1,97 @@
+{
+ "id": "e5cb58f2-f7e0-11f1-891c-c5425801000f",
+ "link": "https://www.chess.com/game/live/e5cb58f2-f7e0-11f1-891c-c5425801000f",
+ "data": "2026-12-14",
+ "cor": "pretas",
+ "adversario": "davudopro",
+ "meu_rating": 456,
+ "rating_adv": 438,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Petrovs Defense",
+ "lances": 15,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 352.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "c6",
+   "melhor": "h6",
+   "melhor_uci": "h7h6",
+   "linha": "5... h6 6. Nf3 e4 7. O-O Qc5",
+   "resposta": "d6",
+   "antes": -55,
+   "depois": -392,
+   "perda": 337,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1kb1r/ppp1qppp/5n2/3Pp1N1/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 5",
+   "explicacao": "c6 piorou sua posição. Melhor era h6 (5... h6 6. Nf3 e4 7. O-O Qc5).",
+   "aceitos": [
+    "h7h6",
+    "c8g4",
+    "e5e4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Bf5",
+   "melhor": "Bh5",
+   "melhor_uci": "g4h5",
+   "linha": "8... Bh5 9. Nxh8 e4 10. O-O Qc5+",
+   "resposta": "Nxh8",
+   "antes": -195,
+   "depois": -493,
+   "perda": 298,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r3kb1r/pp2qNpp/2n2n2/4p3/2B3b1/5P2/PPPP2PP/RNBQK2R b KQkq - 0 8",
+   "explicacao": "Depois de Bf5, o cavalo dele tomava a torre (Nxh8). Pergunte sempre: o que ele ameaça? O certo era Bh5.",
+   "aceitos": [
+    "g4h5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Be6",
+   "melhor": "e4",
+   "melhor_uci": "e5e4",
+   "linha": "10... e4 11. O-O exf3 12. Qxf3 Qc5+",
+   "resposta": "Bxe6+",
+   "antes": -505,
+   "depois": -841,
+   "perda": 336,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "2kr1b2/pp2qNpp/2n2n2/4pb2/2B5/5P2/PPPP2PP/RNBQK2R b KQ - 2 10",
+   "explicacao": "Depois de Be6, o bispo dele tomava o bispo (Bxe6+). Pergunte sempre: o que ele ameaça? O certo era e4.",
+   "aceitos": [
+    "e5e4"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Nc6",
+   "melhor": "Nc2+",
+   "melhor_uci": "d4c2",
+   "linha": "14... Nc2+ 15. Qxc2 Qxc2 16. Nd2 Be7",
+   "resposta": "Qe2",
+   "antes": 573,
+   "depois": -753,
+   "perda": 1326,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1b2/pp4pp/5n2/4pqN1/3n4/2P2P2/PP4PP/RNBQK2R b KQ - 0 14",
+   "explicacao": "Com Nc2+, seu cavalo dava xeque em c2. Você jogou Nc6 e deixou passar.",
+   "aceitos": [
+    "d4c2"
+   ]
+  }
+ ]
+}

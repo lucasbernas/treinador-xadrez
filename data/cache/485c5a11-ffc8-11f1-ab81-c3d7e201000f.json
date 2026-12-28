@@ -1,0 +1,133 @@
+{
+ "id": "485c5a11-ffc8-11f1-ab81-c3d7e201000f",
+ "link": "https://www.chess.com/game/live/485c5a11-ffc8-11f1-ab81-c3d7e201000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "himick123",
+ "meu_rating": 495,
+ "rating_adv": 463,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...d6",
+ "lances": 23,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 316.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 8,
+   "jogado": "Bg5",
+   "melhor": "exf5",
+   "melhor_uci": "e4f5",
+   "linha": "8. exf5 c6 9. Nxf6+ Qxf6 10. O-O",
+   "resposta": "Be6",
+   "antes": 674,
+   "depois": 213,
+   "perda": 461,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r2qkb1r/ppp2ppp/3p1n2/3N1b2/2BpP3/3P4/PPP2PPP/R1BQK2R w KQkq - 2 8",
+   "explicacao": "Com exf5, seu peão tomava o bispo em f5. Você jogou Bg5 e deixou passar.",
+   "aceitos": [
+    "e4f5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Bb5+",
+   "melhor": "Bh4",
+   "melhor_uci": "g5h4",
+   "linha": "10. Bh4 h5 11. O-O Be7 12. f4",
+   "resposta": "c6",
+   "antes": 161,
+   "depois": -501,
+   "perda": 662,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r2qkb1r/ppp2p1p/3pbp2/6B1/2BpP3/3P4/PPP2PPP/R2QK2R w KQkq - 0 10",
+   "explicacao": "Bb5+ piorou sua posição. Melhor era Bh4 (10. Bh4 h5 11. O-O Be7 12. f4).",
+   "aceitos": [
+    "g5h4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Bf4",
+   "melhor": "Bxd7+",
+   "melhor_uci": "b5d7",
+   "linha": "11. Bxd7+ Kxd7 12. Bh4 h5 13. Qf3",
+   "resposta": "Bxb5",
+   "antes": 250,
+   "depois": -557,
+   "perda": 807,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2qkb1r/pppb1p1p/3p1p2/1B4B1/3pP3/3P4/PPP2PPP/R2QK2R w KQkq - 2 11",
+   "explicacao": "Com Bxd7+, seu bispo tomava o bispo em d7. Você jogou Bf4 e deixou passar.",
+   "aceitos": [
+    "b5d7"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "exd5",
+   "melhor": "a4",
+   "melhor_uci": "a2a4",
+   "linha": "15. a4 Ba6 16. exd5 O-O 17. Bh6",
+   "resposta": "cxd5",
+   "antes": 173,
+   "depois": 11,
+   "perda": 162,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2qk2r/pp2bp1p/2p2p2/1b1p3Q/3pPB2/3P4/PPP2PPP/R3R1K1 w kq - 0 15",
+   "explicacao": "Depois de exd5, o peão dele tomava o peão (cxd5). Pergunte sempre: o que ele ameaça? O certo era a4.",
+   "aceitos": [
+    "a2a4"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Qg4",
+   "melhor": "Qxd5",
+   "melhor_uci": "h5d5",
+   "linha": "16. Qxd5 cxd5 17. Bd6 Kd7 18. Bxe7",
+   "resposta": "h5",
+   "antes": 186,
+   "depois": -288,
+   "perda": 474,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r3k2r/pp2bp1p/2p2p2/1b1q3Q/3p1B2/3P4/PPP2PPP/R3R1K1 w kq - 0 16",
+   "explicacao": "Com Qxd5, sua dama tomava a dama em d5. Você jogou Qg4 e deixou passar.",
+   "aceitos": [
+    "h5d5"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Qg7",
+   "melhor": "Qh4",
+   "melhor_uci": "g4h4",
+   "linha": "17. Qh4 Qe4 18. Rxe4 fxe4 19. Qh5",
+   "resposta": "O-O-O",
+   "antes": 668,
+   "depois": 509,
+   "perda": 159,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r3k2r/pp2bp1p/2p5/1b1q1p2/3p1BQ1/3P4/PPP2PPP/R3R1K1 w kq - 0 17",
+   "explicacao": "Qg7 piorou sua posição. Melhor era Qh4 (17. Qh4 Qe4 18. Rxe4 fxe4 19. Qh5).",
+   "aceitos": [
+    "g4h4"
+   ]
+  }
+ ]
+}

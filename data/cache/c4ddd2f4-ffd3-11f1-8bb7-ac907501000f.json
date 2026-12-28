@@ -1,0 +1,116 @@
+{
+ "id": "c4ddd2f4-ffd3-11f1-8bb7-ac907501000f",
+ "link": "https://www.chess.com/game/live/c4ddd2f4-ffd3-11f1-8bb7-ac907501000f",
+ "data": "2026-12-24",
+ "cor": "pretas",
+ "adversario": "Bejni-lor",
+ "meu_rating": 503,
+ "rating_adv": 469,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense Classical Variation 3...d6",
+ "lances": 21,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 422.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "h6",
+   "melhor": "Kg8",
+   "melhor_uci": "f7g8",
+   "linha": "9... Kg8 10. Qd3 Qf7 11. f4 h6",
+   "resposta": "Bxf6",
+   "antes": 30,
+   "depois": -152,
+   "perda": 182,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rn3b1r/ppp1qkpp/3p1n2/6B1/3PP3/2N5/PPP2PPP/R2QK2R b KQ - 2 9",
+   "explicacao": "Depois de h6, o bispo dele tomava o cavalo (Bxf6). Pergunte sempre: o que ele ameaça? O certo era Kg8.",
+   "aceitos": [
+    "f7g8",
+    "b8d7",
+    "b8c6"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Qxf6",
+   "melhor": "gxf6",
+   "melhor_uci": "g7f6",
+   "linha": "10... gxf6 11. Qh5+ Kg7 12. Qg4+ Kf7",
+   "resposta": "Qh5+",
+   "antes": -151,
+   "depois": -382,
+   "perda": 231,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rn3b1r/ppp1qkp1/3p1B1p/8/3PP3/2N5/PPP2PPP/R2QK2R b KQ - 0 10",
+   "explicacao": "Com gxf6, seu peão tomava o bispo em f6. Você jogou Qxf6 e deixou passar.",
+   "aceitos": [
+    "g7f6"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "g6",
+   "melhor": "Kg8",
+   "melhor_uci": "f7g8",
+   "linha": "11... Kg8 12. Qd5+ Kh7 13. Qxb7 d5",
+   "resposta": "Qd5+",
+   "antes": -557,
+   "depois": -707,
+   "perda": 150,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "rn3b1r/ppp2kp1/3p1q1p/7Q/3PP3/2N5/PPP2PPP/R3K2R b KQ - 1 11",
+   "explicacao": "Depois de g6, a dama dele dava xeque em d5 (Qd5+). Pergunte sempre: o que ele ameaça? O certo era Kg8.",
+   "aceitos": [
+    "f7g8"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Nd7",
+   "melhor": "Bb4+",
+   "melhor_uci": "f8b4",
+   "linha": "15... Bb4+ 16. c3 Bxc3+ 17. Kf1 Qd3+",
+   "resposta": "Ne6+",
+   "antes": -290,
+   "depois": -933,
+   "perda": 643,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3b1r/pQN3k1/6pp/8/3qP3/8/PPP2PPP/R3K2R b KQ - 0 15",
+   "explicacao": "Com Bb4+, seu bispo dava xeque em b4. Você jogou Nd7 e deixou passar.",
+   "aceitos": [
+    "f8b4"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Bc5",
+   "melhor": "Bb4+",
+   "melhor_uci": "f8b4",
+   "linha": "16... Bb4+ 17. c3 Bxc3+ 18. bxc3 Qxc3+",
+   "resposta": "O-O",
+   "antes": -12,
+   "depois": -780,
+   "perda": 768,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "N4b1r/pQ1n2k1/6pp/8/3qP3/8/PPP2PPP/R3K2R b KQ - 0 16",
+   "explicacao": "Com Bb4+, seu bispo dava xeque em b4. Você jogou Bc5 e deixou passar.",
+   "aceitos": [
+    "f8b4"
+   ]
+  }
+ ]
+}

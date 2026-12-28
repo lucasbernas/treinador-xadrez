@@ -1,0 +1,18 @@
+{
+ "id": "e2991fd8-fa41-11f1-8129-90b52901000f",
+ "link": "https://www.chess.com/game/live/e2991fd8-fa41-11f1-8129-90b52901000f",
+ "data": "2026-12-17",
+ "cor": "pretas",
+ "adversario": "sven_2012",
+ "meu_rating": 506,
+ "rating_adv": 486,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense Classical Variation 3...d6",
+ "lances": 10,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 557.4,
+ "tempo_inicial": 600,
+ "erros": []
+}

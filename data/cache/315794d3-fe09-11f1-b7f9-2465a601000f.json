@@ -1,0 +1,222 @@
+{
+ "id": "315794d3-fe09-11f1-b7f9-2465a601000f",
+ "link": "https://www.chess.com/game/live/315794d3-fe09-11f1-b7f9-2465a601000f",
+ "data": "2026-12-22",
+ "cor": "pretas",
+ "adversario": "Mimisere",
+ "meu_rating": 473,
+ "rating_adv": 494,
+ "resultado": "derrota",
+ "termino": "Mimisere won by checkmate",
+ "abertura": "Kings Pawn Opening Leonardis Variation 2...Nf6 3.Nf3",
+ "lances": 80,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 96.7,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Bg5",
+   "melhor": "Be6",
+   "melhor_uci": "c8e6",
+   "linha": "9... Be6 10. Nxf6+ Qxf6 11. c3 d5",
+   "resposta": "Nxg5",
+   "antes": 22,
+   "depois": -564,
+   "perda": 586,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1bqr1k1/ppp2ppp/2np1b2/3Np3/4P3/3P1N2/PPP1BPPP/R2Q1RK1 b - - 7 9",
+   "explicacao": "Depois de Bg5, o cavalo dele tomava o bispo (Nxg5). Pergunte sempre: o que ele ameaça? O certo era Be6.",
+   "aceitos": [
+    "c8e6",
+    "g7g6",
+    "a7a5"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Re6",
+   "melhor": "Re8",
+   "melhor_uci": "e4e8",
+   "linha": "13... Re8 14. Re1 Rxe1+ 15. Qxe1 d5",
+   "resposta": "d5",
+   "antes": 19,
+   "depois": -548,
+   "perda": 567,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1bq2k1/ppp2ppp/2np4/8/3Prp2/3B1N1P/PPP2PP1/R2Q1RK1 b - - 1 13",
+   "explicacao": "Re6 piorou sua posição. Melhor era Re8 (13... Re8 14. Re1 Rxe1+ 15. Qxe1 d5).",
+   "aceitos": [
+    "e4e8",
+    "e4e7"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Rg6",
+   "melhor": "Rh6",
+   "melhor_uci": "e6h6",
+   "linha": "14... Rh6 15. dxc6 bxc6 16. Re1 Be6",
+   "resposta": "Bxg6",
+   "antes": -583,
+   "depois": -740,
+   "perda": 157,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1bq2k1/ppp2ppp/2npr3/3P4/5p2/3B1N1P/PPP2PP1/R2Q1RK1 b - - 0 14",
+   "explicacao": "Depois de Rg6, o bispo dele tomava a torre (Bxg6). Pergunte sempre: o que ele ameaça? O certo era Rh6.",
+   "aceitos": [
+    "e6h6"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Qf6",
+   "melhor": "c6",
+   "melhor_uci": "c7c6",
+   "linha": "18... c6 19. Qxf4 d5 20. Bd3 Rf6",
+   "resposta": "Qxa8+",
+   "antes": -685,
+   "depois": -1500,
+   "perda": 815,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "r2q2k1/p1p2ppp/3p3r/8/2B2p2/5Q1P/PPP2PP1/R4RK1 b - - 0 18",
+   "explicacao": "Depois de Qf6, ele tinha mate começando com Qxa8+. O certo era c6.",
+   "aceitos": [
+    "a8b8",
+    "g7g5",
+    "a8c8"
+   ]
+  },
+  {
+   "lance": 35,
+   "jogado": "Ke7",
+   "melhor": "Kg7",
+   "melhor_uci": "f6g7",
+   "linha": "35... Kg7 36. Rxg4+ Rg5 37. Rxg5+ hxg5",
+   "resposta": "Re6+",
+   "antes": -840,
+   "depois": -1500,
+   "perda": 660,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "5r2/p7/3R1k1p/7r/2BR2p1/2P5/PP3PK1/8 b - - 3 35",
+   "explicacao": "Depois de Ke7, ele tinha mate começando com Re6+. O certo era Kg7.",
+   "aceitos": [
+    "f6g7",
+    "f6g5"
+   ]
+  },
+  {
+   "lance": 42,
+   "jogado": "h5",
+   "melhor": "Kf6",
+   "melhor_uci": "e5f6",
+   "linha": "42... Kf6 43. Rd4 Rc5 44. Rd3",
+   "resposta": "f4+",
+   "antes": -741,
+   "depois": -891,
+   "perda": 150,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "8/p7/7p/4k1r1/R7/2P5/PP2BP2/5K2 b - - 3 42",
+   "explicacao": "Depois de h5, o peão dele dava xeque em f4 (f4+). Pergunte sempre: o que ele ameaça? O certo era Kf6.",
+   "aceitos": [
+    "e5f6",
+    "g5g7",
+    "g5g8"
+   ]
+  },
+  {
+   "lance": 61,
+   "jogado": "Rb8",
+   "melhor": "Kd6",
+   "melhor_uci": "d5d6",
+   "linha": "61... Kd6 62. Kxb6 Rb8+ 63. Ka5 Kxc6",
+   "resposta": "a7",
+   "antes": 484,
+   "depois": 0,
+   "perda": 484,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "5r2/8/PpP5/1K1k4/8/5P2/8/8 b - - 1 61",
+   "explicacao": "Rb8 piorou sua posição. Melhor era Kd6 (61... Kd6 62. Kxb6 Rb8+ 63. Ka5 Kxc6).",
+   "aceitos": [
+    "d5d6"
+   ]
+  },
+  {
+   "lance": 62,
+   "jogado": "Ke4",
+   "melhor": "Rc8",
+   "melhor_uci": "b8c8",
+   "linha": "62... Rc8 63. a7 Kd6 64. Kxb6 Rxc6+",
+   "resposta": "c7",
+   "antes": 1,
+   "depois": -488,
+   "perda": 489,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "1r6/8/PpP5/1K1k4/5P2/8/8/8 b - - 0 62",
+   "explicacao": "Ke4 piorou sua posição. Melhor era Rc8 (62... Rc8 63. a7 Kd6 64. Kxb6 Rxc6+).",
+   "aceitos": [
+    "d5d6",
+    "b8c8",
+    "b8a8"
+   ]
+  },
+  {
+   "lance": 65,
+   "jogado": "Rd8",
+   "melhor": "Rxc7+",
+   "melhor_uci": "c8c7",
+   "linha": "65... Rxc7+ 66. Kxc7 Kf5 67. Kc6 Kf6",
+   "resposta": "cxd8=Q",
+   "antes": -529,
+   "depois": -1386,
+   "perda": 857,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r5/1KP5/P7/8/5k2/8/8/8 b - - 1 65",
+   "explicacao": "Com Rxc7+, sua torre tomava o peão em c7. Você jogou Rd8 e deixou passar.",
+   "aceitos": [
+    "c8e8",
+    "c8f8",
+    "c8c7"
+   ]
+  },
+  {
+   "lance": 69,
+   "jogado": "Kc5",
+   "melhor": "Kc3",
+   "melhor_uci": "d4c3",
+   "linha": "69... Kc3 70. Kd7 Kc2 71. Qe4+ Kc3",
+   "resposta": "Qe4",
+   "antes": -632,
+   "depois": -1500,
+   "perda": 868,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "Q1K5/8/8/8/3k4/8/8/8 b - - 0 69",
+   "explicacao": "Depois de Kc5, ele tinha mate começando com Qe4. O certo era Kc3.",
+   "aceitos": [
+    "d4e3",
+    "d4d3"
+   ]
+  }
+ ]
+}

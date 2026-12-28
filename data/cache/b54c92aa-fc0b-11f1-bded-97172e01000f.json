@@ -1,0 +1,212 @@
+{
+ "id": "b54c92aa-fc0b-11f1-bded-97172e01000f",
+ "link": "https://www.chess.com/game/live/b54c92aa-fc0b-11f1-bded-97172e01000f",
+ "data": "2026-12-20",
+ "cor": "pretas",
+ "adversario": "CerebralConnection6",
+ "meu_rating": 498,
+ "rating_adv": 476,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won on time",
+ "abertura": "Petrovs Defense Classical Paulsen Attack 4...Nxe4",
+ "lances": 55,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 116.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Ng5+",
+   "melhor": "Ng3+",
+   "melhor_uci": "e4g3",
+   "linha": "6... Ng3+ 7. Ne3 Nxh1 8. Kf1 c6",
+   "resposta": "Qe2",
+   "antes": 503,
+   "depois": 44,
+   "perda": 459,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnb1kb1r/ppp1qppp/3p4/8/2N1n3/3B1Q2/PPPP1PPP/RNB1K2R b KQkq - 3 6",
+   "explicacao": "Com Ng3+, seu cavalo dava xeque em g3. Você jogou Ng5+ e deixou passar.",
+   "aceitos": [
+    "e4g3"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "O-O",
+   "melhor": "Nxe4",
+   "melhor_uci": "g5e4",
+   "linha": "9... Nxe4 10. Ne3 Nf6 11. Nc3 Bd7",
+   "resposta": "Bd5",
+   "antes": 753,
+   "depois": 105,
+   "perda": 648,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b1k2r/ppp1bppp/2np4/6n1/2N1B3/8/PPPP1PPP/RNB1K2R b KQkq - 1 9",
+   "explicacao": "Com Nxe4, seu cavalo tomava o bispo em e4. Você jogou O-O e deixou passar.",
+   "aceitos": [
+    "g5e4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Bg4+",
+   "melhor": "Nxa1",
+   "melhor_uci": "c2a1",
+   "linha": "12... Nxa1 13. Ne3 c6 14. h4 Ne6",
+   "resposta": "Kxc2",
+   "antes": 654,
+   "depois": -446,
+   "perda": 1100,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b2rk1/ppp1bppp/3p4/3B2n1/2N5/2P5/PPnP1PPP/RNBK3R b - - 2 12",
+   "explicacao": "Com Nxa1, seu cavalo tomava a torre em a1. Você jogou Bg4+ e deixou passar.",
+   "aceitos": [
+    "c2a1"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Bd7",
+   "melhor": "Bxa1",
+   "melhor_uci": "e5a1",
+   "linha": "21... Bxa1 22. bxa4 Ne6 23. Nc3 Nd4+",
+   "resposta": "Bb2",
+   "antes": -42,
+   "depois": -407,
+   "perda": 365,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r2rk1/p4ppp/3p4/3Bb1n1/b1P5/1P6/P1KP1PPP/RNB4R b - - 0 21",
+   "explicacao": "Com Bxa1, seu bispo tomava a torre em a1. Você jogou Bd7 e deixou passar.",
+   "aceitos": [
+    "e5a1"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "Re2+",
+   "melhor": "Rxd5",
+   "melhor_uci": "e5d5",
+   "linha": "26... Rxd5 27. Bd8 Rxd8 28. cxd5 Rc8+",
+   "resposta": "Bd2",
+   "antes": 551,
+   "depois": -80,
+   "perda": 631,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r3k1/p2b1ppp/3p4/3Br1B1/2Pb4/1P1P1N2/P1K2PPP/5R2 b - - 6 26",
+   "explicacao": "Com Rxd5, sua torre tomava o bispo em d5. Você jogou Re2+ e deixou passar.",
+   "aceitos": [
+    "e5d5"
+   ]
+  },
+  {
+   "lance": 27,
+   "jogado": "Re5",
+   "melhor": "Rxf2",
+   "melhor_uci": "e2f2",
+   "linha": "27... Rxf2 28. Rxf2 Bxf2 29. Bf4 Bc5",
+   "resposta": "Nxe5",
+   "antes": -41,
+   "depois": -583,
+   "perda": 542,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r3k1/p2b1ppp/3p4/3B2B1/2Pb4/1P1P1N2/P3rPPP/3K1R2 b - - 8 27",
+   "explicacao": "Com Rxf2, sua torre tomava o peão em f2. Você jogou Re5 e deixou passar.",
+   "aceitos": [
+    "e2f2"
+   ]
+  },
+  {
+   "lance": 29,
+   "jogado": "Bg4+",
+   "melhor": "Rc5",
+   "melhor_uci": "c8c5",
+   "linha": "29... Rc5 30. Kd2 Rcxd5 31. cxd5 Rxd5",
+   "resposta": "Kd2",
+   "antes": -273,
+   "depois": -446,
+   "perda": 173,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2r3k1/p2b1ppp/3p4/3B2r1/2PN4/1P1P2P1/P4P1P/3K1R2 b - - 0 29",
+   "explicacao": "Bg4+ piorou sua posição. Melhor era Rc5 (29... Rc5 30. Kd2 Rcxd5 31. cxd5 Rxd5).",
+   "aceitos": [
+    "c8c5",
+    "g5d5"
+   ]
+  },
+  {
+   "lance": 36,
+   "jogado": "Re1",
+   "melhor": "Rxd5",
+   "melhor_uci": "e5d5",
+   "linha": "36... Rxd5 37. cxd5 Rc5 38. Ne2 Rxd5",
+   "resposta": "Kxe1",
+   "antes": -393,
+   "depois": -803,
+   "perda": 410,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r2k2/p4ppp/3p4/3Br3/2PN1P1P/1P1P2Pb/P2K1R2/8 b - - 0 36",
+   "explicacao": "Com Rxd5, sua torre tomava o bispo em d5. Você jogou Re1 e deixou passar.",
+   "aceitos": [
+    "e5d5",
+    "e5e8"
+   ]
+  },
+  {
+   "lance": 48,
+   "jogado": "Rb6",
+   "melhor": "Rb1+",
+   "melhor_uci": "b2b1",
+   "linha": "48... Rb1+ 49. Kd2 Kf8 50. Re4 h6",
+   "resposta": "f6+",
+   "antes": -909,
+   "depois": -1500,
+   "perda": 591,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/6kp/3pR3/3B1PpP/P1PN4/3P4/Pr6/3K4 b - - 3 48",
+   "explicacao": "Com Rb1+, sua torre dava xeque em b1. Você jogou Rb6 e deixou passar.",
+   "aceitos": [
+    "b2b1",
+    "g5g4"
+   ]
+  },
+  {
+   "lance": 54,
+   "jogado": "h6",
+   "melhor": "Kg5",
+   "melhor_uci": "h5g5",
+   "linha": "54... Kg5 55. Nxg4 Kxf5 56. Be6+ Kg5",
+   "resposta": "f6",
+   "antes": -899,
+   "depois": -1065,
+   "perda": 166,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "8/7p/1r1p4/3B1P1k/P1P1R1p1/3P4/P1K4N/8 b - - 1 54",
+   "explicacao": "h6 piorou sua posição. Melhor era Kg5 (54... Kg5 55. Nxg4 Kxf5 56. Be6+ Kg5).",
+   "aceitos": [
+    "h5g5"
+   ]
+  }
+ ]
+}

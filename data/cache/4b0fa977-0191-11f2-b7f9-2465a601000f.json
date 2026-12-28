@@ -1,0 +1,193 @@
+{
+ "id": "4b0fa977-0191-11f2-b7f9-2465a601000f",
+ "link": "https://www.chess.com/game/live/4b0fa977-0191-11f2-b7f9-2465a601000f",
+ "data": "2026-12-27",
+ "cor": "brancas",
+ "adversario": "z1098",
+ "meu_rating": 478,
+ "rating_adv": 471,
+ "resultado": "derrota",
+ "termino": "z1098 won by checkmate",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...Bc5 5.f4",
+ "lances": 38,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 100.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 10,
+   "jogado": "O-O-O",
+   "melhor": "Nxc5",
+   "melhor_uci": "a4c5",
+   "linha": "10. Nxc5 O-O 11. O-O dxc5 12. Bg5",
+   "resposta": "Bg4",
+   "antes": 351,
+   "depois": -129,
+   "perda": 480,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b1k2r/ppp1qppp/3p1n2/2b5/N1B1PB2/3P1Q2/PPP3PP/R3K2R w KQkq - 0 10",
+   "explicacao": "Com Nxc5, seu cavalo tomava o bispo em c5. Você jogou O-O-O e deixou passar.",
+   "aceitos": [
+    "a4c5"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Qg3",
+   "melhor": "e5",
+   "melhor_uci": "e4e5",
+   "linha": "12. e5 Nd7 13. Qxb7 O-O 14. Qxc7",
+   "resposta": "Nh5",
+   "antes": 332,
+   "depois": 0,
+   "perda": 332,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r3k2r/ppp1qppp/4bn2/2p5/2B1PB2/3P1Q2/PPP3PP/2KR3R w kq - 0 12",
+   "explicacao": "Qg3 piorou sua posição. Melhor era e5 (12. e5 Nd7 13. Qxb7 O-O 14. Qxc7).",
+   "aceitos": [
+    "e4e5"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Ba4",
+   "melhor": "Bc4",
+   "melhor_uci": "b5c4",
+   "linha": "16. Bc4 Bxc4 17. dxc4 Kb8 18. Rd5",
+   "resposta": "b5",
+   "antes": -9,
+   "depois": -183,
+   "perda": 174,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr3r/1pp1qppp/p3b3/1Bp5/4PQ2/3P4/PPP3PP/2KR3R w - - 0 16",
+   "explicacao": "Ba4 piorou sua posição. Melhor era Bc4 (16. Bc4 Bxc4 17. dxc4 Kb8 18. Rd5).",
+   "aceitos": [
+    "b5c4"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Qf1",
+   "melhor": "Rxd8+",
+   "melhor_uci": "d1d8",
+   "linha": "21. Rxd8+ Qxd8 22. c3 Qe7 23. Qf2",
+   "resposta": "Qg5+",
+   "antes": 0,
+   "depois": -358,
+   "perda": 358,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr4/2p1qppp/p3b3/8/B1p1PQ2/8/PPP3PP/2KR4 w - - 1 21",
+   "explicacao": "Com Rxd8+, sua torre tomava a torre em d8. Você jogou Qf1 e deixou passar.",
+   "aceitos": [
+    "d1d8",
+    "c2c3"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Qe1",
+   "melhor": "Qxf6",
+   "melhor_uci": "f1f6",
+   "linha": "22. Qxf6 gxf6 23. Rxd8+ Kxd8 24. Kd2",
+   "resposta": "Qf4+",
+   "antes": 208,
+   "depois": -269,
+   "perda": 477,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr4/2p2ppp/p3bq2/8/B1p1P3/8/PPP3PP/2KR1Q2 w - - 3 22",
+   "explicacao": "Com Qxf6, sua dama tomava a dama em f6. Você jogou Qe1 e deixou passar.",
+   "aceitos": [
+    "f1f6"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "b3",
+   "melhor": "Rxd8+",
+   "melhor_uci": "d1d8",
+   "linha": "23. Rxd8+ Kxd8 24. bxc3 Bxa2 25. Qd1+",
+   "resposta": "Qf4+",
+   "antes": 0,
+   "depois": -359,
+   "perda": 359,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr4/2p2ppp/p3bq2/8/B3P3/2p5/PPP3PP/2KRQ3 w - - 0 23",
+   "explicacao": "Com Rxd8+, sua torre tomava a torre em d8. Você jogou b3 e deixou passar.",
+   "aceitos": [
+    "d1d8"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Qxc3",
+   "melhor": "Rxd8+",
+   "melhor_uci": "d1d8",
+   "linha": "25. Rxd8+ Kxd8 26. Qxc3 f6 27. Qc5",
+   "resposta": "Rxd1+",
+   "antes": 0,
+   "depois": -700,
+   "perda": 700,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr4/2p2ppp/p3b3/8/B3P3/1Pp5/P1P3Pq/1K1RQ3 w - - 0 25",
+   "explicacao": "Com Rxd8+, sua torre tomava a torre em d8. Você jogou Qxc3 e deixou passar.",
+   "aceitos": [
+    "d1d8"
+   ]
+  },
+  {
+   "lance": 35,
+   "jogado": "b4",
+   "melhor": "Qb7",
+   "melhor_uci": "a6b7",
+   "linha": "35. Qb7 Qd4+ 36. Ka3 Bd7 37. Qb8+",
+   "resposta": "Qxa2+",
+   "antes": -856,
+   "depois": -1500,
+   "perda": 644,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "8/5ppp/Q1pkb3/3q4/B7/1P6/PKP5/3r4 w - - 0 35",
+   "explicacao": "Depois de b4, ele tinha mate começando com Qxa2+. O certo era Qb7.",
+   "aceitos": [
+    "a6a8",
+    "a6b7",
+    "c2c4"
+   ]
+  },
+  {
+   "lance": 36,
+   "jogado": "c3",
+   "melhor": "Ka3",
+   "melhor_uci": "b2a3",
+   "linha": "36. Ka3 Qe3+ 37. Bb3 Bxb3 38. c3",
+   "resposta": "Qd2+",
+   "antes": -1079,
+   "depois": -1500,
+   "perda": 421,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "8/5ppp/Q1pkb3/8/BP1q4/8/PKP5/3r4 w - - 1 36",
+   "explicacao": "Depois de c3, ele tinha mate começando com Qd2+. O certo era Ka3.",
+   "aceitos": [
+    "b2a3"
+   ]
+  }
+ ]
+}

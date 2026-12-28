@@ -1,0 +1,98 @@
+{
+ "id": "756f5e2c-ffcc-11f1-a6ce-354c9f01000f",
+ "link": "https://www.chess.com/game/live/756f5e2c-ffcc-11f1-a6ce-354c9f01000f",
+ "data": "2026-12-24",
+ "cor": "pretas",
+ "adversario": "Xercesnoir",
+ "meu_rating": 495,
+ "rating_adv": 491,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Queens Pawn Opening Accelerated London System",
+ "lances": 17,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 380.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Bd7",
+   "melhor": "exf4",
+   "melhor_uci": "e5f4",
+   "linha": "6... exf4 7. c4 a6 8. Ba4 dxc4",
+   "resposta": "dxe5",
+   "antes": 597,
+   "depois": -190,
+   "perda": 787,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkbnr/ppp4p/2n2pp1/1B1pp3/3P1B2/4PN2/PPP2PPP/RN1QK2R b KQkq - 1 6",
+   "explicacao": "Com exf4, seu peão tomava o bispo em f4. Você jogou Bd7 e deixou passar.",
+   "aceitos": [
+    "e5f4"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "f5",
+   "melhor": "Bg7",
+   "melhor_uci": "f8g7",
+   "linha": "8... Bg7 9. Nc3 fxe5 10. Bxe5 Nf6",
+   "resposta": "h4",
+   "antes": -184,
+   "depois": -416,
+   "perda": 232,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r2qkbnr/ppp4p/2b2pp1/3pP3/5B2/4PN2/PPP2PPP/RN1QK2R b KQkq - 0 8",
+   "explicacao": "f5 piorou sua posição. Melhor era Bg7 (8... Bg7 9. Nc3 fxe5 10. Bxe5 Nf6).",
+   "aceitos": [
+    "f6e5",
+    "f8g7",
+    "d8e7"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "O-O-O",
+   "melhor": "Qb4",
+   "melhor_uci": "e7b4",
+   "linha": "10... Qb4 11. Nc3 Qxd4 12. Nxd4 h6",
+   "resposta": "Bg5",
+   "antes": -365,
+   "depois": -698,
+   "perda": 333,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r3kbnr/ppp1q2p/2b3p1/3pPp2/3Q1B2/4PN2/PPP2PPP/RN3RK1 b kq - 3 10",
+   "explicacao": "O-O-O piorou sua posição. Melhor era Qb4 (10... Qb4 11. Nc3 Qxd4 12. Nxd4 h6).",
+   "aceitos": [
+    "e7c5",
+    "e7b4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "b6",
+   "melhor": "Qxe6",
+   "melhor_uci": "e7e6",
+   "linha": "12... Qxe6 13. Nd4 Qe8 14. Nd2 Rg8",
+   "resposta": "Nc3",
+   "antes": -459,
+   "depois": -654,
+   "perda": 195,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1b1r/Qpp1q2p/2b1Pnp1/3p1p2/5B2/4PN2/PPP2PPP/RN3RK1 b - - 0 12",
+   "explicacao": "Com Qxe6, sua dama tomava o peão em e6. Você jogou b6 e deixou passar.",
+   "aceitos": [
+    "e7e6"
+   ]
+  }
+ ]
+}

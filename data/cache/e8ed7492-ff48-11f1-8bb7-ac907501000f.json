@@ -1,0 +1,76 @@
+{
+ "id": "e8ed7492-ff48-11f1-8bb7-ac907501000f",
+ "link": "https://www.chess.com/game/live/e8ed7492-ff48-11f1-8bb7-ac907501000f",
+ "data": "2026-12-24",
+ "cor": "pretas",
+ "adversario": "bishalchowdhury23",
+ "meu_rating": 464,
+ "rating_adv": 431,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Kings Pawn Opening 1...e5",
+ "lances": 22,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 363.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "d6",
+   "melhor": "d5",
+   "melhor_uci": "d7d5",
+   "linha": "6... d5 7. Qe3 Be6 8. Nf3 Qd7",
+   "resposta": "c4",
+   "antes": 104,
+   "depois": -64,
+   "perda": 168,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1bqk1r1/ppppbppp/2n2n2/8/4P3/3P2Q1/PPP2PPP/RNB1KBNR b KQq - 4 6",
+   "explicacao": "d6 piorou sua posição. Melhor era d5 (6... d5 7. Qe3 Be6 8. Nf3 Qd7).",
+   "aceitos": [
+    "d7d5"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Nf5",
+   "melhor": "Qxe4",
+   "melhor_uci": "e7e4",
+   "linha": "11... Qxe4 12. Bd3 Qg4 13. Nc4 Be6",
+   "resposta": "exf5",
+   "antes": 215,
+   "depois": -545,
+   "perda": 760,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b1k1r1/ppp1qpp1/3p1b1p/8/3nP3/N5Q1/PPP2PPP/2KR1BNR b q - 3 11",
+   "explicacao": "Com Qxe4, sua dama tomava o peão em e4. Você jogou Nf5 e deixou passar.",
+   "aceitos": [
+    "e7e4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Bg5+",
+   "melhor": "Bxf5",
+   "melhor_uci": "c8f5",
+   "linha": "12... Bxf5 13. Bd3 Be6 14. Ne2 h5",
+   "resposta": "f4",
+   "antes": -528,
+   "depois": -724,
+   "perda": 196,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b1k1r1/ppp1qpp1/3p1b1p/5P2/8/N5Q1/PPP2PPP/2KR1BNR b q - 0 12",
+   "explicacao": "Com Bxf5, seu bispo tomava o peão em f5. Você jogou Bg5+ e deixou passar.",
+   "aceitos": [
+    "c8f5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "74fb680a-0227-11f2-8bb7-ac907501000f",
+ "link": "https://www.chess.com/game/live/74fb680a-0227-11f2-8bb7-ac907501000f",
+ "data": "2026-12-27",
+ "cor": "brancas",
+ "adversario": "shtarden",
+ "meu_rating": 454,
+ "rating_adv": 492,
+ "resultado": "derrota",
+ "termino": "shtarden won by checkmate",
+ "abertura": "Nimzowitsch Defense",
+ "lances": 37,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 274.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 22,
+   "jogado": "Bc3",
+   "melhor": "g3",
+   "melhor_uci": "g2g3",
+   "linha": "22. g3 Bxb4 23. Rxb4 Rxc2 24. Rb7",
+   "resposta": "Bc5",
+   "antes": 486,
+   "depois": 301,
+   "perda": 185,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "4r1k1/pR3ppp/8/8/1BP5/bP6/P1P1rPPP/3R2K1 w - - 7 22",
+   "explicacao": "Bc3 piorou sua posição. Melhor era g3 (22. g3 Bxb4 23. Rxb4 Rxc2 24. Rb7).",
+   "aceitos": [
+    "g2g3",
+    "h2h3"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Bd2",
+   "melhor": "Bb4",
+   "melhor_uci": "c3b4",
+   "linha": "23. Bb4 Ba3 24. g3 Bxb4 25. Rxb4",
+   "resposta": "Rxd2",
+   "antes": 469,
+   "depois": -485,
+   "perda": 954,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "4r1k1/pR3ppp/8/8/2P5/1PB5/PbP1rPPP/3R2K1 w - - 9 23",
+   "explicacao": "Depois de Bd2, a torre dele tomava o bispo (Rxd2). Pergunte sempre: o que ele ameaça? O certo era Bb4.",
+   "aceitos": [
+    "c3b4"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "g3",
+   "melhor": "Rf1",
+   "melhor_uci": "d1f1",
+   "linha": "24. Rf1 g6 25. a4 a6 26. Rb6",
+   "resposta": "Rxd1+",
+   "antes": -486,
+   "depois": -811,
+   "perda": 325,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "4r1k1/pR3ppp/8/8/2P5/1P6/PbPr1PPP/3R2K1 w - - 0 24",
+   "explicacao": "Depois de g3, a torre dele tomava a torre (Rxd1+). Pergunte sempre: o que ele ameaça? O certo era Rf1.",
+   "aceitos": [
+    "d1f1"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "Rxa7",
+   "melhor": "c7",
+   "melhor_uci": "c6c7",
+   "linha": "30. c7 Be5 31. Rb5 Bxc7 32. Rc5",
+   "resposta": "Bxa7",
+   "antes": -842,
+   "depois": -1085,
+   "perda": 243,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2r3k1/pR3pp1/2P5/7p/2Pb4/1P4PK/P4r1P/8 w - - 0 30",
+   "explicacao": "Depois de Rxa7, o bispo dele tomava a torre (Bxa7). Pergunte sempre: o que ele ameaça? O certo era c7.",
+   "aceitos": [
+    "c6c7",
+    "b7b5"
+   ]
+  },
+  {
+   "lance": 33,
+   "jogado": "Ra6",
+   "melhor": "Rxc5",
+   "melhor_uci": "a5c5",
+   "linha": "33. Rxc5 Bxc5 34. g4 g5 35. Kg3",
+   "resposta": "g5",
+   "antes": -901,
+   "depois": -1500,
+   "perda": 599,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "8/5ppk/8/R1r4p/2Pb4/1P4PK/P4r1P/8 w - - 4 33",
+   "explicacao": "Depois de Ra6, ele tinha mate começando com g5. O certo era Rxc5.",
+   "aceitos": [
+    "a5c5"
+   ]
+  },
+  {
+   "lance": 35,
+   "jogado": "Rxf7+",
+   "melhor": "g4",
+   "melhor_uci": "g3g4",
+   "linha": "35. g4 Re5 36. Kg3 Rfe2 37. gxh5",
+   "resposta": "Kg6",
+   "antes": -915,
+   "depois": -1500,
+   "perda": 585,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "8/R4p1k/5b2/2r3pp/2P5/1P4PK/P4r1P/8 w - - 2 35",
+   "explicacao": "Depois de Rxf7+, ele tinha mate começando com Kg6. O certo era g4.",
+   "aceitos": [
+    "g3g4",
+    "a7f7",
+    "a2a3"
+   ]
+  }
+ ]
+}

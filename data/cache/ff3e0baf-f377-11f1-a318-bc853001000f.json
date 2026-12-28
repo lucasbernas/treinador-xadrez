@@ -1,0 +1,155 @@
+{
+ "id": "ff3e0baf-f377-11f1-a318-bc853001000f",
+ "link": "https://www.chess.com/game/live/ff3e0baf-f377-11f1-a318-bc853001000f",
+ "data": "2026-12-09",
+ "cor": "pretas",
+ "adversario": "JavierMaria",
+ "meu_rating": 542,
+ "rating_adv": 549,
+ "resultado": "derrota",
+ "termino": "JavierMaria won by checkmate",
+ "abertura": "Slav Defense 3.e3 e6",
+ "lances": 22,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 278.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 8,
+   "jogado": "Nbd7",
+   "melhor": "bxc5",
+   "melhor_uci": "b6c5",
+   "linha": "8... bxc5 9. dxc5 Nbd7 10. a3 Bxc5",
+   "resposta": "cxb6",
+   "antes": 449,
+   "depois": 216,
+   "perda": 233,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/p3bppp/1pp1pn2/2Pp4/3P2PP/4PP2/PPQ5/RNB1KBNR b KQ - 1 8",
+   "explicacao": "Com bxc5, seu peão tomava o peão em c5. Você jogou Nbd7 e deixou passar.",
+   "aceitos": [
+    "b6c5"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Rb8",
+   "melhor": "h6",
+   "melhor_uci": "h7h6",
+   "linha": "9... h6 10. cxb6 c5 11. Nh3 cxd4",
+   "resposta": "g5",
+   "antes": 308,
+   "depois": 141,
+   "perda": 167,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1bq1rk1/p2nbppp/1pp1pn2/2Pp3P/3P2P1/4PP2/PPQ5/RNB1KBNR b KQ - 0 9",
+   "explicacao": "Rb8 piorou sua posição. Melhor era h6 (9... h6 10. cxb6 c5 11. Nh3 cxd4).",
+   "aceitos": [
+    "h7h6"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "g6",
+   "melhor": "bxc5",
+   "melhor_uci": "b6c5",
+   "linha": "13... bxc5 14. Nf3 Bf6 15. Bxh7+ Kh8",
+   "resposta": "cxb6",
+   "antes": 240,
+   "depois": 55,
+   "perda": 185,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "1rbqnrk1/p2n1ppp/1pp1p3/2Pp3P/3P1P1b/3BP3/PPQ1K3/RNB3NR b - - 2 13",
+   "explicacao": "Com bxc5, seu peão tomava o peão em c5. Você jogou g6 e deixou passar.",
+   "aceitos": [
+    "h4f6",
+    "b6c5",
+    "h7h6"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Bg3",
+   "melhor": "Bf6",
+   "melhor_uci": "h4f6",
+   "linha": "14... Bf6 15. b3 bxc5 16. Bb2 Ng7",
+   "resposta": "hxg6",
+   "antes": 66,
+   "depois": -346,
+   "perda": 412,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "1rbqnrk1/p2n1p1p/1pp1p1p1/2Pp3P/3P1P1b/3BPN2/PPQ1K3/RNB4R b - - 1 14",
+   "explicacao": "Depois de Bg3, o peão dele tomava o peão (hxg6). Pergunte sempre: o que ele ameaça? O certo era Bf6.",
+   "aceitos": [
+    "h4f6"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Nxh5",
+   "melhor": "Ba6+",
+   "melhor_uci": "c8a6",
+   "linha": "19... Ba6+ 20. Kd1 Ne4 21. Qg2 Kg7",
+   "resposta": "Qh7#",
+   "antes": 100,
+   "depois": -1500,
+   "perda": 1600,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "1rbqnrk1/p4p2/1pp1pn1R/2Pp3B/3P1P2/4PNb1/PPQ1K3/RNB5 b - - 6 19",
+   "explicacao": "Depois de Nxh5, ele tinha mate começando com Qh7#. O certo era Ba6+.",
+   "aceitos": [
+    "c8a6"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Ng7",
+   "melhor": "Nf6",
+   "melhor_uci": "e8f6",
+   "linha": "20... Nf6 21. Rg5+ Kh8 22. Rxg3 Rg8",
+   "resposta": "Qh7#",
+   "antes": -545,
+   "depois": -1500,
+   "perda": 955,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "1rbqnrk1/p4p2/1pp1p3/2Pp3R/3P1P2/4PNb1/PPQ1K3/RNB5 b - - 0 20",
+   "explicacao": "Depois de Ng7, ele tinha mate começando com Qh7#. O certo era Nf6.",
+   "aceitos": [
+    "e8f6",
+    "f7f5"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Nxh5",
+   "melhor": "Nf5",
+   "melhor_uci": "g7f5",
+   "linha": "21... Nf5 22. Nh7 f6 23. Rxf5 exf5",
+   "resposta": "Qh7#",
+   "antes": -5,
+   "depois": -1500,
+   "perda": 1495,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "1rbq1rk1/p4pn1/1pp1p3/2Pp2NR/3P1P2/4P1b1/PPQ1K3/RNB5 b - - 2 21",
+   "explicacao": "Depois de Nxh5, ele tinha mate começando com Qh7#. O certo era Nf5.",
+   "aceitos": [
+    "g7f5"
+   ]
+  }
+ ]
+}

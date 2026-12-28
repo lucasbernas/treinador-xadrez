@@ -1,0 +1,95 @@
+{
+ "id": "8a7fcb80-f7dd-11f1-aee6-2ec87901000f",
+ "link": "https://www.chess.com/game/live/8a7fcb80-f7dd-11f1-aee6-2ec87901000f",
+ "data": "2026-12-14",
+ "cor": "brancas",
+ "adversario": "ZevDragon",
+ "meu_rating": 456,
+ "rating_adv": 451,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Bishops Opening Berlin Spielmann Attack",
+ "lances": 13,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 384.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Qf3",
+   "melhor": "Qxg7",
+   "melhor_uci": "g4g7",
+   "linha": "6. Qxg7 Rf8 7. Bg5 f6 8. Bh6",
+   "resposta": "O-O",
+   "antes": 884,
+   "depois": 671,
+   "perda": 213,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqk2r/ppp2ppp/3p4/2b1p3/2B1P1Q1/2NP4/PPP2PPP/R1B1K1NR w KQkq - 0 6",
+   "explicacao": "Com Qxg7, sua dama tomava o peão em g7. Você jogou Qf3 e deixou passar.",
+   "aceitos": [
+    "g4g7"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Qg3",
+   "melhor": "Ne7+",
+   "melhor_uci": "d5e7",
+   "linha": "8. Ne7+ Kh8 9. Ng6+ hxg6 10. Qh3+",
+   "resposta": "Kh8",
+   "antes": 1500,
+   "depois": 640,
+   "perda": 860,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": true,
+   "fen": "rnbq1rk1/ppp3pp/3p4/2bNpp2/2B1P3/3P1Q2/PPP2PPP/R1B1K1NR w KQ - 0 8",
+   "explicacao": "Você tinha mate forçado começando com Ne7+ (8. Ne7+ Kh8 9. Ng6+ hxg6 10. Qh3+). Jogou Qg3.",
+   "aceitos": [
+    "d5e7"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Ne7+",
+   "melhor": "Nxf4+",
+   "melhor_uci": "d5f4",
+   "linha": "9. Nxf4+ Kh8 10. Ng6+ hxg6 11. Nf3",
+   "resposta": "Kh8",
+   "antes": 780,
+   "depois": 596,
+   "perda": 184,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/ppp3pp/3p4/2bNp3/2B1Pp2/3P2Q1/PPP2PPP/R1B1K1NR w KQ - 0 9",
+   "explicacao": "Com Nxf4+, seu cavalo tomava o peão em f4. Você jogou Ne7+ e deixou passar.",
+   "aceitos": [
+    "d5f4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Nf3",
+   "melhor": "Ng6#",
+   "melhor_uci": "e7g6",
+   "linha": "11. Ng6#",
+   "resposta": "Qxe7",
+   "antes": 1500,
+   "depois": -2,
+   "perda": 1502,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r1bq1r1k/ppp1N1pp/2np4/2b1p3/2B1Pp1Q/3P4/PPP2PPP/R1B1K1NR w KQ - 4 11",
+   "explicacao": "Você tinha mate forçado começando com Ng6# (11. Ng6#). Jogou Nf3.",
+   "aceitos": [
+    "e7g6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "00292b7e-006d-11f2-924d-f9fbe301000f",
+ "link": "https://www.chess.com/game/live/00292b7e-006d-11f2-924d-f9fbe301000f",
+ "data": "2026-12-25",
+ "cor": "pretas",
+ "adversario": "frieza_goes_gaming",
+ "meu_rating": 464,
+ "rating_adv": 474,
+ "resultado": "derrota",
+ "termino": "frieza_goes_gaming won by checkmate",
+ "abertura": "Indian Game Knights Variation 2...e6 3.Nc3 d5",
+ "lances": 24,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 384.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 14,
+   "jogado": "Be7",
+   "melhor": "Rd8",
+   "melhor_uci": "a8d8",
+   "linha": "14... Rd8 15. Qg3 c5 16. Bc3 Qc7",
+   "resposta": "Bb4",
+   "antes": -258,
+   "depois": -470,
+   "perda": 212,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r3kb1r/3b1ppp/pqp1p3/1p2P3/4B3/P3PQ2/1PPB1PPP/R4RK1 b kq - 5 14",
+   "explicacao": "Be7 piorou sua posição. Melhor era Rd8 (14... Rd8 15. Qg3 c5 16. Bc3 Qc7).",
+   "aceitos": [
+    "a8d8"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Bxe6",
+   "melhor": "bxc3",
+   "melhor_uci": "b4c3",
+   "linha": "23... bxc3 24. Rxd7 Rxd7 25. Bxf5 Rd6",
+   "resposta": "Qg7#",
+   "antes": 673,
+   "depois": -1500,
+   "perda": 2173,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "3r1rk1/2qbbp1p/4P1pQ/p1p2p2/1p2B3/P1B1P3/1PP3PP/3R1RK1 b - - 0 23",
+   "explicacao": "Depois de Bxe6, ele tinha mate começando com Qg7#. O certo era bxc3.",
+   "aceitos": [
+    "b4c3"
+   ]
+  }
+ ]
+}

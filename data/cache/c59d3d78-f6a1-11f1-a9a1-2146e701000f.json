@@ -1,0 +1,172 @@
+{
+ "id": "c59d3d78-f6a1-11f1-a9a1-2146e701000f",
+ "link": "https://www.chess.com/game/live/c59d3d78-f6a1-11f1-a9a1-2146e701000f",
+ "data": "2026-12-13",
+ "cor": "brancas",
+ "adversario": "Jessemax5",
+ "meu_rating": 440,
+ "rating_adv": 413,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won - game abandoned",
+ "abertura": "Nimzowitsch Defense 2.d4 e6 3.Nf3 d5 4.e5",
+ "lances": 22,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 342.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 8,
+   "jogado": "Nc3",
+   "melhor": "exf6",
+   "melhor_uci": "e5f6",
+   "linha": "8. exf6 Ng8 9. f7+ Kxf7 10. Nxg5+",
+   "resposta": "g4",
+   "antes": 659,
+   "depois": 292,
+   "perda": 367,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkb1r/1pp1n2p/p1n1pp2/3pP1p1/3P4/3B1N2/PPP2PPP/RNBQ1RK1 w kq - 0 8",
+   "explicacao": "Com exf6, seu peão tomava o peão em f6. Você jogou Nc3 e deixou passar.",
+   "aceitos": [
+    "e5f6"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "dxe5",
+   "melhor": "Nxe5",
+   "melhor_uci": "f3e5",
+   "linha": "9. Nxe5 Nxe5 10. dxe5 h6 11. Qh5+",
+   "resposta": "g4",
+   "antes": 371,
+   "depois": 69,
+   "perda": 302,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkb1r/1pp1n2p/p1n1p3/3pp1p1/3P4/2NB1N2/PPP2PPP/R1BQ1RK1 w kq - 0 9",
+   "explicacao": "Com Nxe5, seu cavalo tomava o peão em e5. Você jogou dxe5 e deixou passar.",
+   "aceitos": [
+    "f3e5",
+    "f3g5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Bxg5",
+   "melhor": "Nxg5",
+   "melhor_uci": "f3g5",
+   "linha": "10. Nxg5 Nxe5 11. Bxh7 b5 12. Re1",
+   "resposta": "O-O",
+   "antes": 423,
+   "depois": 263,
+   "perda": 160,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqk2r/1pp1n1bp/p1n1p3/3pP1p1/8/2NB1N2/PPP2PPP/R1BQ1RK1 w kq - 1 10",
+   "explicacao": "Com Nxg5, seu cavalo tomava o peão em g5. Você jogou Bxg5 e deixou passar.",
+   "aceitos": [
+    "f3g5"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Na4",
+   "melhor": "Bxe7",
+   "melhor_uci": "g5e7",
+   "linha": "13. Bxe7 Bxh2+ 14. Qxh2 Qxe7 15. Rfe1",
+   "resposta": "Bd6",
+   "antes": 732,
+   "depois": 291,
+   "perda": 441,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1bq3r/1ppkn2p/p3p3/3pb1BQ/8/2NB4/PPP2PPP/R4RK1 w - - 2 13",
+   "explicacao": "Com Bxe7, seu bispo tomava o cavalo em e7. Você jogou Na4 e deixou passar.",
+   "aceitos": [
+    "g5e7"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Be3",
+   "melhor": "Bxe7",
+   "melhor_uci": "g5e7",
+   "linha": "15. Bxe7 Qxe7 16. Qxe5 Rg8 17. b4",
+   "resposta": "Bxb2",
+   "antes": 705,
+   "depois": 353,
+   "perda": 352,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1bq3r/2p1n2p/p1k1p3/1pNpb1BQ/8/3B4/PPP2PPP/R4RK1 w - - 2 15",
+   "explicacao": "Com Bxe7, seu bispo tomava o cavalo em e7. Você jogou Be3 e deixou passar.",
+   "aceitos": [
+    "g5e7"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "fxe3",
+   "melhor": "Qxe6+",
+   "melhor_uci": "e5e6",
+   "linha": "18. Qxe6+ Kb7 19. fxe3 Re8 20. Rf6",
+   "resposta": "Qd6",
+   "antes": 591,
+   "depois": -52,
+   "perda": 643,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2q3r/2p1n2p/p1k1b3/1p2Q3/8/3Bp3/PPP2PPP/R4RK1 w - - 0 18",
+   "explicacao": "Com Qxe6+, sua dama tomava o bispo em e6. Você jogou fxe3 e deixou passar.",
+   "aceitos": [
+    "e5e6"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Rf6+",
+   "melhor": "Rad1",
+   "melhor_uci": "a1d1",
+   "linha": "19. Rad1 Bxd3 20. Rxd3 Nd5 21. e4",
+   "resposta": "Kb7",
+   "antes": 481,
+   "depois": 145,
+   "perda": 336,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r2q3r/2p1n2p/p1k5/1p2Q3/2b5/3BP3/PPP3PP/R4RK1 w - - 1 19",
+   "explicacao": "Rf6+ piorou sua posição. Melhor era Rad1 (19. Rad1 Bxd3 20. Rxd3 Nd5 21. e4).",
+   "aceitos": [
+    "a1d1"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Be4+",
+   "melhor": "Rd1",
+   "melhor_uci": "a1d1",
+   "linha": "20. Rd1 Kb8 21. b3 Ng6 22. Rxg6",
+   "resposta": "c6",
+   "antes": 144,
+   "depois": -73,
+   "perda": 217,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r2q3r/1kp1n2p/p4R2/1p2Q3/2b5/3BP3/PPP3PP/R5K1 w - - 3 20",
+   "explicacao": "Be4+ piorou sua posição. Melhor era Rd1 (20. Rd1 Kb8 21. b3 Ng6 22. Rxg6).",
+   "aceitos": [
+    "a1d1"
+   ]
+  }
+ ]
+}

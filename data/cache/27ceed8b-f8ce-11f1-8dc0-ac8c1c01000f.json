@@ -1,0 +1,78 @@
+{
+ "id": "27ceed8b-f8ce-11f1-8dc0-ac8c1c01000f",
+ "link": "https://www.chess.com/game/live/27ceed8b-f8ce-11f1-8dc0-ac8c1c01000f",
+ "data": "2026-12-15",
+ "cor": "brancas",
+ "adversario": "EnPassant_Peasant",
+ "meu_rating": 464,
+ "rating_adv": 430,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Nimzowitsch Defense 2.d4 e6 3.Nf3 d5 4.e5",
+ "lances": 12,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 470.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Re1+",
+   "melhor": "Qh5+",
+   "melhor_uci": "d1h5",
+   "linha": "9. Qh5+ Kd7 10. Qxd5+ Bd6 11. Nd2",
+   "resposta": "Kf7",
+   "antes": 648,
+   "depois": 295,
+   "perda": 353,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkbnr/ppp4p/5p2/3p4/3p4/3B4/PPP2PPP/RNBQ1RK1 w kq - 0 9",
+   "explicacao": "Com Qh5+, sua dama dava xeque em h5. Você jogou Re1+ e deixou passar.",
+   "aceitos": [
+    "d1h5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "c3",
+   "melhor": "Qh5+",
+   "melhor_uci": "d1h5",
+   "linha": "10. Qh5+ Kd7 11. Qf7 Qe8 12. Qxf6",
+   "resposta": "Qd7",
+   "antes": 518,
+   "depois": 246,
+   "perda": 272,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkb1r/ppp1n2p/5p2/3p4/3p4/3B4/PPP2PPP/RNBQR1K1 w kq - 2 10",
+   "explicacao": "Com Qh5+, sua dama dava xeque em h5. Você jogou c3 e deixou passar.",
+   "aceitos": [
+    "d1h5",
+    "b1a3"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Bb5+",
+   "melhor": "Qh5+",
+   "melhor_uci": "d1h5",
+   "linha": "11. Qh5+ Kd7 12. cxd4 c4 13. Bc2",
+   "resposta": "Kf7",
+   "antes": 599,
+   "depois": 272,
+   "perda": 327,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1bqkb1r/pp2n2p/5p2/2pp4/3p4/2PB4/PP3PPP/RNBQR1K1 w kq - 0 11",
+   "explicacao": "Com Qh5+, sua dama dava xeque em h5. Você jogou Bb5+ e deixou passar.",
+   "aceitos": [
+    "c3d4",
+    "d1h5"
+   ]
+  }
+ ]
+}

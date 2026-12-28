@@ -1,0 +1,114 @@
+{
+ "id": "9dde3518-ffcd-11f1-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/9dde3518-ffcd-11f1-9b36-feb61c01000f",
+ "data": "2026-12-24",
+ "cor": "pretas",
+ "adversario": "Omer2720",
+ "meu_rating": 487,
+ "rating_adv": 514,
+ "resultado": "derrota",
+ "termino": "Omer2720 won by resignation",
+ "abertura": "Petrovs Defense Classical Variation 3...d6",
+ "lances": 12,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 497.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "Nxe4",
+   "melhor": "Qxd1+",
+   "melhor_uci": "d8d1",
+   "linha": "5... Qxd1+ 6. Kxd1 Nxe4 7. Be3 Nc5",
+   "resposta": "Qe2",
+   "antes": 644,
+   "depois": 433,
+   "perda": 211,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/4P3/4P3/8/PPP2PPP/RNBQKB1R b KQkq - 0 5",
+   "explicacao": "Com Qxd1+, sua dama tomava a dama em d1. Você jogou Nxe4 e deixou passar.",
+   "aceitos": [
+    "d8d1"
+   ]
+  },
+  {
+   "lance": 6,
+   "jogado": "Qe7",
+   "melhor": "Qxd1+",
+   "melhor_uci": "d8d1",
+   "linha": "6... Qxd1+ 7. Kxd1 Nxf2+ 8. Ke1 Nxh1",
+   "resposta": "O-O",
+   "antes": 755,
+   "depois": 422,
+   "perda": 333,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/8/4P3/2B1n3/8/PPP2PPP/RNBQK2R b KQkq - 1 6",
+   "explicacao": "Com Qxd1+, sua dama tomava a dama em d1. Você jogou Qe7 e deixou passar.",
+   "aceitos": [
+    "d8d1"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Qh4",
+   "melhor": "Nd6",
+   "melhor_uci": "e4d6",
+   "linha": "9... Nd6 10. Bd5 Bd7 11. Qg4 Qf7",
+   "resposta": "g3",
+   "antes": 666,
+   "depois": 215,
+   "perda": 451,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1b1kb1r/ppp1q1pp/2n1p3/8/2B1n3/8/PPP2PPP/RNBQR1K1 b kq - 1 9",
+   "explicacao": "Qh4 piorou sua posição. Melhor era Nd6 (9... Nd6 10. Bd5 Bd7 11. Qg4 Qf7).",
+   "aceitos": [
+    "e4d6"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Qg4",
+   "melhor": "Nxf2",
+   "melhor_uci": "e4f2",
+   "linha": "10... Nxf2 11. Qe2 Nh3+ 12. Kg2 Qf6",
+   "resposta": "Qxg4",
+   "antes": 207,
+   "depois": -786,
+   "perda": 993,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b1kb1r/ppp3pp/2n1p3/8/2B1n2q/6P1/PPP2P1P/RNBQR1K1 b kq - 0 10",
+   "explicacao": "Com Nxf2, seu cavalo tomava o peão em f2. Você jogou Qg4 e deixou passar.",
+   "aceitos": [
+    "e4f2"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Bc5",
+   "melhor": "Nxf2",
+   "melhor_uci": "e4f2",
+   "linha": "11... Nxf2 12. Rxe6+ Be7 13. Kxf2 O-O+",
+   "resposta": "Rxe4",
+   "antes": -763,
+   "depois": -996,
+   "perda": 233,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b1kb1r/ppp3pp/2n1p3/8/2B1n1Q1/6P1/PPP2P1P/RNB1R1K1 b kq - 0 11",
+   "explicacao": "Com Nxf2, seu cavalo tomava o peão em f2. Você jogou Bc5 e deixou passar.",
+   "aceitos": [
+    "e4f6"
+   ]
+  }
+ ]
+}

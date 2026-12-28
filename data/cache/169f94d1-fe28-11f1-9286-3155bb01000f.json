@@ -1,0 +1,136 @@
+{
+ "id": "169f94d1-fe28-11f1-9286-3155bb01000f",
+ "link": "https://www.chess.com/game/live/169f94d1-fe28-11f1-9286-3155bb01000f",
+ "data": "2026-12-22",
+ "cor": "pretas",
+ "adversario": "FSRT_110",
+ "meu_rating": 457,
+ "rating_adv": 485,
+ "resultado": "derrota",
+ "termino": "FSRT_110 won by resignation",
+ "abertura": "Queens Pawn Opening Chigorin Variation",
+ "lances": 27,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 419.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 10,
+   "jogado": "Qd7",
+   "melhor": "dxe4",
+   "melhor_uci": "d5e4",
+   "linha": "10... dxe4 11. Bf4 Qe7 12. Ne5 Nb8",
+   "resposta": "Nc5",
+   "antes": 770,
+   "depois": 245,
+   "perda": 525,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b1k2r/ppp2ppp/2nqp3/3p2B1/3PN3/P3PN2/1PPR1PPP/2K2B1R b kq - 0 10",
+   "explicacao": "Com dxe4, seu peão tomava o cavalo em e4. Você jogou Qd7 e deixou passar.",
+   "aceitos": [
+    "d5e4"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "a6",
+   "melhor": "dxe4",
+   "melhor_uci": "d5e4",
+   "linha": "11... dxe4 12. Ne5 Qd6 13. Bf4 Qd8",
+   "resposta": "Ne5",
+   "antes": 520,
+   "depois": 70,
+   "perda": 450,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b1k2r/pppq1ppp/2n1p3/1B1p2B1/3PN3/P3PN2/1PPR1PPP/2K4R b kq - 2 11",
+   "explicacao": "Com dxe4, seu peão tomava o cavalo em e4. Você jogou a6 e deixou passar.",
+   "aceitos": [
+    "d5e4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "O-O",
+   "melhor": "Kd8",
+   "melhor_uci": "e8d8",
+   "linha": "15... Kd8 16. Kb1 f6 17. g4 b4",
+   "resposta": "Bxc7",
+   "antes": -5,
+   "depois": -243,
+   "perda": 238,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1k2r/1pp2ppp/2n1p3/1pNp4/3P1B2/P3P3/1PPR1PPP/2K4R b kq - 3 15",
+   "explicacao": "Depois de O-O, o bispo dele tomava o peão (Bxc7). Pergunte sempre: o que ele ameaça? O certo era Kd8.",
+   "aceitos": [
+    "b7b6",
+    "e8d8"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "b6",
+   "melhor": "f6",
+   "melhor_uci": "f7f6",
+   "linha": "16... f6 17. Re1 Nb4 18. Bd6 Rd8",
+   "resposta": "Bxb6",
+   "antes": -220,
+   "depois": -473,
+   "perda": 253,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b2rk1/1pB2ppp/2n1p3/1pNp4/3P4/P3P3/1PPR1PPP/2K4R b - - 0 16",
+   "explicacao": "Depois de b6, o bispo dele tomava o peão (Bxb6). Pergunte sempre: o que ele ameaça? O certo era f6.",
+   "aceitos": [
+    "b5b4",
+    "h7h5",
+    "f7f6"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Rb7",
+   "melhor": "Ra8",
+   "melhor_uci": "b8a8",
+   "linha": "18... Ra8 19. Re1 f6 20. e4 Rf7",
+   "resposta": "Nxb7",
+   "antes": -490,
+   "depois": -684,
+   "perda": 194,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "1rb2rk1/2B2ppp/2n1p3/1pNp4/3P4/P3P3/1PPR1PPP/2K4R b - - 2 18",
+   "explicacao": "Depois de Rb7, o cavalo dele tomava a torre (Nxb7). Pergunte sempre: o que ele ameaça? O certo era Ra8.",
+   "aceitos": [
+    "b8a8"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Bc6",
+   "melhor": "Nxc3+",
+   "melhor_uci": "a2c3",
+   "linha": "24... Nxc3+ 25. Kb2 Na4+ 26. Kb3 Ba6",
+   "resposta": "Rxa2",
+   "antes": -508,
+   "depois": -860,
+   "perda": 352,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r5k1/1b3ppp/4p3/3p4/1P1P4/2P1P1B1/n2R1PPP/1K5R b - - 0 24",
+   "explicacao": "Com Nxc3+, seu cavalo tomava o peão em c3. Você jogou Bc6 e deixou passar.",
+   "aceitos": [
+    "a2c3"
+   ]
+  }
+ ]
+}

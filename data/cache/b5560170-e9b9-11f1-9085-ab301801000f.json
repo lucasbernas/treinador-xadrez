@@ -1,0 +1,18 @@
+{
+ "id": "b5560170-e9b9-11f1-9085-ab301801000f",
+ "link": "https://www.chess.com/game/live/b5560170-e9b9-11f1-9085-ab301801000f",
+ "data": "2026-11-26",
+ "cor": "pretas",
+ "adversario": "Sadonuka",
+ "meu_rating": 603,
+ "rating_adv": 567,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Pirc Defense Maroczy Defense 3.dxe5",
+ "lances": 19,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 262.6,
+ "tempo_inicial": 600,
+ "erros": []
+}

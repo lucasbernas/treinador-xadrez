@@ -1,0 +1,115 @@
+{
+ "id": "45658d0f-fc37-11f1-82f6-5410fc01000f",
+ "link": "https://www.chess.com/game/live/45658d0f-fc37-11f1-82f6-5410fc01000f",
+ "data": "2026-12-20",
+ "cor": "brancas",
+ "adversario": "Salihyaman44",
+ "meu_rating": 497,
+ "rating_adv": 503,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening Boi Variation 3.Nc3",
+ "lances": 21,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 343.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "Bd2",
+   "melhor": "Bg5",
+   "melhor_uci": "c1g5",
+   "linha": "7. Bg5 Qg6 8. fxg4 h6 9. Bd2",
+   "resposta": "Be6",
+   "antes": 664,
+   "depois": 29,
+   "perda": 635,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rn2k1nr/pp3ppp/2pp1q2/2b1p3/2B1P1bP/2NP1P2/PPP3P1/R1BQK1NR w KQkq - 1 7",
+   "explicacao": "Bd2 piorou sua posição. Melhor era Bg5 (7. Bg5 Qg6 8. fxg4 h6 9. Bd2).",
+   "aceitos": [
+    "c1g5"
+   ]
+  },
+  {
+   "lance": 8,
+   "jogado": "Na4",
+   "melhor": "exd5",
+   "melhor_uci": "e4d5",
+   "linha": "8. exd5 Bc8 9. Qe2 Qe7 10. f4",
+   "resposta": "Bxg1",
+   "antes": 400,
+   "depois": -79,
+   "perda": 479,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rn2k1nr/pp3ppp/2p2q2/2bpp3/2B1P1bP/2NP1P2/PPPB2P1/R2QK1NR w KQkq - 0 8",
+   "explicacao": "Com exd5, seu peão tomava o peão em d5. Você jogou Na4 e deixou passar.",
+   "aceitos": [
+    "e4d5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Qe2",
+   "melhor": "Bg5",
+   "melhor_uci": "d2g5",
+   "linha": "10. Bg5 Qg6 11. dxc4 Nd7 12. Nxd7",
+   "resposta": "b6",
+   "antes": 362,
+   "depois": 184,
+   "perda": 178,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rn2k1nr/pp3ppp/2p1bq2/2N1p3/2p1P2P/3P1P2/PPPB2P1/R2QK1NR w KQkq - 1 10",
+   "explicacao": "Qe2 piorou sua posição. Melhor era Bg5 (10. Bg5 Qg6 11. dxc4 Nd7 12. Nxd7).",
+   "aceitos": [
+    "d2g5"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Nb7",
+   "melhor": "Nxe6",
+   "melhor_uci": "c5e6",
+   "linha": "11. Nxe6 Qxe6 12. dxc4 c5 13. O-O-O",
+   "resposta": "Qe7",
+   "antes": 217,
+   "depois": -345,
+   "perda": 562,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn2k1nr/p4ppp/1pp1bq2/2N1p3/2p1P2P/3P1P2/PPPBQ1P1/R3K1NR w KQkq - 0 11",
+   "explicacao": "Com Nxe6, seu cavalo tomava o bispo em e6. Você jogou Nb7 e deixou passar.",
+   "aceitos": [
+    "c5e6",
+    "d2g5"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Nd6+",
+   "melhor": "Qd8#",
+   "melhor_uci": "d3d8",
+   "linha": "14. Qd8#",
+   "resposta": "Kf8",
+   "antes": 1500,
+   "depois": 612,
+   "perda": 888,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "rnb1k1nr/pN3ppp/1pp1q3/4p1B1/4P2P/3Q1P2/PPP3P1/R3K1NR w KQkq - 1 14",
+   "explicacao": "Você tinha mate forçado começando com Qd8# (14. Qd8#). Jogou Nd6+.",
+   "aceitos": [
+    "d3d8"
+   ]
+  }
+ ]
+}

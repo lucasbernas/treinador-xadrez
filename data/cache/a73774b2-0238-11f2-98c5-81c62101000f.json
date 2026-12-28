@@ -1,0 +1,232 @@
+{
+ "id": "a73774b2-0238-11f2-98c5-81c62101000f",
+ "link": "https://www.chess.com/game/live/a73774b2-0238-11f2-98c5-81c62101000f",
+ "data": "2026-12-27",
+ "cor": "brancas",
+ "adversario": "Red_lord21",
+ "meu_rating": 454,
+ "rating_adv": 485,
+ "resultado": "derrota",
+ "termino": "Red_lord21 won by resignation",
+ "abertura": "Bishops Opening Berlin Defense 3.d3 d5 4.exd5 Nxd5 5.Nf3",
+ "lances": 33,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 172.5,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Nc3",
+   "melhor": "Nxe5",
+   "melhor_uci": "f3e5",
+   "linha": "6. Nxe5 Be6 7. Bxe6 fxe6 8. O-O",
+   "resposta": "Bd6",
+   "antes": 247,
+   "depois": 37,
+   "perda": 210,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/4p3/2B5/3P1N2/PPP2PPP/RNBQK2R w KQkq - 2 6",
+   "explicacao": "Com Nxe5, seu cavalo tomava o peão em e5. Você jogou Nc3 e deixou passar.",
+   "aceitos": [
+    "f3g5",
+    "f3e5"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "dxe4",
+   "melhor": "Ng5",
+   "melhor_uci": "f3g5",
+   "linha": "7. Ng5 Be6 8. Nxe6 fxe6 9. O-O",
+   "resposta": "Qxd1+",
+   "antes": 446,
+   "depois": 210,
+   "perda": 236,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/5n2/8/2B1p3/2NP1N2/PPP2PPP/R1BQK2R w KQkq - 0 7",
+   "explicacao": "Depois de dxe4, a dama dele tomava a dama (Qxd1+). Pergunte sempre: o que ele ameaça? O certo era Ng5.",
+   "aceitos": [
+    "f3g5"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Nc3",
+   "melhor": "Re1",
+   "melhor_uci": "f1e1",
+   "linha": "10. Re1 f5 11. Nc3 Be7 12. Bf4",
+   "resposta": "Nxc3",
+   "antes": 395,
+   "depois": 3,
+   "perda": 392,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1b1kb1r/ppp2ppp/2n5/8/2B1n3/5N2/PPP2PPP/R1BN1RK1 w kq - 0 10",
+   "explicacao": "Depois de Nc3, o cavalo dele tomava o cavalo (Nxc3). Pergunte sempre: o que ele ameaça? O certo era Re1.",
+   "aceitos": [
+    "f1e1"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Bf4",
+   "melhor": "g4",
+   "melhor_uci": "g2g4",
+   "linha": "14. g4 Bg6 15. Ba3 h5 16. f4",
+   "resposta": "h6",
+   "antes": 356,
+   "depois": 54,
+   "perda": 302,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r3kb1r/ppp1nppp/8/6Nb/2B5/2P5/P1P2PPP/R1B1R1K1 w kq - 5 14",
+   "explicacao": "Bf4 piorou sua posição. Melhor era g4 (14. g4 Bg6 15. Ba3 h5 16. f4).",
+   "aceitos": [
+    "a1b1",
+    "g2g4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Rab1",
+   "melhor": "Bxf7",
+   "melhor_uci": "c4f7",
+   "linha": "15. Bxf7 Bg6 16. Rad1 Rxd1 17. Rxd1",
+   "resposta": "Nd5",
+   "antes": 417,
+   "depois": 33,
+   "perda": 384,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1b1r/ppp1nppp/8/6Nb/2B2B2/2P5/P1P2PPP/R3R1K1 w - - 7 15",
+   "explicacao": "Com Bxf7, seu bispo tomava o peão em f7. Você jogou Rab1 e deixou passar.",
+   "aceitos": [
+    "c4f7"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "h3",
+   "melhor": "Bxf7",
+   "melhor_uci": "c4f7",
+   "linha": "16. Bxf7 Bg4 17. Bb3 Bc5 18. Nf7",
+   "resposta": "Rd7",
+   "antes": 360,
+   "depois": 8,
+   "perda": 352,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1b1r/ppp2ppp/2n5/6Nb/2B2B2/2P5/P1P2PPP/1R2R1K1 w - - 9 16",
+   "explicacao": "Com Bxf7, seu bispo tomava o peão em f7. Você jogou h3 e deixou passar.",
+   "aceitos": [
+    "c4f7"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Bb5",
+   "melhor": "Bxf7",
+   "melhor_uci": "c4f7",
+   "linha": "17. Bxf7 Bxf7 18. Nxf7 Bc5 19. Nxh8",
+   "resposta": "h6",
+   "antes": 614,
+   "depois": 0,
+   "perda": 614,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr1b1r/ppp2ppp/8/n5Nb/2B2B2/2P4P/P1P2PP1/1R2R1K1 w - - 1 17",
+   "explicacao": "Com Bxf7, seu bispo tomava o peão em f7. Você jogou Bb5 e deixou passar.",
+   "aceitos": [
+    "c4f7"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Re5",
+   "melhor": "Bd3",
+   "melhor_uci": "b5d3",
+   "linha": "18. Bd3 Ba3 19. Bxg6 fxg6 20. Nf7",
+   "resposta": "f6",
+   "antes": 115,
+   "depois": -505,
+   "perda": 620,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "2kr1b1r/ppp2ppp/6b1/nB4N1/5B2/2P4P/P1P2PP1/1R2R1K1 w - - 3 18",
+   "explicacao": "Re5 piorou sua posição. Melhor era Bd3 (18. Bd3 Ba3 19. Bxg6 fxg6 20. Nf7).",
+   "aceitos": [
+    "b5d3"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Rd5",
+   "melhor": "Nxf7",
+   "melhor_uci": "g5f7",
+   "linha": "20. Nxf7 Bxe5 21. Bxe5 Rd5 22. c4",
+   "resposta": "Bxf4",
+   "antes": 10,
+   "depois": -728,
+   "perda": 738,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2kr3r/ppp2ppp/3b4/nB2R1N1/5B2/2P4P/P1b2PP1/2R3K1 w - - 2 20",
+   "explicacao": "Com Nxf7, seu cavalo tomava o peão em f7. Você jogou Rd5 e deixou passar.",
+   "aceitos": [
+    "g5f7"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "Rb4",
+   "melhor": "Bxc4",
+   "melhor_uci": "e2c4",
+   "linha": "31. Bxc4 Rgf6 32. Kg2 Rb6 33. Rd2",
+   "resposta": "Nd2",
+   "antes": -629,
+   "depois": -786,
+   "perda": 157,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2k5/ppp3pp/3r2r1/8/2n5/2P4P/PR2BP1K/8 w - - 8 31",
+   "explicacao": "Com Bxc4, seu bispo tomava o cavalo em c4. Você jogou Rb4 e deixou passar.",
+   "aceitos": [
+    "e2c4"
+   ]
+  },
+  {
+   "lance": 32,
+   "jogado": "Re4",
+   "melhor": "Rh4",
+   "melhor_uci": "b4h4",
+   "linha": "32. Rh4 Rgf6 33. Kg3 Kd8 34. Ra4",
+   "resposta": "Nxe4",
+   "antes": -765,
+   "depois": -983,
+   "perda": 218,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2k5/ppp3pp/3r2r1/8/1R6/2P4P/P2nBP1K/8 w - - 10 32",
+   "explicacao": "Depois de Re4, o cavalo dele tomava a torre (Nxe4). Pergunte sempre: o que ele ameaça? O certo era Rh4.",
+   "aceitos": [
+    "b4h4",
+    "a2a4",
+    "e2g4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "id": "de6e16a8-fe88-11f1-838a-726d7001000f",
+ "link": "https://www.chess.com/game/live/de6e16a8-fe88-11f1-838a-726d7001000f",
+ "data": "2026-12-23",
+ "cor": "brancas",
+ "adversario": "sigmadigidal",
+ "meu_rating": 440,
+ "rating_adv": 418,
+ "resultado": "empate",
+ "termino": "Game drawn by timeout vs insufficient material",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...Bb4",
+ "lances": 55,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 0.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 11,
+   "jogado": "Bxe6",
+   "melhor": "Bd5",
+   "melhor_uci": "c4d5",
+   "linha": "11. Bd5 Bd7 12. f4 h6 13. fxe5",
+   "resposta": "fxe6",
+   "antes": 239,
+   "depois": 37,
+   "perda": 202,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/2p2ppp/p1npbn2/1p2p1B1/2B1P3/2NP1P2/PPP3PP/R2Q1R1K w - - 0 11",
+   "explicacao": "Depois de Bxe6, o peão dele tomava o bispo (fxe6). Pergunte sempre: o que ele ameaça? O certo era Bd5.",
+   "aceitos": [
+    "c4d5"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Rf5",
+   "melhor": "Nd5",
+   "melhor_uci": "c3d5",
+   "linha": "15. Nd5 Kh8 16. Bh4 Ne6 17. Nxf6",
+   "resposta": "Nxf5",
+   "antes": 211,
+   "depois": -441,
+   "perda": 652,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/2p3pp/p2p1n2/1p2p1B1/3nP3/2NP4/PPP3PP/R2Q1R1K w - - 2 15",
+   "explicacao": "Depois de Rf5, o cavalo dele tomava a torre (Nxf5). Pergunte sempre: o que ele ameaça? O certo era Nd5.",
+   "aceitos": [
+    "c3d5"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Ne4",
+   "melhor": "Nd5",
+   "melhor_uci": "c3d5",
+   "linha": "17. Nd5 Qd7 18. Nxf6+ gxf6 19. Bh6",
+   "resposta": "Nxe4",
+   "antes": -260,
+   "depois": -715,
+   "perda": 455,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/2p3pp/p2p1n2/4pPB1/1p6/2NP4/PPP3PP/R2Q3K w - - 0 17",
+   "explicacao": "Depois de Ne4, o cavalo dele tomava o cavalo (Nxe4). Pergunte sempre: o que ele ameaça? O certo era Nd5.",
+   "aceitos": [
+    "c3d5"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "Ng3",
+   "melhor": "Nxf6+",
+   "melhor_uci": "e4f6",
+   "linha": "18. Nxf6+ gxf6 19. Bh6 Rf7 20. Qf3",
+   "resposta": "d5",
+   "antes": -228,
+   "depois": -421,
+   "perda": 193,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/2pq2pp/p2p1n2/4pPB1/1p2N3/3P4/PPP3PP/R2Q3K w - - 2 18",
+   "explicacao": "Com Nxf6+, seu cavalo tomava o cavalo em f6. Você jogou Ng3 e deixou passar.",
+   "aceitos": [
+    "e4f6",
+    "g5f6"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Qf3",
+   "melhor": "Qe4",
+   "melhor_uci": "g4e4",
+   "linha": "24. Qe4 d5 25. Qg6+ Kf8 26. Rf1",
+   "resposta": "Raf8",
+   "antes": 388,
+   "depois": 0,
+   "perda": 388,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r5k1/2p2r2/p2p1P1p/4p1pN/1p4Q1/1P1P4/P1q3PP/R6K w - - 0 24",
+   "explicacao": "Qf3 piorou sua posição. Melhor era Qe4 (24. Qe4 d5 25. Qg6+ Kf8 26. Rf1).",
+   "aceitos": [
+    "g4e4"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Rf1",
+   "melhor": "Qf5",
+   "melhor_uci": "f3f5",
+   "linha": "25. Qf5 Kh8 26. Qg6 Qf2 27. Qxh6+",
+   "resposta": "Kh8",
+   "antes": 0,
+   "depois": -164,
+   "perda": 164,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "5rk1/2p2r2/p2p1P1p/4p1pN/1p6/1P1P1Q2/P1q3PP/R6K w - - 2 25",
+   "explicacao": "Rf1 piorou sua posição. Melhor era Qf5 (25. Qf5 Kh8 26. Qg6 Qf2 27. Qxh6+).",
+   "aceitos": [
+    "f3f5",
+    "a1f1",
+    "h2h3"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "Qd5",
+   "melhor": "Qf5",
+   "melhor_uci": "f3f5",
+   "linha": "26. Qf5 Rd8 27. Qg6+ Kf8 28. Ng7",
+   "resposta": "Qe2",
+   "antes": 287,
+   "depois": -486,
+   "perda": 773,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "5rk1/2p2r2/p2p1P1p/4p1pN/1p6/1P1P1Q2/q5PP/5R1K w - - 0 26",
+   "explicacao": "Qd5 piorou sua posição. Melhor era Qf5 (26. Qf5 Rd8 27. Qg6+ Kf8 28. Ng7).",
+   "aceitos": [
+    "f3f5"
+   ]
+  },
+  {
+   "lance": 27,
+   "jogado": "Rg1",
+   "melhor": "Ng3",
+   "melhor_uci": "h5g3",
+   "linha": "27. Ng3 Qg4 28. Nf5 Kh8 29. h3",
+   "resposta": "Qxh5",
+   "antes": -440,
+   "depois": -886,
+   "perda": 446,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "5rk1/2p2r2/p2p1P1p/3Qp1pN/1p6/1P1P4/4q1PP/5R1K w - - 2 27",
+   "explicacao": "Depois de Rg1, a dama dele tomava o cavalo (Qxh5). Pergunte sempre: o que ele ameaça? O certo era Ng3.",
+   "aceitos": [
+    "h5g3"
+   ]
+  },
+  {
+   "lance": 48,
+   "jogado": "Qc5+",
+   "melhor": "d5+",
+   "melhor_uci": "d4d5",
+   "linha": "48. d5+ Kb6 49. d6 Kc6 50. Qe7",
+   "resposta": "Kb7",
+   "antes": 1258,
+   "depois": 928,
+   "perda": 330,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/8/2k5/p3Q3/1p1P4/1P6/7P/6K1 w - - 2 48",
+   "explicacao": "Com d5+, seu peão dava xeque em d5. Você jogou Qc5+ e deixou passar.",
+   "aceitos": [
+    "d4d5"
+   ]
+  },
+  {
+   "lance": 50,
+   "jogado": "Qxb4",
+   "melhor": "Qc6+",
+   "melhor_uci": "c5c6",
+   "linha": "50. Qc6+ Ke7 51. d6+ Kf7 52. d7",
+   "resposta": "axb3",
+   "antes": 1328,
+   "depois": 1106,
+   "perda": 222,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/3k4/8/2QP4/pp6/1P6/7P/6K1 w - - 0 50",
+   "explicacao": "Com Qc6+, sua dama dava xeque em c6. Você jogou Qxb4 e deixou passar.",
+   "aceitos": [
+    "c5a7",
+    "c5c6"
+   ]
+  },
+  {
+   "lance": 51,
+   "jogado": "Qa4+",
+   "melhor": "Qxa3",
+   "melhor_uci": "b4a3",
+   "linha": "51. Qxa3 Kd8 52. Qf8+ Kd7 53. d6",
+   "resposta": "Kd6",
+   "antes": 1386,
+   "depois": 834,
+   "perda": 552,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "8/3k4/8/3P4/1Q6/pP6/7P/6K1 w - - 0 51",
+   "explicacao": "Com Qxa3, sua dama tomava o peão em a3. Você jogou Qa4+ e deixou passar.",
+   "aceitos": [
+    "b4a3",
+    "b4a5"
+   ]
+  }
+ ]
+}

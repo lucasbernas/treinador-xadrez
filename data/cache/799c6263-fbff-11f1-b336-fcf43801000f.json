@@ -1,0 +1,193 @@
+{
+ "id": "799c6263-fbff-11f1-b336-fcf43801000f",
+ "link": "https://www.chess.com/game/live/799c6263-fbff-11f1-b336-fcf43801000f",
+ "data": "2026-12-19",
+ "cor": "brancas",
+ "adversario": "gennaroofficioso",
+ "meu_rating": 482,
+ "rating_adv": 483,
+ "resultado": "derrota",
+ "termino": "gennaroofficioso won by resignation",
+ "abertura": "Bishops Opening Berlin Spielmann Attack",
+ "lances": 26,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 275.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 11,
+   "jogado": "Qd2",
+   "melhor": "g4",
+   "melhor_uci": "g2g4",
+   "linha": "11. g4 Bg6 12. Qe2 Nc6 13. Nd5",
+   "resposta": "Bxf3",
+   "antes": 39,
+   "depois": -277,
+   "perda": 316,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/ppp2pp1/5q1p/2b1p2b/2B1P3/2NP1N1P/PPP3P1/R2QK2R w KQ - 0 11",
+   "explicacao": "Depois de Qd2, o bispo dele tomava o cavalo (Bxf3). Pergunte sempre: o que ele ameaça? O certo era g4.",
+   "aceitos": [
+    "g2g4",
+    "h1f1",
+    "a2a4"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Rf1",
+   "melhor": "Na4",
+   "melhor_uci": "c3a4",
+   "linha": "12. Na4 Bb4 13. Qxb4 Bxg2 14. Rg1",
+   "resposta": "Qh4+",
+   "antes": -385,
+   "depois": -773,
+   "perda": 388,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/ppp2pp1/5q1p/2b1p3/2B1P3/2NP1b1P/PPPQ2P1/R3K2R w KQ - 0 12",
+   "explicacao": "Depois de Rf1, a dama dele dava xeque em h4 (Qh4+). Pergunte sempre: o que ele ameaça? O certo era Na4.",
+   "aceitos": [
+    "g2f3",
+    "c3a4"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Kf1",
+   "melhor": "Qxf2",
+   "melhor_uci": "d2f2",
+   "linha": "14. Qxf2 Qxf2+ 15. Kxf2 Bh5 16. g4",
+   "resposta": "Bxg2+",
+   "antes": -682,
+   "depois": -987,
+   "perda": 305,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/ppp2pp1/7p/4p3/2B1P2q/2NP1b1P/PPPQ1bP1/R3K3 w Q - 0 14",
+   "explicacao": "Com Qxf2, sua dama tomava o bispo em f2. Você jogou Kf1 e deixou passar.",
+   "aceitos": [
+    "d2f2"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Nd5",
+   "melhor": "Qxf2",
+   "melhor_uci": "d2f2",
+   "linha": "15. Qxf2 Qxf2+ 16. Kxf2 Nd7 17. Nd5",
+   "resposta": "Bg3",
+   "antes": -745,
+   "depois": -921,
+   "perda": 176,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn3rk1/ppp2pp1/7p/4p2b/2B1P2q/2NP3P/PPPQ1bP1/R4K2 w - - 2 15",
+   "explicacao": "Com Qxf2, sua dama tomava o bispo em f2. Você jogou Nd5 e deixou passar.",
+   "aceitos": [
+    "d2f2"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "d4",
+   "melhor": "Qxf2",
+   "melhor_uci": "d2f2",
+   "linha": "17. Qxf2 Qxf2+ 18. Kxf2 Rac8 19. g4",
+   "resposta": "Bxd4",
+   "antes": -802,
+   "depois": -1020,
+   "perda": 218,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/ppNn1pp1/2p4p/4p2b/2B1P2q/3P3P/PPPQ1bP1/R4K2 w - - 2 17",
+   "explicacao": "Com Qxf2, sua dama tomava o bispo em f2. Você jogou d4 e deixou passar.",
+   "aceitos": [
+    "d2f2"
+   ]
+  },
+  {
+   "lance": 18,
+   "jogado": "c3",
+   "melhor": "Qxf2",
+   "melhor_uci": "d2f2",
+   "linha": "18. Qxf2 Qxf2+ 19. Kxf2 Rac8 20. Kg1",
+   "resposta": "Be3",
+   "antes": -858,
+   "depois": -1365,
+   "perda": 507,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/ppNn1pp1/2p4p/7b/2BpP2q/7P/PPPQ1bP1/R4K2 w - - 0 18",
+   "explicacao": "Com Qxf2, sua dama tomava o bispo em f2. Você jogou c3 e deixou passar.",
+   "aceitos": [
+    "d2f2"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Rc1",
+   "melhor": "Qxf2",
+   "melhor_uci": "d2f2",
+   "linha": "19. Qxf2 Qxf2+ 20. Kxf2 Rad8 21. cxd4",
+   "resposta": "Be3",
+   "antes": -803,
+   "depois": -1336,
+   "perda": 533,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/ppNn1pp1/7p/2p4b/2BpP2q/2P4P/PP1Q1bP1/R4K2 w - - 0 19",
+   "explicacao": "Com Qxf2, sua dama tomava o bispo em f2. Você jogou Rc1 e deixou passar.",
+   "aceitos": [
+    "d2f2"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Be2",
+   "melhor": "Qxf2",
+   "melhor_uci": "d2f2",
+   "linha": "21. Qxf2 Qg5 22. Qf4 Qxf4+ 23. Nxf4",
+   "resposta": "Bxe2+",
+   "antes": -867,
+   "depois": -1115,
+   "perda": 248,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r2rk1/pp3pp1/7p/2pNn2b/2BpP2q/2P4P/PP1Q1bP1/2R2K2 w - - 4 21",
+   "explicacao": "Com Qxf2, sua dama tomava o bispo em f2. Você jogou Be2 e deixou passar.",
+   "aceitos": [
+    "d2f2"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Nf4",
+   "melhor": "Bxh5",
+   "melhor_uci": "e2h5",
+   "linha": "22. Bxh5 Qxh5 23. Kxf2 d3 24. Rf1",
+   "resposta": "Be3",
+   "antes": -900,
+   "depois": -1498,
+   "perda": 598,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r1r1k1/pp3pp1/7p/2pNn2b/3pP2q/2P4P/PP1QBbP1/2R2K2 w - - 6 22",
+   "explicacao": "Com Bxh5, seu bispo tomava o bispo em h5. Você jogou Nf4 e deixou passar.",
+   "aceitos": [
+    "e2h5"
+   ]
+  }
+ ]
+}

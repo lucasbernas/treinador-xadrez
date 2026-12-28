@@ -1,0 +1,18 @@
+{
+ "id": "e834880d-ffe0-11f1-a90b-2e30f601000f",
+ "link": "https://www.chess.com/game/live/e834880d-ffe0-11f1-a90b-2e30f601000f",
+ "data": "2026-12-24",
+ "cor": "brancas",
+ "adversario": "Kr4cha7",
+ "meu_rating": 488,
+ "rating_adv": 527,
+ "resultado": "derrota",
+ "termino": "Kr4cha7 won - game abandoned",
+ "abertura": "Bishops Opening Berlin Vienna Hybrid Variation 4...d6",
+ "lances": 5,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 592.6,
+ "tempo_inicial": 600,
+ "erros": []
+}

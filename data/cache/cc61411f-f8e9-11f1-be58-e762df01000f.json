@@ -1,0 +1,116 @@
+{
+ "id": "cc61411f-f8e9-11f1-be58-e762df01000f",
+ "link": "https://www.chess.com/game/live/cc61411f-f8e9-11f1-be58-e762df01000f",
+ "data": "2026-12-16",
+ "cor": "brancas",
+ "adversario": "wttyb",
+ "meu_rating": 488,
+ "rating_adv": 463,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Bishops Opening",
+ "lances": 47,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 15.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 13,
+   "jogado": "Nc3+",
+   "melhor": "Nxc7+",
+   "melhor_uci": "d5c7",
+   "linha": "13. Nxc7+ Kh8 14. Bd2 Nd4 15. Nxd4",
+   "resposta": "Kh8",
+   "antes": 819,
+   "depois": 640,
+   "perda": 179,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b2rk1/ppp3pp/2np1p2/3Np1B1/2B1P1n1/3P1N2/PPP3PP/R3R1K1 w - - 0 13",
+   "explicacao": "Com Nxc7+, seu cavalo tomava o peão em c7. Você jogou Nc3+ e deixou passar.",
+   "aceitos": [
+    "d5c7",
+    "g5d2",
+    "g5c1"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Nd5",
+   "melhor": "Kh2",
+   "melhor_uci": "g1h2",
+   "linha": "23. Kh2 Rf8 24. Be3 Nf3+ 25. gxf3",
+   "resposta": "Bxh3",
+   "antes": 770,
+   "depois": 593,
+   "perda": 177,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "6rk/ppp4p/3pb2R/4p3/3nP2p/2NP3P/PPPB2P1/2R3K1 w - - 1 23",
+   "explicacao": "Depois de Nd5, o bispo dele tomava o peão (Bxh3). Pergunte sempre: o que ele ameaça? O certo era Kh2.",
+   "aceitos": [
+    "g1h2"
+   ]
+  },
+  {
+   "lance": 29,
+   "jogado": "Nxg8",
+   "melhor": "Re7",
+   "melhor_uci": "e6e7",
+   "linha": "29. Re7 Nh1+ 30. Rxh1 Rg7 31. Re8+",
+   "resposta": "Kxg8",
+   "antes": 1500,
+   "depois": 892,
+   "perda": 608,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "6rk/ppp4p/3pRN2/4p3/4P2p/3P2nP/PPPB1KP1/2R5 w - - 7 29",
+   "explicacao": "Você tinha mate forçado começando com Re7 (29. Re7 Nh1+ 30. Rxh1 Rg7 31. Re8+). Jogou Nxg8.",
+   "aceitos": [
+    "e6e7"
+   ]
+  },
+  {
+   "lance": 30,
+   "jogado": "d4",
+   "melhor": "Rh6",
+   "melhor_uci": "e6h6",
+   "linha": "30. Rh6 Kg7 31. Re1 b5 32. Rxh4",
+   "resposta": "Nxe4+",
+   "antes": 946,
+   "depois": 780,
+   "perda": 166,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "6k1/ppp4p/3pR3/4p3/4P2p/3P2nP/PPPB1KP1/2R5 w - - 0 30",
+   "explicacao": "Depois de d4, o cavalo dele tomava o peão (Nxe4+). Pergunte sempre: o que ele ameaça? O certo era Rh6.",
+   "aceitos": [
+    "e6h6"
+   ]
+  },
+  {
+   "lance": 41,
+   "jogado": "Bc3",
+   "melhor": "Rg5+",
+   "melhor_uci": "e5g5",
+   "linha": "41. Rg5+ Kh6 42. Rf6#",
+   "resposta": "Nxf3+",
+   "antes": 1500,
+   "depois": 837,
+   "perda": 663,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "8/pp5p/2p3k1/4R3/3nP2p/5R1P/PPPB2P1/6K1 w - - 14 41",
+   "explicacao": "Você tinha mate forçado começando com Rg5+ (41. Rg5+ Kh6 42. Rf6#). Jogou Bc3.",
+   "aceitos": [
+    "e5g5"
+   ]
+  }
+ ]
+}

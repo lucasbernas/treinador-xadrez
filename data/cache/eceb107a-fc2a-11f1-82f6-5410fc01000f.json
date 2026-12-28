@@ -1,0 +1,18 @@
+{
+ "id": "eceb107a-fc2a-11f1-82f6-5410fc01000f",
+ "link": "https://www.chess.com/game/live/eceb107a-fc2a-11f1-82f6-5410fc01000f",
+ "data": "2026-12-20",
+ "cor": "brancas",
+ "adversario": "wichoneisking",
+ "meu_rating": 513,
+ "rating_adv": 484,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Scandinavian Defense",
+ "lances": 10,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 483.6,
+ "tempo_inicial": 600,
+ "erros": []
+}
