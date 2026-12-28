@@ -40,6 +40,7 @@ button.on,button.primary{background:var(--tx);color:var(--bg);border-color:var(-
 .res{font-size:12px;padding:2px 8px;border-radius:6px}.res.vitoria{background:var(--okbg);color:var(--ok)}.res.derrota{background:var(--badbg);color:var(--bad)}.res.empate{background:var(--ln)}
 a{color:var(--acc)}h2{font-size:16px;font-weight:500;margin:0 0 8px}canvas{max-width:100%}
 .fly{position:absolute;display:flex;align-items:center;justify-content:center;font-size:min(10.5vw,52px);line-height:1;z-index:3;pointer-events:none;will-change:transform}
+input{font:inherit;min-width:0;color:var(--tx);background:var(--bg);border:.5px solid var(--ln);border-radius:8px;padding:8px 10px}
 .hidden{display:none}
 </style>
 </head>
@@ -70,7 +71,16 @@ a{color:var(--acc)}h2{font-size:16px;font-weight:500;margin:0 0 8px}canvas{max-w
       </div>
     </div>
     <div class="card">
-      <p class="muted" style="margin:0 0 8px">Seu progresso fica salvo neste aparelho. Para levar a outro aparelho, exporte aqui e importe lá.</p>
+      <h2>Progresso em todos os aparelhos</h2>
+      <div id="sy-off">
+        <p class="muted" style="margin:0 0 8px">Conecte ao GitHub para salvar e sincronizar sozinho. <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Treinador%20de%20xadrez" target="_blank" rel="noopener">Crie uma chave</a> só com a permissão "gist" e cole aqui, em cada aparelho.</p>
+        <form id="sy-form" class="row"><input type="password" id="sy-token" class="grow" placeholder="Chave do GitHub" aria-label="Chave do GitHub" autocomplete="off"><button class="primary">Conectar</button></form>
+      </div>
+      <div id="sy-on" class="row hidden"><button id="sy-agora" class="grow">Sincronizar agora</button><button id="sy-sair" class="grow">Desconectar</button></div>
+      <p class="muted" id="sy-status" role="status" style="margin:8px 0 0"></p>
+    </div>
+    <div class="card">
+      <p class="muted" style="margin:0 0 8px">Cópia de segurança em arquivo:</p>
       <div class="row"><button id="b-exp" class="grow">Exportar progresso</button><button id="b-imp" class="grow">Importar</button></div>
       <input type="file" id="f-imp" accept=".json" class="hidden">
     </div>
@@ -88,6 +98,7 @@ a{color:var(--acc)}h2{font-size:16px;font-weight:500;margin:0 0 8px}canvas{max-w
 </main>
 <script src="vendor/chess.js"></script>
 <script src="vendor/chart.umd.js"></script>
+<script src="sync.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

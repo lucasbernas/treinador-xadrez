@@ -33,6 +33,7 @@ async function init(){
   $('b-prox').onclick = proximo; $('b-ver').onclick = verSolucao;
   $('b-dica').onclick = () => fb('', DICAS[atual?.categoria] || '');
   $('b-exp').onclick = exportar; $('b-imp').onclick = () => $('f-imp').click(); $('f-imp').onchange = importar;
+  iniciarSync();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 
@@ -217,8 +218,16 @@ function registrar(acertou){
   if (acertou){ p.caixa = Math.min(p.caixa + 1, INTERVALOS.length - 1); p.acertos++; }
   else { p.caixa = 1; p.erros++; }
   p.prox = somaDias(INTERVALOS[p.caixa]);
-  prog[atual.id] = p; salvarProg();
+  p.t = Date.now();
+  prog[atual.id] = p; salvarProg(); agendarSync();
   $('pz-fila').textContent = `${Math.max(fila().length, 0)} para hoje`;
+}
+
+// Chegou progresso de outro aparelho: atualiza a fila sem atrapalhar um problema em andamento.
+function progressoRecebido(){
+  const f = fila(), parado = !atual || (!resolvido && !tentativas && !sel);
+  if (parado && !tocando && f[0] !== atual) proximo();
+  else if (atual) $('pz-fila').textContent = `${f.length} para hoje`;
 }
 
 function fb(tipo, txt, cont){
@@ -235,7 +244,7 @@ function exportar(){
 }
 function importar(ev){
   const f = ev.target.files[0]; if (!f) return;
-  f.text().then(t => { try { const novo = JSON.parse(t); Object.assign(prog, novo); salvarProg(); proximo(); alert('Progresso importado.'); } catch(e){ alert('Arquivo inválido.'); } });
+  f.text().then(t => { try { const novo = JSON.parse(t); mesclar(prog, novo); salvarProg(); agendarSync(); proximo(); alert('Progresso importado.'); } catch(e){ alert('Arquivo inválido.'); } });
 }
 
 /* ---------- Evolução ---------- */
