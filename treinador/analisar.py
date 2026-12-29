@@ -172,10 +172,12 @@ def analisar_todas(partidas, usuario=config.USUARIO, forcar=False):
 
     def guardar(r, jogo):
         # Vêm do PGN, então valem também para análises antigas em cache.
-        b, r["inicio"] = jogo.board(), []
-        for mv in list(jogo.mainline_moves())[:20]:
-            r["inicio"].append(b.san(mv))
+        b = jogo.board()
+        todos = []
+        for mv in jogo.mainline_moves():
+            todos.append(b.san(mv))
             b.push(mv)
+        r["inicio"], r["todos"] = todos[:20], todos  # "todos" só é usado em desvios.py, não vai para o app
         r["hora"] = jogo.headers.get("UTCTime", "")
         resultados.append(r)
 

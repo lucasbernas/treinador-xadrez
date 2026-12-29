@@ -30,6 +30,7 @@ async function init(){
   [D.resumo, D.problemas, D.partidas] = await Promise.all([ld('resumo'), ld('problemas'), ld('partidas')]);
   D.problemas = recentesPrimeiro(D.problemas);
   D.audio = await ld('audio').catch(() => []);  // sem áudio, o resto do app funciona igual
+  montarEspeciais(await ld('linhas').catch(() => []));
   $('sub').textContent = `${D.resumo.usuario} · ${D.resumo.total_partidas} partidas · ${D.resumo.atualizado.replace(/^\d+-(\d+)-(\d+)/, '$2/$1')}`;
   montarFiltros(); proximo(); montarEvolucao(); montarPartidas();
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => aba(b.dataset.tab));

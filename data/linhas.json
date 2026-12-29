@@ -1,0 +1,772 @@
+{
+ "w rnbqk2r/pppp1ppp/5n2/4p3/1bB1P3/3P4/PPP2PPP/RNBQK1NR w KQkq": {
+  "id": "eb2ced38",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nf6",
+   "d3",
+   "Bb4+",
+   "Nc3",
+   "Bxc3+",
+   "bxc3",
+   "O-O",
+   "Ne2",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "O-O"
+  ],
+  "novo": 5,
+  "troca": {
+   "i": 10,
+   "jogado": "d4",
+   "perda": 180,
+   "castigo": [
+    "Nxe4",
+    "Ne2",
+    "d5",
+    "Bd3",
+    "Nc6",
+    "dxe5",
+    "Bg4",
+    "Bxe4"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-09",
+   "link": "https://www.chess.com/game/live/5046d099-f374-11f1-9e43-40d72e01000f"
+  }
+ },
+ "w r1bqk2r/pppp1ppp/2n2n2/4p3/2B1P3/2bP4/PPP1NPPP/R1BQK2R w KQkq": {
+  "id": "edfbd510",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nf6",
+   "d3",
+   "Nc6",
+   "Nc3",
+   "Bb4",
+   "Ne2",
+   "Bxc3+",
+   "Nxc3",
+   "Qe7",
+   "Bg5",
+   "b6",
+   "Nd5",
+   "Qd6",
+   "Bxf6"
+  ],
+  "novo": 9,
+  "troca": {
+   "i": 12,
+   "jogado": "O-O",
+   "perda": 121,
+   "castigo": [
+    "Nd4",
+    "f4",
+    "d6",
+    "f5",
+    "h6",
+    "a4",
+    "c6",
+    "Ba2"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-10",
+   "link": "https://www.chess.com/game/live/5090df29-f4b7-11f1-a5d8-29eaa301000f"
+  }
+ },
+ "b rnbqkb1r/ppp1pppp/5n2/3p4/3P4/2N2P2/PPP1P1PP/R1BQKBNR b KQkq": {
+  "id": "e3665f7d",
+  "cor": "b",
+  "lances": [
+   "d4",
+   "d5",
+   "Nc3",
+   "Nf6",
+   "f3",
+   "c6",
+   "e4",
+   "dxe4",
+   "fxe4",
+   "e5",
+   "dxe5",
+   "Qxd1+",
+   "Nxd1",
+   "Nxe4"
+  ],
+  "novo": 4,
+  "troca": {
+   "i": 9,
+   "jogado": "e6",
+   "perda": 179,
+   "castigo": [
+    "Nf3",
+    "Be7",
+    "e5",
+    "Nfd7",
+    "Bf4",
+    "O-O",
+    "a4",
+    "c5"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-14",
+   "link": "https://www.chess.com/game/live/819c476f-f76b-11f1-9364-5ce97b01000f"
+  }
+ },
+ "w rnbqk2r/pppp1ppp/8/2b1p3/2B1P1n1/2NP4/PPP2PPP/R1BQK1NR w KQkq": {
+  "id": "77120335",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nf6",
+   "d3",
+   "Bc5",
+   "Nc3",
+   "Ng4",
+   "Qxg4",
+   "d6",
+   "Qxg7",
+   "Rf8",
+   "Bg5",
+   "f6",
+   "Bh6"
+  ],
+  "novo": 7,
+  "troca": {
+   "i": 10,
+   "jogado": "Qf3",
+   "perda": 224,
+   "castigo": [
+    "O-O",
+    "Qh5",
+    "Nc6",
+    "Nf3",
+    "Qe8",
+    "Nd5",
+    "Nb4",
+    "O-O"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-14",
+   "link": "https://www.chess.com/game/live/8a7fcb80-f7dd-11f1-aee6-2ec87901000f"
+  }
+ },
+ "b rnbqkbnr/pppppppp/8/8/8/6P1/PPPPPP1P/RNBQKBNR b KQkq": {
+  "id": "702958c6",
+  "cor": "b",
+  "lances": [
+   "g3",
+   "e5",
+   "Nf3",
+   "e4",
+   "Nh4",
+   "d5",
+   "d3",
+   "exd3"
+  ],
+  "novo": 0,
+  "troca": {
+   "i": 3,
+   "jogado": "Nf6",
+   "perda": 154,
+   "castigo": [
+    "Nxe5",
+    "d6",
+    "Nf3",
+    "d5",
+    "Bg2",
+    "Be7",
+    "O-O",
+    "O-O"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-14",
+   "link": "https://www.chess.com/game/live/351ee4d8-f7e3-11f1-aa5f-fabf3d01000f"
+  }
+ },
+ "w r1bqkbnr/ppp2ppp/2np4/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq": {
+  "id": "2f585bde",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nc6",
+   "Nc3",
+   "d6",
+   "d3",
+   "Be6",
+   "Bd2",
+   "Bxc4",
+   "dxc4",
+   "Qd7",
+   "Nge2",
+   "g6",
+   "Be3"
+  ],
+  "novo": 5,
+  "troca": {
+   "i": 10,
+   "jogado": "f4",
+   "perda": 674,
+   "castigo": [
+    "Be6",
+    "f5",
+    "Bd7",
+    "Nf3",
+    "Nf6",
+    "O-O",
+    "a5",
+    "Qe1"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-15",
+   "link": "https://www.chess.com/game/live/de360a67-f8d2-11f1-ad0e-e5641e01000f"
+  }
+ },
+ "b rnbqkb1r/pppp1ppp/5n2/4p3/2B1P1P1/8/PPPP1P1P/RNBQK1NR b KQkq": {
+  "id": "5d6bc028",
+  "cor": "b",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nf6",
+   "g4",
+   "d5",
+   "exd5",
+   "Bxg4",
+   "f3",
+   "Bh5"
+  ],
+  "novo": 4,
+  "troca": {
+   "i": 5,
+   "jogado": "Qe7",
+   "perda": 202,
+   "castigo": [
+    "Nc3",
+    "c6",
+    "Qf3",
+    "d5",
+    "exd5",
+    "Bxg4",
+    "Qg3",
+    "Bh5"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-15",
+   "link": "https://www.chess.com/game/live/57c79a60-f8d4-11f1-9580-d1519201000f"
+  }
+ },
+ "w r1bqkb1r/pppp1ppp/5n2/4p3/2BnP3/2NP4/PPP2PPP/R1BQK1NR w KQkq": {
+  "id": "67fd52ee",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nf6",
+   "d3",
+   "Nc6",
+   "Nc3",
+   "Nd4",
+   "Be3",
+   "d6",
+   "Nf3",
+   "Bg4",
+   "Bxd4",
+   "exd4",
+   "Nb1",
+   "c6",
+   "c3"
+  ],
+  "novo": 7,
+  "troca": {
+   "i": 12,
+   "jogado": "Qd2",
+   "perda": 566,
+   "castigo": [
+    "Bxf3",
+    "O-O",
+    "Be7",
+    "Kh1",
+    "Bg4",
+    "f4",
+    "Be6",
+    "Nd5"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-19",
+   "link": "https://www.chess.com/game/live/a753e84c-fbf1-11f1-9122-60008701000f"
+  }
+ },
+ "w rnbqkb1r/ppp2ppp/3p1n2/4p3/2B1P3/3P4/PPP2PPP/RNBQK1NR w KQkq": {
+  "id": "c8ba4210",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nf6",
+   "d3",
+   "d6",
+   "Nc3",
+   "Nc6",
+   "f4",
+   "Be7",
+   "Nf3",
+   "Bg4",
+   "O-O"
+  ],
+  "novo": 5,
+  "troca": {
+   "i": 8,
+   "jogado": "Qf3",
+   "perda": 84,
+   "castigo": [
+    "Nd4",
+    "Qd1",
+    "c6",
+    "Nce2",
+    "d5",
+    "Nxd4",
+    "dxc4",
+    "Nde2"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-20",
+   "link": "https://www.chess.com/game/live/ceda1ffd-fc0a-11f1-bded-97172e01000f"
+  }
+ },
+ "b rnbqkb1r/ppp2ppp/3p1n2/8/2N1P3/8/PPPP1PPP/RNBQKB1R b KQkq": {
+  "id": "151aea2b",
+  "cor": "b",
+  "lances": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nf6",
+   "Nxe5",
+   "d6",
+   "Nc4",
+   "Nxe4",
+   "Bd3",
+   "d5",
+   "Bxe4",
+   "dxe4",
+   "Qe2",
+   "Be7"
+  ],
+  "novo": 6,
+  "troca": {
+   "i": 9,
+   "jogado": "Qe7",
+   "perda": 101,
+   "castigo": [
+    "Ne3",
+    "Nf6",
+    "O-O",
+    "Be6",
+    "c4",
+    "g6",
+    "f4",
+    "Nc6"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-20",
+   "link": "https://www.chess.com/game/live/b54c92aa-fc0b-11f1-bded-97172e01000f"
+  }
+ },
+ "w rnb1k1nr/pppp1ppp/5q2/2b1p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq": {
+  "id": "8ed339bd",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Bc5",
+   "Nc3",
+   "Qf6",
+   "Nf3",
+   "Ne7",
+   "O-O",
+   "d6",
+   "d4"
+  ],
+  "novo": 5,
+  "troca": {
+   "i": 6,
+   "jogado": "f3",
+   "perda": 128,
+   "castigo": [
+    "Ne7",
+    "Nge2",
+    "c6",
+    "h4",
+    "Ng6",
+    "Kf1",
+    "b5",
+    "Bb3"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-20",
+   "link": "https://www.chess.com/game/live/45658d0f-fc37-11f1-82f6-5410fc01000f"
+  }
+ },
+ "w r1bqkbnr/pppp1pp1/2n5/4p2p/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq": {
+  "id": "abea8834",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nc6",
+   "Nc3",
+   "h5",
+   "d3",
+   "d6",
+   "Nf3",
+   "Nb4",
+   "a3",
+   "Nc6",
+   "Ng5",
+   "Nh6",
+   "Qxh5",
+   "Bg4",
+   "Bxf7+"
+  ],
+  "novo": 5,
+  "troca": {
+   "i": 12,
+   "jogado": "Nd5",
+   "perda": 136,
+   "castigo": [
+    "Nce7",
+    "d4",
+    "Nxd5",
+    "exd5",
+    "exd4",
+    "Qxd4",
+    "Nf6",
+    "Bd2"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-24",
+   "link": "https://www.chess.com/game/live/809c558a-ffa2-11f1-a6ce-354c9f01000f"
+  }
+ },
+ "b rnbqkb1r/ppp2ppp/3p1n2/4N3/4P3/2N5/PPPP1PPP/R1BQKB1R b KQkq": {
+  "id": "49d9d340",
+  "cor": "b",
+  "lances": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nf6",
+   "Nxe5",
+   "d6",
+   "Nc3",
+   "dxe5",
+   "Qh5",
+   "Nxh5",
+   "d3",
+   "Qd7",
+   "Bd2",
+   "Nf6"
+  ],
+  "novo": 6,
+  "troca": {
+   "i": 9,
+   "jogado": "Bd6",
+   "perda": 373,
+   "castigo": [
+    "Qd1",
+    "O-O",
+    "Be2",
+    "Nc6",
+    "O-O",
+    "h6",
+    "d3",
+    "Nd4"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-24",
+   "link": "https://www.chess.com/game/live/4251a151-ffb7-11f1-ab81-c3d7e201000f"
+  }
+ },
+ "_sem": [
+  "485c5a11-ffc8-11f1-ab81-c3d7e201000f"
+ ],
+ "b rnbqkb1r/ppp2ppp/3p1n2/4N3/3PP3/8/PPP2PPP/RNBQKB1R b KQkq": {
+  "id": "9464c348",
+  "cor": "b",
+  "lances": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nf6",
+   "Nxe5",
+   "d6",
+   "d4",
+   "dxe5",
+   "dxe5",
+   "Qxd1+",
+   "Kxd1",
+   "Nxe4",
+   "Be3",
+   "Nc6"
+  ],
+  "novo": 6,
+  "troca": {
+   "i": 9,
+   "jogado": "Nxe4",
+   "perda": 200,
+   "castigo": [
+    "Qe2",
+    "Nc5",
+    "Be3",
+    "Nc6",
+    "Nc3",
+    "Nd4",
+    "Qd2",
+    "Nf5"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-24",
+   "link": "https://www.chess.com/game/live/9dde3518-ffcd-11f1-9b36-feb61c01000f"
+  }
+ },
+ "w rnb1kbnr/pppp1ppp/8/4p3/2B1P2q/8/PPPP1PPP/RNBQK1NR w KQkq": {
+  "id": "06bb7453",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Qh4",
+   "Qe2",
+   "Nh6",
+   "Nf3",
+   "Qg4",
+   "O-O",
+   "Bc5",
+   "Nc3",
+   "Nc6",
+   "h3",
+   "Qg6",
+   "Nd5"
+  ],
+  "novo": 3,
+  "troca": {
+   "i": 10,
+   "jogado": "d3",
+   "perda": 246,
+   "castigo": [
+    "d6",
+    "Nc3",
+    "c6",
+    "h3",
+    "Qh5",
+    "Qd1",
+    "Be6",
+    "Na4"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-24",
+   "link": "https://www.chess.com/game/live/56eccb22-ffd2-11f1-abce-4e823d01000f"
+  }
+ },
+ "b rnbqkb1r/ppp2ppp/8/3pN3/3Pn3/8/PPP2PPP/RNBQKB1R b KQkq": {
+  "id": "50d1aa77",
+  "cor": "b",
+  "lances": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nf6",
+   "Nxe5",
+   "d6",
+   "Nf3",
+   "Nxe4",
+   "d4",
+   "d5",
+   "Ne5",
+   "Qe7",
+   "c4",
+   "Nd7",
+   "Be2",
+   "Nxe5",
+   "dxe5",
+   "Bf5"
+  ],
+  "novo": 10,
+  "troca": {
+   "i": 13,
+   "jogado": "c6",
+   "perda": 191,
+   "castigo": [
+    "Bd3",
+    "Nd7",
+    "O-O",
+    "Nxe5",
+    "dxe5",
+    "Qxe5",
+    "cxd5",
+    "Bd6"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-25",
+   "link": "https://www.chess.com/game/live/20b351ea-006b-11f2-ab81-c3d7e201000f"
+  }
+ },
+ "w r1b1kbnr/pppp1ppp/2n2q2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq": {
+  "id": "35bd76e7",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nc6",
+   "Nc3",
+   "Qf6",
+   "Nf3",
+   "Bc5",
+   "O-O",
+   "Nh6",
+   "Nd5",
+   "Qd8",
+   "d4",
+   "exd4",
+   "Bxh6"
+  ],
+  "novo": 5,
+  "troca": {
+   "i": 10,
+   "jogado": "d3",
+   "perda": 194,
+   "castigo": [
+    "Ne7",
+    "Na4",
+    "d5",
+    "Bg5",
+    "Qg6",
+    "Bb5+",
+    "c6",
+    "Nxc5"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-26",
+   "link": "https://www.chess.com/game/live/15d3c74a-013d-11f2-924d-f9fbe301000f"
+  }
+ },
+ "b rnbqkb1r/ppp2ppp/3p4/8/4n3/3B1N2/PPPP1PPP/RNBQK2R b KQkq": {
+  "id": "0b760e9b",
+  "cor": "b",
+  "lances": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nf6",
+   "Nxe5",
+   "d6",
+   "Nf3",
+   "Nxe4",
+   "Bd3",
+   "d5",
+   "Ne5",
+   "Qg5",
+   "Qe2",
+   "Qxe5",
+   "f3",
+   "f5"
+  ],
+  "novo": 8,
+  "troca": {
+   "i": 11,
+   "jogado": "Nd7",
+   "perda": 393,
+   "castigo": [
+    "Nxd7",
+    "Bxd7",
+    "O-O",
+    "Bd6",
+    "Nc3",
+    "O-O",
+    "Bxe4",
+    "dxe4"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-27",
+   "link": "https://www.chess.com/game/live/6261d3e5-020f-11f2-9b36-feb61c01000f"
+  }
+ },
+ "w rnbqkb1r/ppp2ppp/5n2/4p3/2B5/3P1N2/PPP2PPP/RNBQK2R w KQkq": {
+  "id": "b6decba2",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "e5",
+   "Bc4",
+   "Nf6",
+   "d3",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nf3",
+   "Nf6",
+   "Nxe5",
+   "Be6",
+   "Bxe6",
+   "fxe6",
+   "O-O"
+  ],
+  "novo": 9,
+  "troca": {
+   "i": 10,
+   "jogado": "Nc3",
+   "perda": 204,
+   "castigo": [
+    "Bd6",
+    "Bg5",
+    "Nc6",
+    "h3",
+    "h6",
+    "Bh4",
+    "g5",
+    "Bg3"
+   ]
+  },
+  "partida": {
+   "data": "2026-12-27",
+   "link": "https://www.chess.com/game/live/a73774b2-0238-11f2-98c5-81c62101000f"
+  }
+ }
+}

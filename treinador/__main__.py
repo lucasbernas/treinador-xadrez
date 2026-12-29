@@ -11,7 +11,7 @@ import json
 import os
 from functools import partial
 
-from . import analisar, buscar, config, montar
+from . import analisar, buscar, config, desvios, montar
 
 
 def cmd_atualizar(a):
@@ -23,6 +23,7 @@ def cmd_atualizar(a):
     print(f"{len(partidas)} partidas ({','.join(config.RITMOS)}). Analisando as novas...")
     res = analisar.analisar_todas(partidas, forcar=a.forcar)
     resumo = montar.montar(res)
+    desvios.atualizar(res)
     mostrar(resumo)
 
 

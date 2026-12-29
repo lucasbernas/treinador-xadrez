@@ -74,7 +74,7 @@ body:has(.mao){cursor:grabbing}
 .dias{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px;max-width:330px;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}.dias b{font-weight:600;color:var(--tx2)}.dias span{padding:6px 0;border-radius:8px;background:var(--soft);color:var(--tx2)}.dias .fez{background:var(--acc);color:var(--acctx);font-weight:650}.dias .hoje{outline:2px solid var(--tx);outline-offset:1px}.dias .depois{opacity:.4}
 .fb{border-radius:10px;padding:12px 14px;font-size:15px;background:var(--soft)}.fb.ok{background:var(--okbg);color:var(--ok)}.fb.bad{background:var(--badbg);color:var(--bad)}.fb a{color:inherit;font-weight:600}
 .fb p+p{margin-top:6px}#ab-fb{scroll-margin-bottom:calc(env(safe-area-inset-bottom) + 80px)}
-#ab-lances{min-height:42px;font-variant-numeric:tabular-nums}.ab-links{font-size:15px;margin-bottom:10px}.ab-links a{margin-left:8px;display:inline-block;padding:6px 0}
+#se-lado{margin:0}#ab-lances{min-height:42px;font-variant-numeric:tabular-nums}.ab-links{font-size:15px;margin-bottom:10px}.ab-links a{margin-left:8px;display:inline-block;padding:6px 0}
 #ab-lista:not(.hidden){display:flex;flex-direction:column}.ab-col{display:contents}#ab-lista summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;margin:-16px;padding:16px}#ab-lista summary::-webkit-details-marker{display:none}#ab-lista summary b,#ab-lista summary .muted{display:block}#ab-lista summary b{font-weight:650}#ab-lista summary::after{content:"";flex:none;width:8px;height:8px;margin:0 4px;border:solid var(--tx2);border-width:0 2px 2px 0;transform:rotate(45deg)}#ab-lista [open]>summary::after{transform:rotate(-135deg)}
 .ab-linha{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border-top:1px solid var(--ln);border-radius:0;padding:10px 0;min-height:48px}
 .ab-est{flex:none;font-size:13px;font-weight:600;color:var(--tx2)}.ab-est.vence{color:var(--bad)}.ab-est.firme{color:var(--ok)}
@@ -118,8 +118,8 @@ dialog section{border-top:1px solid var(--ln);margin-top:18px;padding-top:16px}
   #card-pz:not(.vazio)>:not(.lugar){grid-column:2;margin-bottom:12px}
   #card-pz.vazio{grid-column:1;grid-row:1/9;padding:32px}
   .chips{flex-wrap:wrap;margin:0 0 14px;padding:3px 0}
-  #ab-mesa:not(.hidden){grid-template-columns:var(--tab) minmax(300px,420px);grid-template-rows:auto auto 1fr;column-gap:32px;align-items:start}
-  #ab-mesa>.lugar{grid-column:1;grid-row:1/4}#ab-mesa>:not(.lugar){grid-column:2}
+  #ab-mesa:not(.hidden){grid-template-columns:var(--tab) minmax(300px,420px);grid-template-rows:auto auto auto 1fr;column-gap:32px;align-items:start}
+  #ab-mesa>.lugar{grid-column:1;grid-row:1/5}#ab-mesa>:not(.lugar){grid-column:2}
   #ab-lista:not(.hidden){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
   #ab-lista .ab-col{display:grid;gap:16px}#ab-lista .card,#evolucao .card{margin:0}
   #evolucao:not(.hidden){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
@@ -180,7 +180,10 @@ dialog section{border-top:1px solid var(--ln);margin-top:18px;padding-top:16px}
         <p class="muted" id="ab-lances"></p>
       </div>
       <div class="lugar" id="ab-lugar"></div>
-      <div class="row"><button id="ab-voltar" class="grow">Todas as linhas</button><button id="ab-dica" class="grow">Dica</button><button id="ab-acao" class="primary grow hidden"></button></div>
+      <div class="modo hidden" id="se-lado" role="group" aria-label="Quem joga outro lance"><button data-lado="eu">E se eu jogar…</button><button data-lado="ele">E se ele jogar…</button></div>
+      <div class="row" id="ab-acoes"><button id="ab-voltar" class="grow">Linhas</button><button id="ab-ese" class="grow">E se?</button><button id="ab-dica" class="grow">Dica</button><button id="ab-acao" class="primary grow hidden"></button></div>
+      <div class="row hidden" id="jg-acoes"><button id="jg-ant" class="grow">Anterior</button><button id="jg-ese" class="grow">E se?</button><button id="jg-prox" class="grow primary">Próximo</button></div>
+      <div class="row hidden" id="se-acoes"><button id="se-desfaz" class="grow">Desfazer lance</button><button id="se-sair" class="grow">Voltar à linha</button></div>
       <div id="ab-fb" aria-live="polite"></div>
     </div>
   </section>
@@ -239,6 +242,10 @@ dialog section{border-top:1px solid var(--ln);margin-top:18px;padding-top:16px}
 <script src="varredura.js"></script>
 <script src="aberturas-dados.js"></script>
 <script src="aberturas.js"></script>
+<script src="explicar.js"></script>
+<script src="motor.js"></script>
+<script src="ese.js"></script>
+<script src="historia.js"></script>
 <script src="revisao.js"></script>
 <script src="relampago.js"></script>
 <script src="ouvir.js"></script>

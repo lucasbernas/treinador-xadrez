@@ -5,7 +5,8 @@ const abAbertas = new Set();  // blocos abertos na lista
 
 // "e4 e5 Bc4 {motivo} Nf6" vira [{san, txt}]
 const abLances = texto => [...texto.matchAll(/([^\s{}]+)(?:\s*\{([^}]*)\})?/g)].map(m => ({san: m[1], txt: m[2] || ''}));
-const abTodas = () => ABERTURAS.flatMap(a => a.linhas.map(([id, nome, lances, plano]) => ({id: AB_PREFIXO + a.id + ':' + id, nome, lances: abLances(lances), plano, abertura: a})));
+const abExtras = [];  // linhas especiais, vindas dos seus jogos
+const abTodas = () => [...ABERTURAS, ...abExtras].flatMap(a => a.linhas.map(([id, nome, lances, plano]) => ({id: AB_PREFIXO + a.id + ':' + id, nome, lances: abLances(lances), plano, abertura: a})));
 const abVence = l => !!prog[l.id] && prog[l.id].prox <= hoje();
 // Primeiro o que vence hoje (o mais fraco antes), depois a próxima linha nova.
 function abProxima(abertura){
@@ -23,12 +24,12 @@ function abEntrar(){
   if (abLigada) return;
   abGuardado = {atual, jogo, sel: null, tentativas, resolvido, virado, html: $('tab').innerHTML};
   abLigada = true; atual = null; sel = null;
-  $('ab-lugar').appendChild($('tab'));
+  $('ab-lugar').appendChild($('tab')); motorGuardar();
   abLista();
 }
 function abSair(){
   if (!abLigada) return;
-  abLigada = false; ab = null;
+  seLimpar(); jgLimpar(); abLigada = false; ab = null;
   ({atual, jogo, sel, tentativas, resolvido, virado} = abGuardado);
   $('pz-lugar').appendChild($('tab')); $('tab').innerHTML = abGuardado.html;
   marcar(); progressoRecebido();
@@ -42,17 +43,17 @@ function abEstado(l){
   return p.caixa >= 4 ? ['firme', 'Firme'] : ['', `Volta em ${p.prox.slice(5).split('-').reverse().join('/')}`];
 }
 function abLista(){
-  ab = null; atual = null; sel = null; $('tab').innerHTML = '';
+  seLimpar(); jgLimpar(); ab = null; atual = null; sel = null; $('tab').innerHTML = '';
   $('ab-mesa').classList.add('hidden'); $('ab-lista').classList.remove('hidden');
   const todas = abTodas(), vencem = todas.filter(abVence).length, vistas = todas.filter(l => prog[l.id]).length, px = abProxima();
   $('ab-lista').innerHTML = `<div class="card"><h2>${vencem ? plural(vencem, 'linha para revisar hoje', 'linhas para revisar hoje') : 'Nenhuma revisão para hoje'}</h2>
     <p class="muted" style="margin-bottom:12px">Você já treinou ${vistas} de ${todas.length} linhas.</p>
     ${px ? `<button class="primary" style="width:100%" data-linha="${px.id}">${vencem ? 'Revisar agora' : 'Aprender a próxima linha'}</button>` : ''}</div>`
-    + htmlDesvios() + ABERTURAS.map(a => {
+    + htmlDesvios() + [...abExtras, ...ABERTURAS].map(a => {
       const ls = todas.filter(l => l.abertura === a), hj = ls.filter(abVence).length, n = ls.filter(l => prog[l.id]).length, nova = ls.find(l => !prog[l.id]);
       return `<details class="card" data-ab="${a.id}"${abAbertas.has(a.id) ? ' open' : ''}><summary><span class="grow"><b>${esc(a.nome)}</b><span class="muted">${esc(a.quando)}</span></span><span class="ab-est ${hj ? 'vence' : ''}">${hj ? `${hj} hoje` : `${n} de ${ls.length}`}</span></summary>
       <p style="font-size:15px;margin:10px 0 6px">${esc(a.ideia)}</p>
-      <p class="ab-links">${esc(a.fonte || 'GM Krikor:')} <a href="${a.artigo}" target="_blank" rel="noopener">artigo</a> <a href="${a.video}" target="_blank" rel="noopener">vídeo</a></p>
+      ${a.artigo ? `<p class="ab-links">${esc(a.fonte || 'GM Krikor:')} <a href="${a.artigo}" target="_blank" rel="noopener">artigo</a> <a href="${a.video}" target="_blank" rel="noopener">vídeo</a></p>` : ''}
       ${nova ? `<button class="ab-prox" data-linha="${nova.id}"><span class="grow"><small>Próxima linha nova</small>${esc(nova.nome)}</span><span aria-hidden="true">›</span></button>` : `<p class="muted" style="margin-bottom:10px">Você já viu todas as linhas desta abertura.</p>`}
       ${ls.map(l => { const [c, t] = abEstado(l); return `<button class="ab-linha" data-linha="${l.id}"><span class="grow">${esc(l.nome)}</span><span class="ab-est ${c}">${t}</span></button>`; }).join('')}</details>`;
     }).join('');
@@ -67,12 +68,14 @@ function abLista(){
 /* ---------- Uma linha ---------- */
 function abAbrir(id, memoria = !!prog[id], volta = null){
   const l = abTodas().find(x => x.id === id);
+  seLimpar(); jgLimpar();
   ab = {l, memoria, i: 0, erros: 0, errosLance: 0, fim: false};
   atual = {id}; jogo = new Chess();
   if (volta){ ab.i = Math.min(volta.i, l.lances.length); ab.erros = volta.erros; l.lances.slice(0, ab.i).forEach(x => jogo.move(x.san)); }
   sel = null; resolvido = false; virado = l.abertura.cor === 'b';
   $('ab-lista').classList.add('hidden'); $('ab-mesa').classList.remove('hidden');
-  $('ab-modo').textContent = memoria ? 'De memória' : 'Aprendendo: siga a seta';
+  const caso = jgLinha(l);
+  $('ab-modo').textContent = (memoria ? 'De memória' : 'Aprendendo: siga a seta') + (caso ? ` · do seu jogo de ${dataCurta(caso.partida.data)}` : '');
   // De memória, o nome da linha entregaria a resposta do adversário.
   $('ab-titulo').textContent = memoria ? `${l.abertura.nome}: você joga de ${virado ? 'pretas' : 'brancas'}.` : l.nome;
   $('ab-fb').innerHTML = ''; desenhar(); abTela();
@@ -113,6 +116,7 @@ async function abContinuar(antes){
 }
 
 async function abTentar(de, para, mv, solto){
+  if (se) return seTentar(mv, solto);
   const x = ab.l.lances[ab.i];
   if (!abMinhaVez() || ab.fim) return;
   sel = null; marcar();
@@ -145,6 +149,7 @@ function abFim(html){
   $('ab-titulo').textContent = ab.l.nome;
   const volta = ab.memoria ? prog[id].prox.slice(5).split('-').reverse().join('/') : '';
   abFb(ab.memoria && !ok ? 'bad' : 'ok', html + `<p><b>Plano:</b> ${esc(ab.l.plano)}</p><p>${!ab.memoria ? 'Agora repita sem as setas.' : ok ? `Linha certa! Ela volta em ${volta}.` : `Você precisou de ajuda, então ela volta em ${volta}.`}</p>`);
+  jgFim();
   const b = $('ab-acao'), px = ab.memoria ? abProxima(ab.l.abertura.id) || abProxima() : null;
   b.textContent = !ab.memoria ? 'Repetir de memória' : prog[px?.id] ? 'Próxima revisão' : 'Próxima linha';
   b.classList.toggle('hidden', ab.memoria && !px);
@@ -155,4 +160,5 @@ function abFim(html){
 function iniciarAberturas(){
   $('ab-voltar').onclick = async () => { await abEsperar(); if (abLigada) abLista(); };
   $('ab-dica').onclick = abDica;
+  iniciarESe(); iniciarHistoria();
 }

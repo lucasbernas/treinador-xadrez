@@ -80,6 +80,7 @@ function montarLivro(){
     }
   }
 }
+const livroDe = cor => { if (!livro) montarLivro(); return livro[cor]; };
 // Primeiro lance fora do repertório. {lance, jogado, certo, linhas} ou {ate} quando seguiu até onde o repertório vai.
 function compararAbertura(p){
   if (!p.inicio?.length) return null;
@@ -122,7 +123,7 @@ function desviosComuns(){
   for (const p of D.partidas.slice(0, 40)){
     const c = compararAbertura(p); if (!c || (!c.lance && c.ate < 2)) continue;
     total++;
-    if (!c.lance){ seguiu++; continue; }
+    if (!c.lance || c.linhas.every(x => x.startsWith(AB_PREFIXO + 'jogos-'))){ seguiu++; continue; }  // linha especial nasceu depois do jogo
     const k = p.cor + c.lance + c.certo, x = m.get(k) || {...c, cor: p.cor, vezes: 0, jogados: new Set()};
     x.vezes++; x.jogados.add(c.jogado); m.set(k, x);
   }

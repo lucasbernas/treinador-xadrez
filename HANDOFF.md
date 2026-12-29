@@ -1,6 +1,6 @@
 # Handoff: Treinador de xadrez
 
-Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs/perfil.md` (perfil do Lucas).
+Atualizado em 29/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs/perfil.md` (perfil do Lucas).
 
 **Para retomar no Claude Code:** abra esta pasta e diga "leia o HANDOFF.md e continue".
 
@@ -10,17 +10,19 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 - O GitHub Actions analisa as partidas novas e publica todo dia às 06:17, 12:17, 18:17 e 23:17 (o GitHub pode atrasar ou pular um horário), e também a cada push.
 
 ## Situação agora
-Versão no ar: **v9**, com tudo publicado.
+Versão no ar: **v10** (29/12), com tudo publicado.
 - **Treinar:** problemas com repetição espaçada, varredura de capturas e xeques, captura relâmpago de 3 minutos com recorde e revisão dos momentos decisivos da última partida.
 - **Aberturas:** 66 linhas em 6 blocos, próxima linha nova em destaque e aviso de onde as partidas saíram do repertório. Linha já aprendida e errada em partida volta para a revisão do dia.
+- **E se?:** dentro de uma linha, testa outro lance seu ou dele. O Stockfish roda no próprio aparelho (também sem internet, depois da primeira vez) e o app explica em frases prontas, com plano e o botão "Copiar pergunta" para levar a dúvida ao Claude.
+- **Surpresas dos seus jogos:** quando o adversário sai do repertório e o Lucas erra logo depois, nasce uma linha de treino. Começou com 19. No fim da linha, "Ver como foi no jogo" conta a partida: a surpresa, o erro, se ele aproveitou, como terminou e uma lição.
 - **Ouvir:** 6 aulas, as 8 regras, resumo falado da última partida e 7 podcasts. Os áudios podem ser guardados no aparelho e tocam sem internet.
 - **Geral:** layout próprio para computador (a partir de 1100 px), sequência de dias, tabuleiros, sons, uso offline, sincronização por Gist e volta de onde parou.
 
-**Falta confirmar com o Lucas:** se os áudios continuam tocando no celular dele com a tela apagada e se um puxa o outro. No computador, inclusive sem internet, funcionou.
+**Falta confirmar com o Lucas:** se o "E se?" responde rápido no celular dele. Também se os áudios continuam tocando no celular dele com a tela apagada e se um puxa o outro. No computador, inclusive sem internet, funcionou.
 
 ## Continuar no PC de casa
 1. Espere o Google Drive terminar de sincronizar. **Não trabalhe nos dois PCs ao mesmo tempo:** a pasta `.git` está dentro do Drive e pode se corromper. Se isso acontecer, clone o repositório em uma pasta nova, fora do Drive.
-2. Instale o que faltar: Python 3.10+, Git, Node (só para os testes) e o Stockfish (`winget install Stockfish.Stockfish`).
+2. Instale o que faltar: Python 3.10+, Git, Node (para os testes e para criar as linhas dos seus jogos) e o Stockfish (`winget install Stockfish.Stockfish`).
 3. Defina `STOCKFISH_PATH` com o caminho completo do `.exe` do Stockfish. Essa variável não vem com a pasta.
 4. Nesta pasta:
    ```powershell
@@ -40,6 +42,7 @@ Versão no ar: **v9**, com tudo publicado.
    node tests/testar_varredura.js
    node tests/testar_aberturas.js
    node tests/testar_revisao.js
+   node tests/testar_ese.js
    python tests/testar_audio.py
    python tests/conferir_aberturas.py --motor
    ```
@@ -63,6 +66,8 @@ Versão no ar: **v9**, com tudo publicado.
 |---|---|
 | `app.js` | núcleo: problemas, tabuleiro, arrastar, evolução, partidas |
 | `aberturas.js` / `aberturas-dados.js` | treino de aberturas / as linhas e explicações |
+| `ese.js` / `explicar.js` / `motor.js` | "E se?" e linhas dos seus jogos / frases / Stockfish no navegador |
+| `historia.js` | "Ver como foi no jogo" e placar dos seus jogos em cada linha |
 | `varredura.js` | marcar capturas e xeques; sequência de dias |
 | `revisao.js` | revisão da partida e comparação com o repertório |
 | `relampago.js` | captura relâmpago de 3 minutos (recorde em `x:relampago`) |

@@ -14,6 +14,10 @@ Projeto pessoal de treino de xadrez. O usuário é **TankeKnight** (antes lucasb
 ## Aberturas
 - Repertório em `site/aberturas-dados.js`, baseado nos artigos e vídeos do GM Krikor: de brancas, Abertura do Bispo, Escocesa, Siciliana Fechada e linhas contra Caro-Kann, Francesa e outras (estas conferidas no Stockfish, não vêm todas dele); de pretas, Petroff e 1...e5 contra 1.e4; ...d5, ...e6 e ...a6 contra 1.d4. O que não vem dele está marcado como "Extra".
 - O treino fica em `site/aberturas.js`; o progresso usa ids `ab:` dentro do mesmo progresso sincronizado.
+- **"E se?"** (`site/ese.js`): pausa a linha, deixa testar lances dos dois lados e explica com o Stockfish do próprio navegador (`site/motor.js`, arquivos em `site/vendor/stockfish-*`, licença GPLv3). As frases vêm de regras em `site/explicar.js`, sem IA.
+- **Surpresas dos seus jogos**: `treinador/desvios.py` cria uma linha quando o adversário sai do repertório e o Lucas erra até 4 lances depois. Ficam em `data/linhas.json` e não mudam depois de criadas (o progresso usa o id). Precisa do Node para ler o repertório.
+- **"Ver como foi no jogo"** (`site/historia.js`): no fim da linha especial, conta a partida em passos. Usa a avaliação lance a lance guardada em `data/jogos.json`.
+- Teste dessas três coisas: `node tests/testar_ese.js` (`--ver` mostra os textos).
 - Depois de mudar uma linha, rode `python tests/conferir_aberturas.py --motor` e `node tests/testar_aberturas.js`.
 - Ao mudar qualquer arquivo do app, aumente a versão em `site/sw.js`.
 

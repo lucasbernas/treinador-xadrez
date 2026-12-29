@@ -100,7 +100,7 @@ def montar(partidas: list) -> dict:
                 "link": p["link"],
             })
 
-    lista = [{k: v for k, v in p.items() if k != "erros"} | {
+    lista = [{k: v for k, v in p.items() if k not in ("erros", "todos")} | {
         "erros": [{k: e[k] for k in ("lance", "jogado", "melhor", "categoria", "grave", "explicacao", "perda")}
                   for e in p["erros"]]} for p in reversed(partidas)]
 
