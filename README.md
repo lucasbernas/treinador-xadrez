@@ -30,13 +30,13 @@ Também dá para pedir em linguagem normal: "adicione um filtro por abertura no 
 
 ## 3. Colocar online e usar no celular (grátis)
 
-O GitHub roda a análise todo dia sozinho e publica o app num endereço fixo.
+O GitHub roda a análise 4 vezes por dia, sozinho, e publica o app num endereço fixo.
 
 1. Crie uma conta em https://github.com e um repositório novo (por exemplo `treinador-xadrez`). O GitHub Pages grátis exige repositório **público**. Só suas partidas públicas do Chess.com ficam visíveis, nada pessoal.
 2. Envie esta pasta para o repositório. O Claude Code faz isso: peça "suba este projeto para o meu GitHub".
 3. No repositório, abra **Settings → Pages → Source** e escolha **GitHub Actions**.
 4. Em **Actions → Atualizar treinador**, clique em **Run workflow** para a primeira execução.
-5. Pronto: o app fica em `https://SEU-USUARIO.github.io/treinador-xadrez/` e se atualiza todo dia às 06:17.
+5. Pronto: o app fica em `https://SEU-USUARIO.github.io/treinador-xadrez/` e se atualiza às 06:17, 12:17, 18:17 e 23:17.
 
 **No celular:** abra o endereço no navegador e escolha "Adicionar à tela inicial". Ele vira um ícone como um app e funciona até sem internet.
 

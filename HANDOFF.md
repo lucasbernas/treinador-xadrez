@@ -7,7 +7,7 @@ Atualizado em 28/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 ## Onde está
 - App no ar: https://lucasbernas.github.io/treinador-xadrez/
 - Repositório (público): https://github.com/lucasbernas/treinador-xadrez, branch `main`
-- O GitHub Actions analisa as partidas novas e publica todo dia às 06:17, e também a cada push.
+- O GitHub Actions analisa as partidas novas e publica todo dia às 06:17, 12:17, 18:17 e 23:17 (o GitHub pode atrasar ou pular um horário), e também a cada push.
 
 ## Situação agora
 Versão no ar: **v9**, com tudo publicado.
@@ -83,8 +83,7 @@ Versão no ar: **v9**, com tudo publicado.
 - Rodar `atualizar` com `--pgn tests/exemplo` nesta pasta conta 12 partidas em dobro, porque os ids da API mudaram. Se fizer isso para testar, não publique os dados gerados.
 - O disco do Drive é lento: comandos do git podem demorar.
 - O navegador embutido do Claude não instala o `sw.js` do site publicado. Teste o uso offline em localhost ou em um Edge/Chrome de verdade.
-- A "última partida" do app pode ter até um dia: os dados só atualizam às 06:17 ou em um push.
+- A "última partida" do app pode estar algumas horas atrasada: os dados só atualizam nos 4 horários do dia, em um push ou pelo botão "Run workflow" no GitHub.
 
 ## Ideias para depois (nada combinado)
 - Mostrar em Evolução o aproveitamento por abertura.
-- Buscar partidas novas mais de uma vez por dia.

@@ -9,7 +9,7 @@ Projeto pessoal de treino de xadrez. O usuário é **TankeKnight** (antes lucasb
 - `python -m treinador audio`: gera os áudios da aba Ouvir (voz `edge-tts`): aulas, regras e resumo da última partida.
 - `python -m treinador servir`: abre o app em http://localhost:8000.
 - `site/` é o app mobile (PWA, HTML/JS puro, sem build). As bibliotecas ficam em `site/vendor/`.
-- `.github/workflows/atualizar.yml` roda tudo todo dia e publica no GitHub Pages.
+- `.github/workflows/atualizar.yml` roda tudo 4 vezes por dia (06:17, 12:17, 18:17 e 23:17) e publica no GitHub Pages.
 
 ## Aberturas
 - Repertório em `site/aberturas-dados.js`, baseado nos artigos e vídeos do GM Krikor: de brancas, Abertura do Bispo, Escocesa, Siciliana Fechada e linhas contra Caro-Kann, Francesa e outras (estas conferidas no Stockfish, não vêm todas dele); de pretas, Petroff e 1...e5 contra 1.e4; ...d5, ...e6 e ...a6 contra 1.d4. O que não vem dele está marcado como "Extra".
