@@ -1,5 +1,5 @@
-/* "E se?": pausa a linha da abertura, deixa mexer qualquer peça e explica o que muda. */
-let se = null;  // {base, passos, lado, voltar}
+/* "E se?": pausa a linha da abertura ou o problema resolvido, deixa mexer qualquer peça e explica o que muda. */
+let se = null;  // {base, passos, lado, voltar, cor, fen0 e pz: só nos problemas}
 let seVez = 0;  // descarta análise de uma posição que já mudou
 const SE_COR = {w: 'brancas', b: 'pretas'};
 const frase = s => s ? s[0].toUpperCase() + s.slice(1) + '.' : '';
@@ -8,15 +8,33 @@ const numero = (lances, i) => `${Math.floor(i / 2) + 1}${i % 2 ? '...' : '.'}${l
 function seAbrir(outra){  // outra: posição de uma partida, em vez da linha
   if (!ab || tocando || se) return;
   const base = Array.isArray(outra) ? outra : ab.l.lances.slice(0, ab.i).map(x => x.san);
-  se = {base, passos: [], voltar: {html: $('ab-fb').innerHTML, modo: $('ab-modo').textContent, titulo: $('ab-titulo').textContent}};
-  seTela(true);
+  se = {base, cor: ab.l.abertura.cor, passos: [], voltar: {html: $('ab-fb').innerHTML, modo: $('ab-modo').textContent, titulo: $('ab-titulo').textContent}};
+  sePor('ab-fb'); seTela(true);
   sePosicao(base.length % 2 === (ab.l.abertura.cor === 'w' ? 0 : 1) ? 'eu' : 'ele');
 }
+// Nos problemas, só depois de resolvido: antes entregaria a resposta.
+function seAbrirProblema(){
+  if (!atual?.fen || !resolvido || tocando || se) return;
+  se = {base: [], inicio: [], passos: [], lado: 'eu', pz: atual, fen0: atual.fen, cor: atual.fen.split(' ')[1],
+    voltar: {jogo, tab: $('tab').innerHTML, html: $('pz-fb').innerHTML, modo: $('pz-cat').innerHTML, titulo: $('pz-titulo').textContent}};
+  sePor('pz-fb'); $('se-sair').textContent = 'Voltar ao problema';
+  document.querySelector('#card-pz .acoes').classList.add('hidden'); $('se-acoes').classList.remove('hidden');
+  seMostrar();
+}
+// Os botões do "E se?" são emprestados para a tela que está em uso.
+function sePor(fb){ $(fb).before($('se-lado'), $('se-acoes')); }
+const seFb = (tipo, html) => $(se.pz ? 'pz-fb' : 'ab-fb').innerHTML = `<div class="fb ${tipo}">${html}</div>`;
+const listaLances = (ls, fen) => { const [, vez, , , , n] = (fen || 'x w x x x 1').split(' '), d = vez === 'w' ? 0 : 1; return ls.map((s, i) => ((i + d) % 2 ? i ? '' : `${n}...` : `${+n + (i + d) / 2}.`) + s).join(' '); };
 function seTela(liga){
   $('se-sair').textContent = jg ? 'Voltar ao jogo' : 'Voltar à linha';
   $('ab-acoes').classList.toggle('hidden', liga); $('se-acoes').classList.toggle('hidden', !liga); $('se-lado').classList.toggle('hidden', !liga);
 }
-function seLimpar(){ if (!se) return; se = null; seVez++; seTela(false); }
+function seLimpar(){
+  if (!se) return;
+  if (se.pz){ document.querySelector('#card-pz .acoes').classList.remove('hidden'); $('se-acoes').classList.add('hidden'); $('se-lado').classList.add('hidden'); }
+  else seTela(false);
+  se = null; seVez++;
+}
 
 // Quem mexe primeiro: "ele" desfaz o último lance dele para você trocar por outro.
 function sePosicao(lado){
@@ -27,20 +45,26 @@ function sePosicao(lado){
 }
 function seMostrar(){
   seVez++; sel = null; resolvido = false;
-  jogo = new Chess(); [...se.inicio, ...se.passos].forEach(s => jogo.move(s));
+  jogo = new Chess(se.fen0); [...se.inicio, ...se.passos].forEach(s => jogo.move(s));
   desenhar();
+  const lances = listaLances([...se.inicio, ...se.passos], se.fen0), titulo = jogo.game_over() ? 'Acabou aqui.' : jogo.turn() === se.cor ? 'Mexa uma peça sua.' : 'Mexa uma peça dele.';
+  $('se-desfaz').disabled = !se.passos.length;
+  if (se.pz){
+    $('pz-cat').textContent = `E se? ${lances}`; $('pz-titulo').textContent = titulo;
+    if (se.passos.length) seAnalisar(); else seFb('', '<p>Teste o lance que você tinha pensado e veja o que acontece.</p>');
+    return;
+  }
   $('ab-modo').textContent = 'E se?';
-  $('ab-titulo').textContent = jogo.turn() === ab.l.abertura.cor ? 'Mexa uma peça sua.' : 'Mexa uma peça dele.';
-  $('ab-lances').textContent = [...se.inicio, ...se.passos].map((s, i) => (i % 2 ? '' : `${i / 2 + 1}.`) + s).join(' ');
+  $('ab-titulo').textContent = titulo; $('ab-lances').textContent = lances;
   document.querySelectorAll('#se-lado button').forEach(b => { const on = b.dataset.lado === se.lado; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
   document.querySelector('#se-lado [data-lado=ele]').disabled = !se.base.length;
-  $('se-desfaz').disabled = !se.passos.length; $('se-lado').classList.toggle('hidden', !!se.passos.length);
+  $('se-lado').classList.toggle('hidden', !!se.passos.length);
   if (se.passos.length) seAnalisar();
-  else abFb('', `<p>Teste ${se.lado === 'eu' ? 'qualquer lance seu' : 'outro lance dele no lugar do que ele jogou'} e veja o que acontece.</p>${ab.memoria && !ab.fim && se.lado === 'eu' ? '<p>Você está treinando de memória: testar um lance seu aqui vale como dica.</p>' : ''}`);
+  else seFb('', `<p>Teste ${se.lado === 'eu' ? 'qualquer lance seu' : 'outro lance dele no lugar do que ele jogou'} e veja o que acontece.</p>${ab.memoria && !ab.fim && se.lado === 'eu' ? '<p>Você está treinando de memória: testar um lance seu aqui vale como dica.</p>' : ''}`);
 }
 
 async function seTentar(mv, solto){
-  if (ab.memoria && !ab.fim && se.lado === 'eu' && !se.passos.length && !ab.errosLance){ ab.erros++; ab.errosLance = 1; }
+  if (!se.pz && ab.memoria && !ab.fim && se.lado === 'eu' && !se.passos.length && !ab.errosLance){ ab.erros++; ab.errosLance = 1; }
   sel = null; marcar(); tocando = true;
   await animarLance(mv, {[mv.from]: 'from', [mv.to]: 'from'}, 220, solto);
   tocando = false;
@@ -49,30 +73,31 @@ async function seTentar(mv, solto){
 }
 
 async function seAnalisar(){
-  const vez = ++seVez, cor = ab.l.abertura.cor, san = se.passos[se.passos.length - 1], fim = jogo.fen();
-  const j = new Chess(); [...se.inicio, ...se.passos.slice(0, -1)].forEach(s => j.move(s));
+  const vez = ++seVez, cor = se.cor, san = se.passos[se.passos.length - 1], fim = jogo.fen();
+  const j = new Chess(se.fen0); [...se.inicio, ...se.passos.slice(0, -1)].forEach(s => j.move(s));
   const antesFen = j.fen(), meu = j.turn() === cor, vale = () => se && vez === seVez;
   const acabou = jogo.game_over();
-  abFb('', `<p>${motorW ? 'Pensando…' : 'Ligando o Stockfish…'}</p>`);
+  seFb('', `<p>${motorW ? 'Pensando…' : 'Ligando o Stockfish…'}</p>`);
   try {
     const antes = await motorAnalisar(antesFen); if (!vale()) return;
     const depois = acabou ? null : await motorAnalisar(fim); if (!vale()) return;
-    seExplicar({antesFen, fim, san, meu, cor, antes, depois, lances: [...se.inicio, ...se.passos]});
+    seExplicar({antesFen, fim, san, meu, cor, antes, depois, lances: [...se.inicio, ...se.passos], fen0: se.fen0, pz: se.passos.length === 1 && se.pz});
   } catch(e){
     console.warn(e);
-    if (vale()){ abFb('bad', '<p>Não consegui ligar o Stockfish. Na primeira vez ele precisa de internet.</p><button id="se-denovo" style="margin-top:8px">Tentar de novo</button>'); $('se-denovo').onclick = seAnalisar; }
+    if (vale()){ seFb('bad', '<p>Não consegui ligar o Stockfish. Na primeira vez ele precisa de internet.</p><button id="se-denovo" style="margin-top:8px">Tentar de novo</button>'); $('se-denovo').onclick = seAnalisar; }
   }
 }
 
-function seTexto({antesFen, fim, san, meu, cor, antes, depois, lances}){
-  const h = new Chess(), ms = lances.map(s => h.move(s)), ult = ms[ms.length - 2], ideias = ideiasDoLance(antesFen, san, ult), quem = meu ? 'Você' : 'Ele', p = [];
+function seTexto({antesFen, fim, san, meu, cor, antes, depois, lances, fen0, pz}){
+  const h = new Chess(fen0), ms = lances.map(s => h.move(s)), ult = ms[ms.length - 2], ideias = ideiasDoLance(antesFen, san, ult), quem = meu ? 'Você' : 'Ele', p = [];
   if (!depois){
     const mate = ideias[0] === 'dá xeque-mate';
     return {tipo: mate && !meu ? 'bad' : 'ok', p: [`<b>${esc(san)}</b> ${mate ? `${quem} dá xeque-mate.` : 'A partida empata aqui.'}`]};
   }
-  const melhor = antes.pv[0], v = san === melhor ? {tipo: 'ok', txt: 'Ótimo lance'} : veredito(antes.nota, inverter(depois.nota));
+  const u = ms[ms.length - 1], solucao = !!pz && pz.aceitos.some(a => a.slice(0, 4) === u.from + u.to);
+  const melhor = pz ? pz.melhor : antes.pv[0], v = san === melhor || solucao ? {tipo: 'ok', txt: 'Ótimo lance'} : veredito(antes.nota, inverter(depois.nota));
   const op = livroDe(cor).get(posicaoDe(new Chess(antesFen))), doLivro = !!op?.[san];
-  p.push(`<b>${esc(san)}${meu ? '' : ' (dele)'}: ${!meu && depois.nota.mate > 0 ? 'deixa você dar mate' : v.txt.toLowerCase()}.</b> ${quem} ${esc(eMais(ideias.slice(0, 2)))}.${doLivro ? ' É o lance do repertório.' : ''}`);
+  p.push(`<b>${esc(san)}${meu ? '' : ' (dele)'}: ${!meu && depois.nota.mate > 0 ? 'deixa você dar mate' : v.txt.toLowerCase()}.</b> ${quem} ${esc(eMais(ideias.slice(0, 2)))}.${doLivro ? ' É o lance do repertório.' : ''}${solucao ? ' É uma das soluções.' : pz && san === pz.jogado ? ' Foi o que você jogou na partida.' : ''}`);
   // Lance ruim: mostra o que havia de melhor. Para ele, basta saber o castigo.
   if (meu && v.txt !== 'Ótimo lance' && !doLivro && melhor){
     const certo = op ? Object.keys(op)[0] : melhor;
@@ -80,7 +105,7 @@ function seTexto({antesFen, fim, san, meu, cor, antes, depois, lances}){
   }
   const r = depois.pv[0];
   if (r) p.push(`${meu ? 'A melhor resposta dele é' : 'Sua melhor resposta é'} <b>${esc(r)}</b>: ${esc(eMais(ideiasDoLance(fim, r, ms[ms.length - 1]).slice(0, 2)))}.`);
-  const nota = meu ? inverter(depois.nota) : depois.nota, b = balancoDesde(lances, depois.pv, cor), concorda = Math.sign(b.saldo) * valorNota(nota) >= 60;
+  const nota = meu ? inverter(depois.nota) : depois.nota, b = balancoDesde(lances, depois.pv, cor, fen0), concorda = Math.sign(b.saldo) * valorNota(nota) >= 60;
   // Um peão a menos com a posição igual costuma voltar logo: dizer "perde" só confunde.
   const mat = concorda ? materialTxt(b) : Math.abs(b.saldo) > 1 ? materialTxt(b) + ', mas com compensação' : '';
   p.push(`${mat ? `Na sequência, ${esc(mat)}. ` : ''}${quemEsta(nota)}`);
@@ -98,22 +123,23 @@ function planoDepois(fen, pv, cor, meu, ult){
 
 function seExplicar(d){
   const {tipo, p, r} = seTexto(d);
-  abFb(tipo, p.map(x => `<p>${x}</p>`).join(''));
-  $('ab-fb').insertAdjacentHTML('beforeend', `<div class="row" style="margin-top:8px">${r ? `<button id="se-segue" class="grow primary">Jogar ${esc(r)}</button>` : ''}<button id="se-copia" class="grow">Copiar pergunta</button></div>`);
+  const caixa = $(se.pz ? 'pz-fb' : 'ab-fb');
+  seFb(tipo, p.map(x => `<p>${x}</p>`).join(''));
+  caixa.insertAdjacentHTML('beforeend', `<div class="row" style="margin-top:8px">${r ? `<button id="se-segue" class="grow primary">Jogar ${esc(r)}</button>` : ''}<button id="se-copia" class="grow">Copiar pergunta</button></div>`);
   if (r){
     const m = jogo.moves({verbose: true}).find(x => x.san === r);
     if (m) desenharSetas([{from: m.from, to: m.to, cor: d.meu ? 'faltou' : 'achou'}]);
     $('se-segue').onclick = () => { if (!tocando && se && m) seTentar(m); };
   }
   $('se-copia').onclick = () => seCopiar(d, p);
-  $('ab-fb').scrollIntoView({block: 'nearest', behavior: semMov ? 'auto' : 'smooth'});
+  caixa.scrollIntoView({block: 'nearest', behavior: semMov ? 'auto' : 'smooth'});
 }
 
 async function seCopiar(d, p){
   const lances = [...se.inicio, ...se.passos], limpa = document.createElement('div'); limpa.innerHTML = p.join('\n');
-  const txt = `Estou treinando xadrez (rating perto de 550) e jogo de ${SE_COR[d.cor]}. Abertura: ${ab.l.abertura.nome}.
-Lances: ${lances.map((s, i) => (i % 2 ? '' : `${i / 2 + 1}.`) + s).join(' ')}
-Posição (FEN): ${d.fim}
+  const txt = `Estou treinando xadrez (rating perto de 550) e jogo de ${SE_COR[d.cor]}. ${se.pz ? `Posição de uma partida minha (FEN): ${se.fen0}` : `Abertura: ${ab.l.abertura.nome}.`}
+Lances: ${listaLances(lances, se.fen0)}
+Posição agora (FEN): ${d.fim}
 Análise do Stockfish: ${limpa.textContent}
 ${d.depois ? `Sequência prevista: ${d.depois.pv.join(' ')}\n` : ''}
 Explique em linguagem simples a ideia desta posição e o meu plano. Minha dúvida: `;
@@ -123,8 +149,13 @@ Explique em linguagem simples a ideia desta posição e o meu plano. Minha dúvi
 
 function seSair(){
   if (!se || tocando) return;
-  const v = se.voltar;
+  const v = se.voltar, pz = se.pz;
   seLimpar();
+  if (pz){
+    sel = null; resolvido = true; jogo = v.jogo; $('tab').innerHTML = v.tab;
+    $('pz-cat').innerHTML = v.modo; $('pz-titulo').textContent = v.titulo; $('pz-fb').innerHTML = v.html; ligarBotoesFb(); botoes();
+    return;
+  }
   if (jg) return jgMostrar();
   sel = null; resolvido = ab.fim; jogo = new Chess(); ab.l.lances.slice(0, ab.i).forEach(x => jogo.move(x.san));
   desenhar(); abTela();

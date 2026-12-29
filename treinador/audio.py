@@ -60,6 +60,7 @@ def momento(e: dict) -> str:
         t = re.sub(r"^Com \S+, ", "", t)
     t = re.sub(r"ele tinha mate começando com (\S+)#", r"ele dava mate com \1", t)
     t = re.sub(r"(^|Depois de |[Jj]ogou |certo era |Melhor era |começando com )([a-h][1-8])\b", r"\1peão em \2", t)
+    t = falar(t)  # antes da maiúscula: "Exf5" não seria lido como lance
     return f"Lance {e['lance']}. {t[0].upper()}{t[1:]}"
 
 

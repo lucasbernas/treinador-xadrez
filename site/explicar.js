@@ -75,10 +75,10 @@ function balanco(fen, pv, cor){
   return {ganha: minhas, perde: dele, saldo: soma(minhas) - soma(dele)};
 }
 // Conta a partir da troca em andamento: volta até antes da primeira captura seguida que termina no último lance.
-function balancoDesde(lances, pv, cor){
-  const j = new Chess(), ms = lances.map(s => j.move(s)); let i = lances.length - 1;
+function balancoDesde(lances, pv, cor, inicio){  // inicio: FEN, quando não começa do lance 1
+  const j = new Chess(inicio), ms = lances.map(s => j.move(s)); let i = lances.length - 1;
   while (i > 0 && ms[i - 1].captured) i--;
-  const k = new Chess(); lances.slice(0, i).forEach(s => k.move(s));
+  const k = new Chess(inicio); lances.slice(0, i).forEach(s => k.move(s));
   return balanco(k.fen(), [...lances.slice(i), ...pv], cor);
 }
 function pecasTxt(l){
@@ -105,6 +105,7 @@ const inverter = n => n.mate ? {mate: -n.mate} : {cp: -n.cp};
 function veredito(antes, depois){
   const d = valorNota(depois), perda = valorNota(antes) - d;
   if (depois.mate < 0) return {tipo: 'bad', txt: 'Leva mate'};
+  if (perda < 80 && d <= -300) return {tipo: '', txt: 'Não piora muito, mas a posição já era ruim'};
   if (perda < 35) return {tipo: 'ok', txt: 'Ótimo lance'};
   if (perda < 80) return {tipo: 'ok', txt: 'Dá para jogar'};
   if (d >= 300) return {tipo: '', txt: 'Continua ganhando, mas havia melhor'};

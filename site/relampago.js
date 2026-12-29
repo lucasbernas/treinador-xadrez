@@ -6,7 +6,7 @@ const relRecorde = () => prog[REL_ID]?.recorde || 0;
 
 function relAbrir(){
   if (tocando) return;
-  revisao = null; varrendo = false;
+  seLimpar(); revisao = null; varrendo = false;
   relamp = {fase: 'inicio'}; modoTela();
   relPainel('Captura relâmpago', `<p>Ache a captura ou o xeque certo no maior número de posições em 3 minutos. Cada posição tem uma chance só.</p><p class="muted" style="margin-top:6px">Recorde: ${relRecorde()}</p>`, 'Começar', relComecar);
 }

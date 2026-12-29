@@ -10,10 +10,10 @@ Atualizado em 29/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 - O GitHub Actions analisa as partidas novas e publica todo dia às 06:17, 12:17, 18:17 e 23:17 (o GitHub pode atrasar ou pular um horário), e também a cada push.
 
 ## Situação agora
-Versão no ar: **v10** (29/12), com tudo publicado.
-- **Treinar:** problemas com repetição espaçada, varredura de capturas e xeques, captura relâmpago de 3 minutos com recorde e revisão dos momentos decisivos da última partida.
+Versão no ar: **v11** (29/12), com tudo publicado.
+- **Treinar:** problemas com repetição espaçada, varredura das capturas e xeques que valem a pena (os que entregam material aparecem em cinza, com o motivo), captura relâmpago de 3 minutos com recorde e revisão dos momentos decisivos da última partida.
 - **Aberturas:** 66 linhas em 6 blocos, próxima linha nova em destaque e aviso de onde as partidas saíram do repertório. Linha já aprendida e errada em partida volta para a revisão do dia.
-- **E se?:** dentro de uma linha, testa outro lance seu ou dele. O Stockfish roda no próprio aparelho (também sem internet, depois da primeira vez) e o app explica em frases prontas, com plano e o botão "Copiar pergunta" para levar a dúvida ao Claude.
+- **E se?:** dentro de uma linha, ou em um problema ou revisão depois de resolvido, testa outro lance seu ou dele. O Stockfish roda no próprio aparelho (também sem internet, depois da primeira vez) e o app explica em frases prontas, com plano e o botão "Copiar pergunta" para levar a dúvida ao Claude.
 - **Surpresas dos seus jogos:** quando o adversário sai do repertório e o Lucas erra logo depois, nasce uma linha de treino. Começou com 19. No fim da linha, "Ver como foi no jogo" conta a partida: a surpresa, o erro, se ele aproveitou, como terminou e uma lição.
 - **Ouvir:** 6 aulas, as 8 regras, resumo falado da última partida e 7 podcasts. Os áudios podem ser guardados no aparelho e tocam sem internet.
 - **Geral:** layout próprio para computador (a partir de 1100 px), sequência de dias, tabuleiros, sons, uso offline, sincronização por Gist e volta de onde parou.
@@ -68,7 +68,7 @@ Versão no ar: **v10** (29/12), com tudo publicado.
 | `aberturas.js` / `aberturas-dados.js` | treino de aberturas / as linhas e explicações |
 | `ese.js` / `explicar.js` / `motor.js` | "E se?" e linhas dos seus jogos / frases / Stockfish no navegador |
 | `historia.js` | "Ver como foi no jogo" e placar dos seus jogos em cada linha |
-| `varredura.js` | marcar capturas e xeques; sequência de dias |
+| `varredura.js` | marcar capturas e xeques que valem a pena (`valeAPena`: trocas na casa do lance, ou solução do problema); sequência de dias |
 | `revisao.js` | revisão da partida e comparação com o repertório |
 | `relampago.js` | captura relâmpago de 3 minutos (recorde em `x:relampago`) |
 | `ouvir.js` | aba Ouvir: áudios, guardar no aparelho e podcasts |

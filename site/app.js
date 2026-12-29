@@ -37,11 +37,11 @@ async function init(){
   $('b-prox').onclick = () => { if (atual && !resolvido && !tocando) pulados.add(atual.id); proximo(); };
   $('b-ver').onclick = () => varrendo ? terminarVarredura() : verSolucao(); $('b-mais').onclick = treinarMais;
   iniciarArrasto(); iniciarAjustes(); iniciarVarredura(); iniciarAberturas();
-  $('b-dica').onclick = () => fb('', varrendo ? 'Vá peça por peça, do rei aos peões. Peão também captura, na diagonal.' : DICAS[atual?.categoria] || '');
+  $('b-dica').onclick = () => fb('', varrendo ? 'Vá peça por peça, do rei aos peões. Para cada captura ou xeque, veja quem retoma. Peão também captura, na diagonal.' : DICAS[atual?.categoria] || '');
   $('b-exp').onclick = exportar; $('b-imp').onclick = () => $('f-imp').click(); $('f-imp').onchange = importar;
   $('b-sairrev').onclick = sairRevisao;
   montarOuvir(); cobrarAberturas(); modoTela(); iniciarTela(); iniciarSync();
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(()=>{}); setTimeout(motorGuardar, 5000); }
 }
 
 // O arquivo vem da partida mais antiga para a mais nova; aqui inverte, mantendo a ordem dos lances em cada partida.
@@ -52,7 +52,8 @@ function recentesPrimeiro(ps){
 }
 
 async function aba(t){
-  if (tocando && (abLigada || relamp || t === 'aberturas')) await abEsperar();
+  if (tocando && (abLigada || relamp || se || t === 'aberturas')) await abEsperar();
+  if (se?.pz && t !== 'treinar') seSair();
   if (relamp && t !== 'treinar') relSair();
   document.querySelectorAll('nav button').forEach(b => { b.classList.toggle('on', b.dataset.tab === t); b.setAttribute('aria-current', b.dataset.tab === t ? 'page' : 'false'); });
   scrollTo(0, 0);
@@ -125,7 +126,7 @@ function botoes(){
 
 function proximo(){
   if (tocando || abLigada || relamp) return;
-  resolvido = false;
+  seLimpar(); resolvido = false;
   const f = fila();
   mostrarDia();
   $('card-pz').classList.toggle('vazio', !f.length);
@@ -142,6 +143,7 @@ function proximo(){
 }
 
 function abrirProblema(p){
+  seLimpar();
   atual = p; jogo = new Chess(atual.fen); sel = null; tentativas = 0; resolvido = false;
   virado = jogo.turn() === 'b';
   $('pz-cat').innerHTML = `<span style="color:${CORES[atual.categoria]}">●</span> ${esc(D.resumo.categorias[atual.categoria])}`;
@@ -304,11 +306,12 @@ async function tocarContinuacao(){
 }
 
 function botaoContinuacao(){
-  if (!lancesDaLinha(atual.linha).length) return '';
-  return `<div class="row" style="margin-top:8px"><button id="b-cont" class="grow">▶ Ver a continuação</button><span class="muted" id="pz-passo"></span></div>`;
+  const tem = lancesDaLinha(atual.linha).length;
+  return `<div class="row" style="margin-top:8px">${tem ? '<button id="b-cont" class="grow">▶ Continuação</button>' : ''}<button id="b-ese" class="grow">E se?</button></div><p class="muted" id="pz-passo"></p>`;
 }
 
 async function tentar(de, para, mv, solto = false){
+  if (se) return seTentar(mv, solto);
   if (abLigada) return abTentar(de, para, mv, solto);
   if (relamp) return relTentar(de, para, mv, solto);
   if (varrendo){ marcarAchado(mv); return; }
@@ -362,17 +365,22 @@ function registrar(acertou){
 // Chegou progresso de outro aparelho: atualiza a fila sem atrapalhar um problema em andamento.
 function progressoRecebido(){
   cobrarAberturas();
-  if (relamp) return;
+  if (relamp || se?.pz) return;
   if (abLigada){ if (!ab) abLista(); return; }
   const f = fila(), parado = !atual || (!resolvido && !tentativas && !sel && !achados.size);
   if (parado && !tocando && f[0] !== atual) proximo();
   else mostrarDia();
 }
 
+function ligarBotoesFb(){
+  const b = $('b-cont'), e = $('b-ese');
+  if (b) b.onclick = tocarContinuacao;
+  if (e) e.onclick = seAbrirProblema;
+}
 function fb(tipo, txt, cont){
   const link = atual?.link ? ` <a href="${atual.link}" target="_blank" rel="noopener">Ver partida</a>` : '';
   $('pz-fb').innerHTML = txt ? `<div class="fb ${tipo}">${esc(txt)}${tipo && atual ? link : ''}</div>${cont ? botaoContinuacao() : ''}` : '';
-  const b = $('b-cont'); if (b) b.onclick = tocarContinuacao;
+  ligarBotoesFb();
   if (txt) $('pz-fb').scrollIntoView({block: 'nearest', behavior: semMov ? 'auto' : 'smooth'});
 }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

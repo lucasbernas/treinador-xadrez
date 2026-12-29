@@ -1,4 +1,4 @@
-/* Varredura: antes de jogar, marcar todas as capturas e xeques da posição. */
+/* Varredura: antes de jogar, marcar as capturas e xeques que valem a pena, ou seja, que não entregam material. */
 const CHAVE_VARRER = 'treinador-varredura-v1';
 let modoVarrer = false, varrendo = false, achados = new Set();
 try { modoVarrer = localStorage.getItem(CHAVE_VARRER) === '1'; } catch(e){}
@@ -10,6 +10,22 @@ function forcados(j){
   for (const m of j.moves({verbose: true}))
     if ((m.captured || /[+#]/.test(m.san)) && !vistos.has(chaveLance(m))) vistos.set(chaveLance(m), m);
   return [...vistos.values()];
+}
+
+// Saldo do lance na casa em que ele cai, com as retomadas dos dois lados (a peça mais barata captura primeiro).
+function saldoNaCasa(j, m){
+  j.move(m);
+  const v = j.in_checkmate() ? 100 : (m.captured ? VALOR[m.captured] : 0) + (m.promotion ? 8 : 0);
+  const volta = v < 100 && quemRetoma(j, m.to), r = volta ? Math.max(0, saldoNaCasa(j, volta)) : 0;
+  j.undo();
+  return v - r;
+}
+const quemRetoma = (j, casa) => j.moves({verbose: true}).filter(x => x.to === casa && x.captured).sort((a, b) => VALOR[a.piece] - VALOR[b.piece])[0];
+// Sacrifício que é solução do problema também vale.
+const valeAPena = (j, m, aceitos = []) => aceitos.some(a => a.slice(0, 4) === chaveLance(m)) || saldoNaCasa(j, m) >= 0;
+function porQueNaoVale(j, m){
+  j.move(m); const r = quemRetoma(j, m.to); j.undo();
+  return `${m.san}: ${NOME[r.piece]} captura ${NOME[m.piece]}${m.captured ? ` e você só leva ${UM[m.captured]}` : ''}`;
 }
 
 function desenharSetas(lances){  // [{from, to, cor}]
@@ -28,7 +44,7 @@ const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 
 function comecarVarredura(){
   varrendo = modoVarrer; achados = new Set();
-  if (varrendo) $('pz-titulo').textContent = `${virado ? 'Pretas' : 'Brancas'}: marque as capturas e xeques.`;
+  if (varrendo) $('pz-titulo').textContent = `${virado ? 'Pretas' : 'Brancas'}: marque as capturas e os xeques que valem a pena.`;
 }
 function marcarAchado(mv){
   sel = null; marcar();
@@ -36,20 +52,23 @@ function marcarAchado(mv){
     som('erro'); fb('', `${mv.san} não captura nem dá xeque. Continue procurando.`); return;
   }
   const novo = !achados.has(chaveLance(mv));
-  achados.add(chaveLance(mv));
+  if (novo) achados.add(chaveLance(mv)); else achados.delete(chaveLance(mv));
   desenharSetas(setasAchadas());
   if (novo) som(mv.captured ? 'captura' : 'xeque');
-  fb('', `${plural(achados.size, 'marcado', 'marcados')}. ${novo ? mv.san + ' vale.' : mv.san + ' já estava marcado.'} Quando não houver mais, toque em Terminei.`);
+  fb('', `${plural(achados.size, 'marcado', 'marcados')}. ${novo ? `Para tirar ${mv.san}, faça o lance de novo.` : `${mv.san} saiu.`} Quando não houver mais, toque em Terminei.`);
 }
 function terminarVarredura(){
-  const todos = forcados(jogo), faltou = todos.filter(m => !achados.has(chaveLance(m)));
+  const todos = forcados(jogo), bons = todos.filter(m => valeAPena(jogo, m, atual.aceitos)), marcado = m => achados.has(chaveLance(m));
+  const faltou = bons.filter(m => !marcado(m)), ruins = todos.filter(m => marcado(m) && !bons.includes(m)), certos = bons.length - faltou.length;
   varrendo = false; sel = null; marcar();
-  desenharSetas(setasAchadas().concat(faltou.map(m => ({...m, cor: 'faltou'}))));
-  const lado = virado ? 'pretas' : 'brancas';
-  $('pz-titulo').textContent = `Agora ache o melhor lance das ${lado}.`;
-  if (!todos.length) fb(achados.size ? '' : 'ok', 'Certo: aqui não há captura nem xeque.');
-  else if (!faltou.length) fb('ok', `Varredura completa: ${todos.length} de ${todos.length}.`);
-  else fb('bad', `Você marcou ${todos.length - faltou.length} de ${todos.length}. Faltou: ${faltou.map(m => m.san).join(', ')}.`);
+  desenharSetas([...ruins.map(m => ({...m, cor: 'ruim'})), ...faltou.map(m => ({...m, cor: 'faltou'})), ...bons.filter(marcado).map(m => ({...m, cor: 'achou'}))]);
+  $('pz-titulo').textContent = `Agora ache o melhor lance das ${virado ? 'pretas' : 'brancas'}.`;
+  const t = [];
+  if (!todos.length) t.push('Aqui não há captura nem xeque.');
+  else if (!bons.length) t.push('Aqui nenhuma captura ou xeque vale a pena: todos entregam material.');
+  else t.push(`Você achou ${certos} de ${bons.length}.${faltou.length ? ` Faltou: ${faltou.map(m => m.san).join(', ')}.` : ''}`);
+  if (ruins.length) t.push(`Em cinza, os que perdem material. ${ruins.map(m => porQueNaoVale(jogo, m)).join('. ')}.`);
+  fb(faltou.length ? 'bad' : ruins.length ? '' : 'ok', t.join(' '));
   som(faltou.length ? 'erro' : 'certo');
   botoes();
 }
@@ -60,6 +79,7 @@ function mostrarModo(){
 function iniciarVarredura(){
   document.querySelectorAll('#modo button').forEach(b => b.onclick = () => {
     if (tocando) return;
+    if (se) seSair();
     if (b.dataset.modo === 'relampago'){ if (!relamp) relAbrir(); return; }
     modoVarrer = b.dataset.modo === 'varrer';
     try { localStorage.setItem(CHAVE_VARRER, modoVarrer ? '1' : '0'); } catch(e){}

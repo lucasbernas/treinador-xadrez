@@ -24,6 +24,12 @@ igual(t.ideiasDoLance(fen('e4 e5 Bc4 Nf6 d3 d5 exd5'), 'Nxd5', {to: 'd5', captur
 assert.strictEqual(t.veredito({cp: 30}, {cp: 20}).txt, 'Ótimo lance');
 assert.strictEqual(t.veredito({cp: 30}, {cp: -400}).txt, 'Erro grave');
 assert.strictEqual(t.veredito({cp: 900}, {cp: 500}).txt, 'Continua ganhando, mas havia melhor');
+assert.strictEqual(t.veredito({cp: -390}, {cp: -440}).txt, 'Não piora muito, mas a posição já era ruim');
+{ // Num problema: parte da posição do jogo e reconhece a solução e o lance da partida
+  const fen0 = '1k1r3r/p2n2b1/1pQ2ppn/4p2p/4P3/2N2N1P/PPPB1P2/2K2B1R w - - 1 22', pz = {aceitos: ['c3b5', 'c6d6'], melhor: 'Nb5', jogado: 'Ba6'};
+  const ver = san => { const j = new t.Chess(fen0); j.move(san); const r = j.moves()[0]; return t.seTexto({antesFen: fen0, fim: j.fen(), san, meu: true, cor: 'w', antes: {nota: {cp: 900}, pv: ['Nb5']}, depois: {nota: {cp: -500}, pv: [r]}, lances: [san], fen0, pz}).p.join(' '); };
+  assert.match(ver('Qd6+'), /ótimo lance.*É uma das soluções/); assert.match(ver('Ba6'), /Foi o que você jogou.*Melhor era <b>Nb5/);
+}
 assert.strictEqual(t.veredito({cp: 0}, {mate: -2}).txt, 'Leva mate');
 assert.strictEqual(t.quemEsta({mate: -2}), 'Ele tem mate em 2.');
 

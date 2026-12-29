@@ -3,7 +3,7 @@ const CHAVE_TELA = 'treinador-tela-v1';
 const TELA_VALE = 12 * 3600 * 1000;  // depois disso, começa do início
 
 function salvarTela(){
-  const p = relamp ? {} : abLigada ? abGuardado : {atual, tentativas, resolvido};
+  const p = relamp ? {} : abLigada ? abGuardado : {atual, tentativas, resolvido: resolvido || !!se?.pz};
   const t = {
     em: Date.now(), aba: document.querySelector('nav button.on').dataset.tab, y: scrollY, filtro, pulados: [...pulados],
     problema: p.atual && !p.resolvido ? {id: p.atual.id, tentativas: p.tentativas, varrendo, achados: [...achados]} : null,
