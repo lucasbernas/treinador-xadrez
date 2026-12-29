@@ -10,7 +10,7 @@ Atualizado em 29/12/2026. Leia junto com `CLAUDE.md` (regras do projeto) e `docs
 - O GitHub Actions analisa as partidas novas e publica todo dia às 06:17, 12:17, 18:17 e 23:17 (o GitHub pode atrasar ou pular um horário), e também a cada push.
 
 ## Situação agora
-Versão no ar: **v11** (29/12), com tudo publicado.
+Versão no ar: **v12** (29/12), com tudo publicado.
 - **Treinar:** problemas com repetição espaçada, varredura das capturas e xeques que valem a pena (os que entregam material aparecem em cinza, com o motivo), captura relâmpago de 3 minutos com recorde e revisão dos momentos decisivos da última partida.
 - **Aberturas:** 66 linhas em 6 blocos, próxima linha nova em destaque e aviso de onde as partidas saíram do repertório. Linha já aprendida e errada em partida volta para a revisão do dia.
 - **E se?:** dentro de uma linha, ou em um problema ou revisão depois de resolvido, testa outro lance seu ou dele. O Stockfish roda no próprio aparelho (também sem internet, depois da primeira vez) e o app explica em frases prontas, com plano e o botão "Copiar pergunta" para levar a dúvida ao Claude.
@@ -18,7 +18,7 @@ Versão no ar: **v11** (29/12), com tudo publicado.
 - **Ouvir:** 6 aulas, as 8 regras, resumo falado da última partida e 7 podcasts. Os áudios podem ser guardados no aparelho e tocam sem internet.
 - **Geral:** layout próprio para computador (a partir de 1100 px), sequência de dias, tabuleiros, sons, uso offline, sincronização por Gist e volta de onde parou.
 
-**Falta confirmar com o Lucas:** se o "E se?" responde rápido no celular dele. Também se os áudios continuam tocando no celular dele com a tela apagada e se um puxa o outro. No computador, inclusive sem internet, funcionou.
+O "E se?" responde rápido no celular dele (confirmado em 29/12). **Falta confirmar com o Lucas:** se os áudios continuam tocando no celular dele com a tela apagada e se um puxa o outro. No computador, inclusive sem internet, funcionou.
 
 ## Continuar no PC de casa
 1. Espere o Google Drive terminar de sincronizar. **Não trabalhe nos dois PCs ao mesmo tempo:** a pasta `.git` está dentro do Drive e pode se corromper. Se isso acontecer, clone o repositório em uma pasta nova, fora do Drive.
@@ -59,7 +59,7 @@ Versão no ar: **v11** (29/12), com tudo publicado.
 ## Áudios
 - Os textos das aulas ficam em `treinador/aulas/*.txt`. Depois de mudar, rode `python -m treinador audio` e faça commit do MP3 novo: o nome do arquivo muda junto com o texto.
 - O resumo da partida é gerado pelo GitHub a cada publicação e não vai para o git. Neste PC, `python -m treinador audio` gera o seu.
-- A voz (`edge-tts`, da Microsoft, gratuita e sem chave) às vezes não responde. São 4 tentativas; se todas falharem, só aquele áudio fica fora da lista.
+- A voz (`edge-tts`, da Microsoft, gratuita e sem chave) às vezes não responde. São 5 tentativas por pedaço; se falhar, o app usa a outra voz ou a gravação anterior da aula.
 
 ## Mapa do app (`site/`)
 | Arquivo | O que faz |

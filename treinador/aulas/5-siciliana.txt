@@ -7,7 +7,7 @@ O primeiro passo é o cavalo da dama, e não o cavalo do rei. Ele protege o peã
 
 O segundo passo é avançar o peão do bispo do rei, duas casas. Ele controla o centro e ganha espaço na ala do rei. Só depois vem o cavalo do rei. A ordem importa: primeiro o peão, depois o cavalo, senão o cavalo tapa o peão.
 
-O terceiro passo é o coração do plano. O bispo do rei sai e mira o cavalo da dama dele. E você está disposto a trocar o bispo por esse cavalo. Por quê? Porque, quando ele retoma com o peão, os peões dele ficam dobrados, um na frente do outro. Peões dobrados se defendem mal, e o da frente vira um alvo para o jogo inteiro.
+O terceiro passo é o coração do plano. O bispo do rei sai e mira o cavalo da dama dele. E você está disposto a trocar o bispo por esse cavalo, porque, quando ele retoma com o peão, os peões dele ficam dobrados, um na frente do outro. Peões dobrados se defendem mal, e o da frente vira um alvo para o jogo inteiro.
 
 Então o plano tem duas fases. Fase um: trocar o bispo pelo cavalo e dobrar os peões. Fase dois: travar esses peões e atacar o da frente, com cavalo, bispo e o que mais couber.
 

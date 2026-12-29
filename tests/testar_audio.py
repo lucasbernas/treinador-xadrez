@@ -20,6 +20,9 @@ for p in partidas:
     assert not re.search(r"[a-h][1-8]|[+#()=]|\.\.|  ", t), (p["id"], t)
 for _, titulo, _, t in audio.roteiros()[1:]:
     assert not audio.LANCE.search(t), (titulo, "aula não deve ditar lances")
+    # Uma palavra sozinha que existe em outra língua faz a Thalita trocar de idioma.
+    assert not re.search(r"(^|[.!?]\s)(Capture|Por quê|Lance \w+)[.!?]", t), (titulo, "junte essa frase curta com a vizinha")
+    assert "\n\n".join(audio.pedacos(t)) == t and max(map(len, audio.pedacos(t))) < 1200, titulo
 print(f"ok: fala dos lances e resumo de {len(partidas)} partidas\n")
 import random
 for p in [partidas[0], *random.Random(3).sample(partidas, 3)]:

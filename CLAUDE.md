@@ -6,7 +6,7 @@ Projeto pessoal de treino de xadrez. O usuário é **TankeKnight** (antes lucasb
 - `python -m treinador atualizar`: baixa as partidas pela API pública do Chess.com, analisa as novas com o Stockfish (cache em `data/cache/`) e gera `site/data/*.json`.
 - `python -m treinador atualizar --offline --pgn tests/exemplo`: roda sem internet, com as 12 partidas de exemplo.
 - `python -m treinador raio-x`: mostra o raio-X no terminal.
-- `python -m treinador audio`: gera os áudios da aba Ouvir (voz `edge-tts`): aulas, regras e resumo da última partida.
+- `python -m treinador audio`: gera os áudios da aba Ouvir (`edge-tts`, vozes Thalita e Antonio): aulas, regras e resumo da última partida.
 - `python -m treinador servir`: abre o app em http://localhost:8000.
 - `site/` é o app mobile (PWA, HTML/JS puro, sem build). As bibliotecas ficam em `site/vendor/`.
 - `.github/workflows/atualizar.yml` roda tudo 4 vezes por dia (06:17, 12:17, 18:17 e 23:17) e publica no GitHub Pages.
@@ -24,6 +24,8 @@ Projeto pessoal de treino de xadrez. O usuário é **TankeKnight** (antes lucasb
 ## Áudios (aba Ouvir)
 - Os textos ficam em `treinador/aulas/*.txt` (1ª linha título, 2ª subtítulo, depois o texto). São para ouvir dirigindo: explique ideias, não dite lances nem posições. Se uma ideia do repertório mudar, mude a aula também.
 - O resumo da última partida sai de `treinador/audio.py` e é refeito a cada publicação (não vai para o git). O texto enviado à voz não leva nomes de jogadores.
+- Duas vozes (`VOZES` em `treinador/audio.py`), escolhidas na aba Ouvir. A Thalita, padrão, adivinha o idioma frase a frase: não deixe palavra sozinha que exista em outra língua ("Capture.", "Lance sete."); junte com a frase vizinha.
+- Se uma voz falhar, o resumo toca na outra e a aula fica com a gravação anterior.
 - Depois de mexer: `python tests/testar_audio.py` e `python -m treinador audio`.
 
 ## Categorias de erro (o coração do projeto)

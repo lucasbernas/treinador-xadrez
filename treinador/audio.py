@@ -8,14 +8,19 @@ import datetime as dt
 import hashlib
 import json
 import re
+import tempfile
+from pathlib import Path
 
 from . import config
 
-VOZ = "pt-BR-AntonioNeural"
+# A primeira é a padrão. O nome do arquivo do Antonio não leva a voz, para as aulas já gravadas continuarem valendo.
+VOZES = {"thalita": ("Thalita", "pt-BR-ThalitaMultilingualNeural"), "antonio": ("Antonio", "pt-BR-AntonioNeural")}
 RITMO = "-4%"
 PASTA = config.RAIZ / "site" / "audio"
 AULAS = config.RAIZ / "treinador" / "aulas"
-TENTATIVAS = 4  # o serviço às vezes recusa ou trava
+TENTATIVAS = 5  # o serviço às vezes recusa ou trava
+RASCUNHO = Path(tempfile.gettempdir()) / "treinador-voz"  # pedaços já gravados: se faltar um, a próxima vez só pede esse
+PEDACO = 700  # letras por pedido: texto longo falha mais na voz nova
 BYTES_POR_SEGUNDO = 6000  # MP3 de 48 kbps constantes
 
 LETRA = dict(a="á", b="bê", c="cê", d="dê", e="é", f="éfe", g="gê", h="agá")
@@ -60,8 +65,9 @@ def momento(e: dict) -> str:
         t = re.sub(r"^Com \S+, ", "", t)
     t = re.sub(r"ele tinha mate começando com (\S+)#", r"ele dava mate com \1", t)
     t = re.sub(r"(^|Depois de |[Jj]ogou |certo era |Melhor era |começando com )([a-h][1-8])\b", r"\1peão em \2", t)
-    t = falar(t)  # antes da maiúscula: "Exf5" não seria lido como lance
-    return f"Lance {e['lance']}. {t[0].upper()}{t[1:]}"
+    t = falar(t)
+    # Uma frase só: a Thalita adivinha o idioma frase a frase, e "Lance sete." sozinho sai em francês.
+    return f"No lance {e['lance']}, {t[0].lower()}{t[1:]}"
 
 
 def fim(p: dict) -> str:
@@ -103,21 +109,47 @@ def resumo(p: dict) -> str:
     return "\n\n".join(f)
 
 
-async def gravar(texto: str, destino) -> None:
+def pedacos(texto: str) -> list:
+    """Junta parágrafos inteiros até o tamanho de um pedido."""
+    r = []
+    for p in texto.split("\n\n"):
+        if r and len(r[-1]) + len(p) < PEDACO:
+            r[-1] += "\n\n" + p
+        else:
+            r.append(p)
+    return r
+
+
+async def falar_pedaco(texto: str, voz: str, vagas) -> bytes:
     import edge_tts
-    parcial = destino.with_suffix(".parcial")
+    pronto = RASCUNHO / (hashlib.sha1((voz + RITMO + texto).encode()).hexdigest() + ".mp3")
+    if pronto.exists():
+        return pronto.read_bytes()
+
+    async def pedir():
+        return b"".join([c["data"] async for c in edge_tts.Communicate(texto, voz, rate=RITMO).stream() if c["type"] == "audio"])
     for tentativa in range(TENTATIVAS):
         try:
-            await asyncio.wait_for(edge_tts.Communicate(texto, VOZ, rate=RITMO).save(str(parcial)), 150)
-            if parcial.stat().st_size < 10_000:
-                raise RuntimeError("áudio vazio")
-            parcial.replace(destino)
-            return
+            async with vagas:
+                som = await asyncio.wait_for(pedir(), 40)
+            if len(som) < len(texto) * 200:  # a fala normal dá uns 400 bytes por letra
+                raise RuntimeError("áudio incompleto")
+            RASCUNHO.mkdir(exist_ok=True)
+            pronto.write_bytes(som)
+            return som
         except Exception:
-            parcial.unlink(missing_ok=True)
             if tentativa == TENTATIVAS - 1:
                 raise
-            await asyncio.sleep(5 * (tentativa + 1))
+            await asyncio.sleep(3 * (tentativa + 1))
+
+
+async def gravar(texto: str, voz: str, destino, vagas) -> None:
+    # MP3 de taxa constante: os pedaços podem ser emendados direto.
+    partes = await asyncio.gather(*(falar_pedaco(p, voz, vagas) for p in pedacos(texto)), return_exceptions=True)
+    for p in partes:  # só depois de todos tentarem, para guardar os que deram certo
+        if isinstance(p, Exception):
+            raise p
+    destino.write_bytes(b"".join(partes))
 
 
 def roteiros() -> list:
@@ -136,23 +168,31 @@ def roteiros() -> list:
 
 async def _gerar() -> list:
     PASTA.mkdir(parents=True, exist_ok=True)
-    itens, vagas = [], asyncio.Semaphore(3)
+    vagas = asyncio.Semaphore(3)
+
+    async def uma_voz(id_, titulo, fala, chave):
+        nome, voz = VOZES[chave]
+        base = id_ if chave == "antonio" else f"{id_}-{chave}"
+        arq = PASTA / f"{base}-{hashlib.sha1((voz + RITMO + fala).encode()).hexdigest()[:8]}.mp3"
+        velhos = [v for v in PASTA.glob(f"{base}-*.mp3") if v != arq and re.fullmatch(re.escape(base) + r"-[0-9a-f]{8}\.mp3", v.name)]
+        if not arq.exists():
+            try:
+                await gravar(fala, voz, arq, vagas)
+            except Exception as e:
+                print(f"  {titulo} ({nome}): não saiu ({type(e).__name__}: {e})")
+                if id_ == "partida" or not velhos:
+                    return None  # o app usa a outra voz
+                arq = velhos.pop()  # aula: a gravação anterior, com o texto um pouco mais antigo, ainda serve
+        for velho in velhos:
+            velho.unlink()
+        return {"arq": f"audio/{arq.name}", "seg": round(arq.stat().st_size / BYTES_POR_SEGUNDO)}
 
     async def um(id_, titulo, sub, texto):
         fala = falar(texto)
-        arq = PASTA / f"{id_}-{hashlib.sha1((VOZ + RITMO + fala).encode()).hexdigest()[:8]}.mp3"
-        if not arq.exists():
-            async with vagas:
-                try:
-                    await gravar(fala, arq)
-                except Exception as e:  # sem voz hoje: os outros áudios continuam
-                    print(f"  {titulo}: não saiu ({type(e).__name__}: {e})")
-                    return None
-        for velho in PASTA.glob(f"{id_}-*.mp3"):
-            if velho != arq and re.fullmatch(re.escape(id_) + r"-[0-9a-f]{8}\.mp3", velho.name):
-                velho.unlink()
-        return {"id": id_, "titulo": titulo, "sub": sub, "arq": f"audio/{arq.name}",
-                "seg": round(arq.stat().st_size / BYTES_POR_SEGUNDO)}
+        r = await asyncio.gather(*(uma_voz(id_, titulo, fala, c) for c in VOZES))
+        vozes = {c: v for c, v in zip(VOZES, r) if v}
+        # arq e seg soltos são da primeira voz que saiu: é o que toca se faltar a escolhida.
+        return {"id": id_, "titulo": titulo, "sub": sub, **next(iter(vozes.values())), "vozes": vozes} if vozes else None
 
     itens = await asyncio.gather(*(um(*r) for r in roteiros()))
     return [i for i in itens if i]
@@ -162,5 +202,5 @@ def gerar() -> list:
     itens = asyncio.run(_gerar())
     (config.PASTA_SITE_DADOS / "audio.json").write_text(json.dumps(itens, ensure_ascii=False), encoding="utf-8")
     for i in itens:
-        print(f"  {i['seg'] // 60}:{i['seg'] % 60:02d}  {i['titulo']}")
+        print(f"  {i['seg'] // 60}:{i['seg'] % 60:02d}  {i['titulo']} ({', '.join(VOZES[c][0] for c in i['vozes'])})")
     return itens

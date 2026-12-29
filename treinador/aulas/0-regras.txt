@@ -9,9 +9,9 @@ Regra dois: levou xeque, não saia correndo com o rei. Primeiro, veja se dá par
 
 Regra três: peão também captura. Quando procurar capturas, inclua os peões. Você já deixou passar várias peças de graça porque só olhou para as peças grandes.
 
-Regra quatro, de brancas, na Abertura do Bispo: se ele avançar o peão da dama para o centro, atacando o seu bispo, capture esse peão com o seu peão do rei. Não recue o bispo. Capture.
+Regra quatro, de brancas, na Abertura do Bispo: se ele avançar o peão da dama para o centro, atacando o seu bispo, capture esse peão com o seu peão do rei. Em vez de recuar o bispo, capture o peão.
 
-Regra cinco, de pretas: você tem o peão do rei no centro, e as brancas avançam o peão da dama ao lado dele. Capture esse peão. Não defenda. Capture.
+Regra cinco, de pretas: você tem o peão do rei no centro, e as brancas avançam o peão da dama ao lado dele. Capture esse peão, em vez de defender o seu.
 
 Regra seis: se ele mexer cedo o peão da frente do bispo do rei, o rei dele fica exposto na diagonal. Um xeque de dama por ali costuma ser forte. Mas nada de xadrez da esperança. Antes de armar qualquer coisa, pergunte: e se ele responder certo?
 
