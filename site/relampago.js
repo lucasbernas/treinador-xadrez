@@ -69,7 +69,7 @@ function relFim(){
   $('pz-fila').textContent = 'Fim'; $('pz-barra').style.width = '0';
   relPainel(pontos > antes ? `Novo recorde: ${pontos}!` : `${plural(pontos, 'posição certa', 'posições certas')}.`,
     `<p>Errou ${errados.length}. Recorde: ${Math.max(antes, pontos)}.</p>${errados.length ? `<button id="b-relrev" style="width:100%;margin-top:14px">Rever ${errados.length === 1 ? 'a que errei' : 'as que errei'}</button>` : ''}`, 'Jogar de novo', relComecar);
-  if (errados.length) $('b-relrev').onclick = () => comecarRevisao('Erros do relâmpago', errados.slice(0, 10));
+  if (errados.length) $('b-relrev').onclick = () => comecarRevisao('Erros do relâmpago', errados.slice(0, 10), true);
 }
 function relSair(seguir = true){
   clearInterval(relamp?.relogio); relamp = null; atual = null; modoTela();

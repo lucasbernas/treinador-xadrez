@@ -1,7 +1,7 @@
 /* Revisão da última partida e comparação das partidas com o repertório de aberturas. */
 
 /* ---------- Revisão ---------- */
-let revisao = null;  // {titulo, ids, certos: [], feitos: []}
+let revisao = null;  // {titulo, ids, certos: [], feitos: [], direto: sem varredura antes}
 const LICOES = {
   captura_perdida: 'Antes de cada lance, olhe todas as suas capturas e xeques, inclusive de peão.',
   ameaca_perdida: 'Antes de soltar a peça, pergunte: o que ele captura ou ataca depois disso?',
@@ -36,10 +36,10 @@ async function reverPartida(id){
   await aba('treinar');
   comecarRevisao(p.resultado === 'vitoria' ? `Vitória contra ${p.adversario}` : `Partida contra ${p.adversario}`, momentos(p).map(e => e.id));
 }
-function comecarRevisao(titulo, ids){
+function comecarRevisao(titulo, ids, direto = false){
   if (tocando) return;
   if (relamp) relSair(false);
-  revisao = {titulo, ids, certos: [], feitos: []};
+  revisao = {titulo, ids, certos: [], feitos: [], direto};
   modoTela(); scrollTo(0, 0); proximo();
 }
 function sairRevisao(){ if (tocando) return; revisao = null; modoTela(); proximo(); }

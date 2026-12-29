@@ -43,7 +43,7 @@ const setasAchadas = () => forcados(jogo).filter(m => achados.has(chaveLance(m))
 const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 
 function comecarVarredura(){
-  varrendo = modoVarrer; achados = new Set();
+  varrendo = modoVarrer && !revisao?.direto; achados = new Set();
   if (varrendo) $('pz-titulo').textContent = `${virado ? 'Pretas' : 'Brancas'}: marque as capturas e os xeques que valem a pena.`;
 }
 function marcarAchado(mv){

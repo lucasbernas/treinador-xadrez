@@ -149,6 +149,7 @@ function abrirProblema(p){
   $('pz-cat').innerHTML = `<span style="color:${CORES[atual.categoria]}">●</span> ${esc(D.resumo.categorias[atual.categoria])}`;
   $('pz-titulo').textContent = `Você joga de ${virado ? 'pretas' : 'brancas'}. Ache o melhor lance.`;
   if (revisao){ const g = partidaDe(p.id), e = g?.erros[+p.id.slice(p.id.lastIndexOf('-') + 1)]; if (e) $('pz-titulo').textContent = `Lance ${e.lance}, você de ${virado ? 'pretas' : 'brancas'}. O que era melhor?`; }
+  if (revisao?.direto) $('pz-titulo').textContent = `${virado ? 'Pretas' : 'Brancas'}: ache a captura ou o xeque certo.`;
   comecarVarredura();
   $('pz-fb').innerHTML = '';
   desenhar(); botoes();
