@@ -1,0 +1,57 @@
+{
+ "id": "54dfe005-0333-11f2-a6ce-354c9f01000f",
+ "link": "https://www.chess.com/game/live/54dfe005-0333-11f2-a6ce-354c9f01000f",
+ "data": "2026-12-29",
+ "cor": "brancas",
+ "adversario": "pen0_0",
+ "meu_rating": 446,
+ "rating_adv": 481,
+ "resultado": "derrota",
+ "termino": "pen0_0 won on time",
+ "abertura": "Nimzowitsch Defense",
+ "lances": 44,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": true,
+ "tempo_final": 4.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 7,
+   "jogado": "exf5",
+   "melhor": "Bg5",
+   "melhor_uci": "c1g5",
+   "linha": "7. Bg5 Ne7 8. Bxf6 Bxf6 9. Qh5",
+   "resposta": "d5",
+   "antes": 27,
+   "depois": -127,
+   "perda": 154,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1bqk2r/pppp1pbp/2n2n2/4pp2/2B1P3/2NP4/PPP3PP/R1BQK1NR w KQkq - 0 7",
+   "explicacao": "exf5 piorou sua posição. Melhor era Bg5 (7. Bg5 Ne7 8. Bxf6 Bxf6 9. Qh5).",
+   "aceitos": [
+    "c1g5"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Rf1",
+   "melhor": "Qh6",
+   "melhor_uci": "h5h6",
+   "linha": "14. Qh6 Bxd1 15. Qxf6 Bh5 16. Nf3",
+   "resposta": "Bxh5",
+   "antes": -387,
+   "depois": -657,
+   "perda": 270,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2kr3r/pppq1p1p/2n2b2/1N2p2Q/3p2b1/1B1P4/PPP3PP/2KR2NR w - - 4 14",
+   "explicacao": "Depois de Rf1, o bispo dele tomava a dama (Bxh5). Pergunte sempre: o que ele ameaça? O certo era Qh6.",
+   "aceitos": [
+    "h5h6"
+   ]
+  }
+ ]
+}

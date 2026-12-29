@@ -1,0 +1,98 @@
+{
+ "id": "06424748-0315-11f2-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/06424748-0315-11f2-ba94-bc037701000f",
+ "data": "2026-12-28",
+ "cor": "brancas",
+ "adversario": "dictatdor",
+ "meu_rating": 454,
+ "rating_adv": 450,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Vienna Game Max Lange Defense 3.Bc4",
+ "lances": 27,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 138.3,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "Nf3",
+   "melhor": "fxe5",
+   "melhor_uci": "f4e5",
+   "linha": "6. fxe5 d5 7. Nxd5 Nxd5 8. Bxd5",
+   "resposta": "d6",
+   "antes": 147,
+   "depois": -15,
+   "perda": 162,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqk2r/pppp1ppp/5n2/2b1p3/2BnPP2/2NP4/PPP3PP/R1BQK1NR w KQkq - 1 6",
+   "explicacao": "Com fxe5, seu peão tomava o peão em e5. Você jogou Nf3 e deixou passar.",
+   "aceitos": [
+    "f4e5"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Qg3",
+   "melhor": "e5",
+   "melhor_uci": "e4e5",
+   "linha": "9. e5 d5 10. Nxd5 Nxd5 11. Qxd5",
+   "resposta": "Nh5",
+   "antes": 162,
+   "depois": -52,
+   "perda": 214,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1bq1rk1/pppp1ppp/5n2/2b5/2B1PB2/2NP1Q2/PPP3PP/R3K2R w KQ - 1 9",
+   "explicacao": "Qg3 piorou sua posição. Melhor era e5 (9. e5 d5 10. Nxd5 Nxd5 11. Qxd5).",
+   "aceitos": [
+    "e1c1",
+    "h2h3",
+    "e4e5"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Nf6+",
+   "melhor": "Bc7",
+   "melhor_uci": "f4c7",
+   "linha": "12. Bc7 Qe8 13. c3 d5 14. Bxd5",
+   "resposta": "Qxf6",
+   "antes": 536,
+   "depois": 99,
+   "perda": 437,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1bq1rk1/pp1p1ppp/8/2p5/2BbNB2/3P2Q1/PPP3PP/2KR3R w - - 0 12",
+   "explicacao": "Depois de Nf6+, a dama dele tomava o cavalo (Qxf6). Pergunte sempre: o que ele ameaça? O certo era Bc7.",
+   "aceitos": [
+    "f4c7",
+    "f4d6"
+   ]
+  },
+  {
+   "lance": 25,
+   "jogado": "Qc6",
+   "melhor": "Qxd7",
+   "melhor_uci": "b7d7",
+   "linha": "25. Qxd7 Qa8 26. Ref1 h6 27. Rf8+",
+   "resposta": "Kg8",
+   "antes": 1069,
+   "depois": 779,
+   "perda": 290,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4q2k/pQ1r2pp/8/2P2R2/8/4B3/PPP3PP/2K1R3 w - - 1 25",
+   "explicacao": "Com Qxd7, sua dama tomava a torre em d7. Você jogou Qc6 e deixou passar.",
+   "aceitos": [
+    "b7d7"
+   ]
+  }
+ ]
+}
