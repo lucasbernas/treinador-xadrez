@@ -1,0 +1,197 @@
+{
+ "id": "f62600d1-04a4-11f2-838a-726d7001000f",
+ "link": "https://www.chess.com/game/live/f62600d1-04a4-11f2-838a-726d7001000f",
+ "data": "2026-12-30",
+ "cor": "pretas",
+ "adversario": "GuruBhai0307",
+ "meu_rating": 463,
+ "rating_adv": 448,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won - game abandoned",
+ "abertura": "Undefined",
+ "lances": 35,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 184.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 3,
+   "jogado": "Bc5",
+   "melhor": "d5",
+   "melhor_uci": "d7d5",
+   "linha": "3... d5 4. d4 Qe7 5. Bd3 exd4",
+   "resposta": "d4",
+   "antes": 120,
+   "depois": -40,
+   "perda": 160,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2P2P2/PP1P2PP/RNBQKBNR b KQkq - 0 3",
+   "explicacao": "Bc5 piorou sua posição. Melhor era d5 (3... d5 4. d4 Qe7 5. Bd3 exd4).",
+   "aceitos": [
+    "d7d5",
+    "b8c6"
+   ]
+  },
+  {
+   "lance": 6,
+   "jogado": "Nc6",
+   "melhor": "d5",
+   "melhor_uci": "d7d5",
+   "linha": "6... d5 7. exd5 Bxh3 8. gxh3 a5",
+   "resposta": "Nf2",
+   "antes": 262,
+   "depois": 87,
+   "perda": 175,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbq1rk1/ppppbppp/5n2/4p3/1PB1P3/2P2P1N/P2P2PP/RNBQK2R b KQ - 2 6",
+   "explicacao": "Nc6 piorou sua posição. Melhor era d5 (6... d5 7. exd5 Bxh3 8. gxh3 a5).",
+   "aceitos": [
+    "a7a5",
+    "d7d5"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Qxd6",
+   "melhor": "cxd6",
+   "melhor_uci": "c7d6",
+   "linha": "9... cxd6 10. Ne4 Nh5 11. Bb3 a5",
+   "resposta": "Nxf7",
+   "antes": 224,
+   "depois": -60,
+   "perda": 284,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbq1rk1/ppp1bppp/3P1n2/4p1N1/1PB5/2P2P2/P2P2PP/RNBQK2R b KQ - 0 9",
+   "explicacao": "Com cxd6, seu peão tomava o peão em d6. Você jogou Qxd6 e deixou passar.",
+   "aceitos": [
+    "c7d6"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "Qc6",
+   "melhor": "Rxf7",
+   "melhor_uci": "f8f7",
+   "linha": "10... Rxf7 11. Qb3 Kh8 12. Bxf7 e4",
+   "resposta": "Nxe5+",
+   "antes": -77,
+   "depois": -546,
+   "perda": 469,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnb2rk1/ppp1bNpp/3q1n2/4p3/1PB5/2P2P2/P2P2PP/RNBQK2R b KQ - 0 10",
+   "explicacao": "Com Rxf7, sua torre tomava o cavalo em f7. Você jogou Qc6 e deixou passar.",
+   "aceitos": [
+    "f8f7"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Kh8",
+   "melhor": "Qxb3",
+   "melhor_uci": "d5b3",
+   "linha": "14... Qxb3 15. axb3 Bxb7 16. O-O Nc6",
+   "resposta": "Qxd5",
+   "antes": 625,
+   "depois": 466,
+   "perda": 159,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rnb2rk1/pNp1b1pp/5n2/3q4/1P2p3/NQP2P2/P2P2PP/R1B1K2R b KQ - 1 14",
+   "explicacao": "Com Qxb3, sua dama tomava a dama em b3. Você jogou Kh8 e deixou passar.",
+   "aceitos": [
+    "d5b3",
+    "e4f3"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Bh4+",
+   "melhor": "Bxb7",
+   "melhor_uci": "c8b7",
+   "linha": "17... Bxb7 18. d4 Nd3+ 19. Kd2 Nxc1",
+   "resposta": "g3",
+   "antes": 612,
+   "depois": 401,
+   "perda": 211,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rnb2r1k/pNp1b1pp/8/8/1P2Pn2/N1P5/P2P2PP/R1B1K1R1 b Q - 2 17",
+   "explicacao": "Com Bxb7, seu bispo tomava o cavalo em b7. Você jogou Bh4+ e deixou passar.",
+   "aceitos": [
+    "c8b7",
+    "f4d3"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Rf2+",
+   "melhor": "Bxb7",
+   "melhor_uci": "c8b7",
+   "linha": "19... Bxb7 20. Kxd3 Be7 21. Ke3 Bg5+",
+   "resposta": "Kxd3",
+   "antes": 348,
+   "depois": -27,
+   "perda": 375,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rnb2r1k/pNp3pp/8/8/1P2P2b/N1Pn2P1/P2PK2P/R1B3R1 b - - 2 19",
+   "explicacao": "Com Bxb7, seu bispo tomava o cavalo em b7. Você jogou Rf2+ e deixou passar.",
+   "aceitos": [
+    "c8b7",
+    "h4e7"
+   ]
+  },
+  {
+   "lance": 29,
+   "jogado": "gxf6",
+   "melhor": "Rf2+",
+   "melhor_uci": "g2f2",
+   "linha": "29... Rf2+ 30. Kg5 gxf6+ 31. Kh6 Rh2",
+   "resposta": "Ne3",
+   "antes": 761,
+   "depois": 440,
+   "perda": 321,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "7k/p1p3pp/5P2/7b/1PNP1K2/2P3P1/P5r1/R1B1r3 b - - 1 29",
+   "explicacao": "Com Rf2+, sua torre dava xeque em f2. Você jogou gxf6 e deixou passar.",
+   "aceitos": [
+    "g2f2"
+   ]
+  },
+  {
+   "lance": 32,
+   "jogado": "Rf5+",
+   "melhor": "Be8",
+   "melhor_uci": "g6e8",
+   "linha": "32... Be8 33. Kc5 Rf3 34. Nd5 c6",
+   "resposta": "Nxf5",
+   "antes": 284,
+   "depois": -292,
+   "perda": 576,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "7k/p1p4p/5pb1/3K4/1P1P4/2P1N1P1/P4r2/R1B1r3 b - - 5 32",
+   "explicacao": "Depois de Rf5+, o cavalo dele tomava a torre (Nxf5). Pergunte sempre: o que ele ameaça? O certo era Be8.",
+   "aceitos": [
+    "f2h2",
+    "g6e8",
+    "f2f3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "453a8c6e-04a0-11f2-924d-f9fbe301000f",
+ "link": "https://www.chess.com/game/live/453a8c6e-04a0-11f2-924d-f9fbe301000f",
+ "data": "2026-12-30",
+ "cor": "brancas",
+ "adversario": "yourdownfall2012",
+ "meu_rating": 447,
+ "rating_adv": 442,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Nimzowitsch Defense Scandinavian Bogoljubov Vehre Variation",
+ "lances": 22,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 424.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 12,
+   "jogado": "Rg1",
+   "melhor": "Qd7#",
+   "melhor_uci": "d1d7",
+   "linha": "12. Qd7#",
+   "resposta": "Qxg1+",
+   "antes": 1500,
+   "depois": 657,
+   "perda": 843,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "r3kb1r/ppp2ppp/8/4p3/6B1/5N2/PPP2Pq1/R1BQKR2 w Qkq - 2 12",
+   "explicacao": "Você tinha mate forçado começando com Qd7# (12. Qd7#). Jogou Rg1.",
+   "aceitos": [
+    "d1d7"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "Bd2",
+   "melhor": "Qa4+",
+   "melhor_uci": "d1a4",
+   "linha": "14. Qa4+ c6 15. Rxg2 h5 16. Bh3",
+   "resposta": "Qxg1+",
+   "antes": 825,
+   "depois": 611,
+   "perda": 214,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "3rk2r/ppp2ppp/8/4p3/1b4B1/2P2N2/PP3Pq1/R1BQK1R1 w Qk - 1 14",
+   "explicacao": "Com Qa4+, sua dama dava xeque em a4. Você jogou Bd2 e deixou passar.",
+   "aceitos": [
+    "d1a4"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Bh3",
+   "melhor": "Qd5+",
+   "melhor_uci": "d2d5",
+   "linha": "20. Qd5+ Kh8 21. Nf7+ Kg8 22. Nh6+",
+   "resposta": "Kh8",
+   "antes": 1500,
+   "depois": 818,
+   "perda": 682,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "5rk1/ppp3pp/8/5pN1/4p1B1/2P5/P2Q1P2/R3K3 w Q - 0 20",
+   "explicacao": "Você tinha mate forçado começando com Qd5+ (20. Qd5+ Kh8 21. Nf7+ Kg8 22. Nh6+). Jogou Bh3.",
+   "aceitos": [
+    "d2d5"
+   ]
+  }
+ ]
+}

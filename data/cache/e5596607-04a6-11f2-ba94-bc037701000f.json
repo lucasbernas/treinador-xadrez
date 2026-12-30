@@ -1,0 +1,96 @@
+{
+ "id": "e5596607-04a6-11f2-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/e5596607-04a6-11f2-ba94-bc037701000f",
+ "data": "2026-12-30",
+ "cor": "brancas",
+ "adversario": "chaves1437873",
+ "meu_rating": 471,
+ "rating_adv": 455,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Caro Kann Defense 2.d4",
+ "lances": 36,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 226.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "Bd4",
+   "melhor": "Nxd5",
+   "melhor_uci": "c3d5",
+   "linha": "9. Nxd5 Be6 10. Nf4 Bc5 11. Nxe6",
+   "resposta": "Bb4",
+   "antes": 327,
+   "depois": 61,
+   "perda": 266,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1bqkb1r/pp3ppp/2n5/3pP3/4n3/2N1BN2/PPP1BPPP/R2QK2R w KQkq - 1 9",
+   "explicacao": "Com Nxd5, seu cavalo tomava o peão em d5. Você jogou Bd4 e deixou passar.",
+   "aceitos": [
+    "c3d5",
+    "c3e4"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "O-O",
+   "melhor": "Nxc5",
+   "melhor_uci": "b3c5",
+   "linha": "13. Nxc5 Qg5 14. Qd2 Qxg2 15. O-O-O",
+   "resposta": "Bb6",
+   "antes": 451,
+   "depois": 55,
+   "perda": 396,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1bq1rk1/pp3ppp/8/2bpP3/8/1NP5/P1P1BPPP/R2QK2R w KQ - 3 13",
+   "explicacao": "Com Nxc5, seu cavalo tomava o bispo em c5. Você jogou O-O e deixou passar.",
+   "aceitos": [
+    "b3c5"
+   ]
+  },
+  {
+   "lance": 14,
+   "jogado": "cxd4",
+   "melhor": "Nxc5",
+   "melhor_uci": "b3c5",
+   "linha": "14. Nxc5 b6 15. Nb3 Bb7 16. Bf3",
+   "resposta": "Ba3",
+   "antes": 510,
+   "depois": 322,
+   "perda": 188,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1bq1rk1/pp3ppp/8/2b1P3/3p4/1NP5/P1P1BPPP/R2Q1RK1 w - - 0 14",
+   "explicacao": "Com Nxc5, seu cavalo tomava o bispo em c5. Você jogou cxd4 e deixou passar.",
+   "aceitos": [
+    "b3c5"
+   ]
+  },
+  {
+   "lance": 17,
+   "jogado": "Nd2",
+   "melhor": "Bxf5",
+   "melhor_uci": "g4f5",
+   "linha": "17. Bxf5 gxf5 18. d5 Kh8 19. Qf3",
+   "resposta": "Bxg4",
+   "antes": 479,
+   "depois": 306,
+   "perda": 173,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2q1rk1/pp2bp1p/6p1/4Pb2/3P2B1/1NP5/P4PPP/R2Q1RK1 w - - 0 17",
+   "explicacao": "Com Bxf5, seu bispo tomava o bispo em f5. Você jogou Nd2 e deixou passar.",
+   "aceitos": [
+    "g4f5"
+   ]
+  }
+ ]
+}
