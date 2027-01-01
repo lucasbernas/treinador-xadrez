@@ -1,0 +1,197 @@
+{
+ "id": "15deff52-0568-11f2-924d-f9fbe301000f",
+ "link": "https://www.chess.com/game/live/15deff52-0568-11f2-924d-f9fbe301000f",
+ "data": "2026-12-31",
+ "cor": "brancas",
+ "adversario": "miguelborbs",
+ "meu_rating": 479,
+ "rating_adv": 461,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "French Defense",
+ "lances": 45,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 361.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 15,
+   "jogado": "Nd5",
+   "melhor": "Bxc6",
+   "melhor_uci": "f3c6",
+   "linha": "15. Bxc6 bxc6 16. b3 Nh5 17. g3",
+   "resposta": "Nxd5",
+   "antes": 59,
+   "depois": -131,
+   "perda": 190,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4rrk1/pp2bppp/2n2n2/2p5/8/2N2B1P/PP1P1PP1/R1B1R1K1 w - - 1 15",
+   "explicacao": "Com Bxc6, seu bispo tomava o cavalo em c6. Você jogou Nd5 e deixou passar.",
+   "aceitos": [
+    "f3c6"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Bxd4",
+   "melhor": "Bxb7",
+   "melhor_uci": "f3b7",
+   "linha": "22. Bxb7 Nc2 23. Rd1 Nb4 24. a3",
+   "resposta": "cxd4",
+   "antes": 171,
+   "depois": 20,
+   "perda": 151,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4r1k1/pp3ppp/3b4/2p5/3n4/1P3B1P/PB1P1PP1/R5K1 w - - 1 22",
+   "explicacao": "Com Bxb7, seu bispo tomava o peão em b7. Você jogou Bxd4 e deixou passar.",
+   "aceitos": [
+    "f3b7"
+   ]
+  },
+  {
+   "lance": 33,
+   "jogado": "b6",
+   "melhor": "bxa6",
+   "melhor_uci": "b5a6",
+   "linha": "33. bxa6 g5 34. a7 gxf4 35. a8=Q+",
+   "resposta": "Ba3",
+   "antes": 721,
+   "depois": 307,
+   "perda": 414,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "6k1/1B4pp/5p2/pP6/P4P2/3p2PP/3P4/2b1K3 w - a6 0 33",
+   "explicacao": "Com bxa6, seu peão tomava en passant em a6. Você jogou b6 e deixou passar.",
+   "aceitos": [
+    "b5a6"
+   ]
+  },
+  {
+   "lance": 38,
+   "jogado": "Qd5+",
+   "melhor": "Qc6+",
+   "melhor_uci": "b7c6",
+   "linha": "38. Qc6+ Ke7 39. Qc7+ Kf8 40. Bd5",
+   "resposta": "Ke7",
+   "antes": 1500,
+   "depois": 1153,
+   "perda": 347,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "8/1Q4pp/3k1p2/p7/P3BP2/b2p2PP/3P4/4K3 w - - 3 38",
+   "explicacao": "Você tinha mate forçado começando com Qc6+ (38. Qc6+ Ke7 39. Qc7+ Kf8 40. Bd5). Jogou Qd5+.",
+   "aceitos": [
+    "b7c6",
+    "b7b6",
+    "b7d5"
+   ]
+  },
+  {
+   "lance": 40,
+   "jogado": "Qd5+",
+   "melhor": "Qb6+",
+   "melhor_uci": "c6b6",
+   "linha": "40. Qb6+ Ke8 41. Bc6+ Kf7 42. Qb3+",
+   "resposta": "Ke8",
+   "antes": 1500,
+   "depois": 933,
+   "perda": 567,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "3k4/6pp/2Q2p2/p7/P3BP2/b2p2PP/3P4/4K3 w - - 7 40",
+   "explicacao": "Você tinha mate forçado começando com Qb6+ (40. Qb6+ Ke8 41. Bc6+ Kf7 42. Qb3+). Jogou Qd5+.",
+   "aceitos": [
+    "c6a8",
+    "c6b6",
+    "c6d5"
+   ]
+  },
+  {
+   "lance": 41,
+   "jogado": "Qxa5",
+   "melhor": "Qb7+",
+   "melhor_uci": "d5b7",
+   "linha": "41. Qb7+ Kd6 42. Qc6+ Ke7 43. Qc7+",
+   "resposta": "f5",
+   "antes": 1500,
+   "depois": 851,
+   "perda": 649,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "8/4k1pp/5p2/p2Q4/P3BP2/b2p2PP/3P4/4K3 w - - 9 41",
+   "explicacao": "Você tinha mate forçado começando com Qb7+ (41. Qb7+ Kd6 42. Qc6+ Ke7 43. Qc7+). Jogou Qxa5.",
+   "aceitos": [
+    "d5b7"
+   ]
+  },
+  {
+   "lance": 42,
+   "jogado": "Qd5+",
+   "melhor": "Qd8+",
+   "melhor_uci": "a5d8",
+   "linha": "42. Qd8+ Kc5 43. Qd5+ Kb6 44. Qc6+",
+   "resposta": "Ke7",
+   "antes": 1500,
+   "depois": 921,
+   "perda": 579,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "8/6pp/3k1p2/Q7/P3BP2/b2p2PP/3P4/4K3 w - - 1 42",
+   "explicacao": "Você tinha mate forçado começando com Qd8+ (42. Qd8+ Kc5 43. Qd5+ Kb6 44. Qc6+). Jogou Qd5+.",
+   "aceitos": [
+    "a5d8"
+   ]
+  },
+  {
+   "lance": 43,
+   "jogado": "a5",
+   "melhor": "Qc6+",
+   "melhor_uci": "d5c6",
+   "linha": "43. Qc6+ Kd8 44. Bxd3 Ke7 45. Bb5",
+   "resposta": "Bb4",
+   "antes": 1500,
+   "depois": 891,
+   "perda": 609,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "8/2k3pp/5p2/3Q4/P3BP2/b2p2PP/3P4/4K3 w - - 3 43",
+   "explicacao": "Você tinha mate forçado começando com Qc6+ (43. Qc6+ Kd8 44. Bxd3 Ke7 45. Bb5). Jogou a5.",
+   "aceitos": [
+    "d5b7",
+    "d5c6"
+   ]
+  },
+  {
+   "lance": 44,
+   "jogado": "a6",
+   "melhor": "Qb7#",
+   "melhor_uci": "d5b7",
+   "linha": "44. Qb7#",
+   "resposta": "Kc7",
+   "antes": 1500,
+   "depois": 1043,
+   "perda": 457,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "1k6/6pp/5p2/P2Q4/4BP2/b2p2PP/3P4/4K3 w - - 1 44",
+   "explicacao": "Você tinha mate forçado começando com Qb7# (44. Qb7#). Jogou a6.",
+   "aceitos": [
+    "d5b7",
+    "d5d8",
+    "d5d7"
+   ]
+  }
+ ]
+}

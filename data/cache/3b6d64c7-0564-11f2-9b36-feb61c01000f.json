@@ -1,0 +1,195 @@
+{
+ "id": "3b6d64c7-0564-11f2-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/3b6d64c7-0564-11f2-9b36-feb61c01000f",
+ "data": "2026-12-31",
+ "cor": "pretas",
+ "adversario": "CrispyDaan",
+ "meu_rating": 471,
+ "rating_adv": 494,
+ "resultado": "derrota",
+ "termino": "CrispyDaan won by checkmate",
+ "abertura": "Petrovs Defense Classical Paulsen Attack 4...Nxe4",
+ "lances": 36,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 276.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "c6",
+   "melhor": "f6",
+   "melhor_uci": "f7f6",
+   "linha": "9... f6 10. Qa4+ c6 11. Bxg5 fxg5",
+   "resposta": "Qxg5",
+   "antes": 209,
+   "depois": -4,
+   "perda": 213,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rn1qk2r/ppp2ppp/3bb3/3pN1n1/5Q2/2NP4/PPP2PPP/R1B1KB1R b KQkq - 4 9",
+   "explicacao": "Depois de c6, a dama dele tomava o cavalo (Qxg5). Pergunte sempre: o que ele ameaça? O certo era f6.",
+   "aceitos": [
+    "f7f6"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "c5",
+   "melhor": "Nxc3",
+   "melhor_uci": "e4c3",
+   "linha": "12... Nxc3 13. bxc3 f6 14. Qe3 fxe5",
+   "resposta": "Nxe4",
+   "antes": 337,
+   "depois": -163,
+   "perda": 500,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "rn1q1rk1/pp3ppp/2pbb3/3pN3/3PnQ1P/2NB4/PPP2PP1/R1B1K2R b KQ - 2 12",
+   "explicacao": "Com Nxc3, seu cavalo tomava o cavalo em c3. Você jogou c5 e deixou passar.",
+   "aceitos": [
+    "f7f6",
+    "e4c3"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Rae8",
+   "melhor": "gxh6",
+   "melhor_uci": "g7h6",
+   "linha": "21... gxh6 22. O-O-O Bg7 23. Qh4 Rad8",
+   "resposta": "Be3",
+   "antes": 738,
+   "depois": 549,
+   "perda": 189,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r4rk1/pp3pp1/2n1b2B/1q2b2P/4Q3/2P5/PP3PP1/R3K2R b KQ - 0 21",
+   "explicacao": "Com gxh6, seu peão tomava o bispo em h6. Você jogou Rae8 e deixou passar.",
+   "aceitos": [
+    "g7h6",
+    "b5b2"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Bxh5",
+   "melhor": "Bg3+",
+   "melhor_uci": "e5g3",
+   "linha": "23... Bg3+ 24. Kd1 Rxe3 25. Kc1 gxh6",
+   "resposta": "O-O-O",
+   "antes": 1123,
+   "depois": 631,
+   "perda": 492,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4rrk1/pp3pp1/2n4B/1q2b2P/6b1/2P1QP2/PP4P1/R3K2R b KQ - 0 23",
+   "explicacao": "Com Bg3+, seu bispo dava xeque em g3. Você jogou Bxh5 e deixou passar.",
+   "aceitos": [
+    "e5g3"
+   ]
+  },
+  {
+   "lance": 24,
+   "jogado": "Bf6",
+   "melhor": "Bg3+",
+   "melhor_uci": "e5g3",
+   "linha": "24... Bg3+ 25. Kd1 Qxh5 26. Qg5 Qxg5",
+   "resposta": "Rxb5",
+   "antes": 786,
+   "depois": 40,
+   "perda": 746,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4rrk1/pp3pp1/2n4B/1q2b2R/8/2P1QP2/PP4P1/R3K3 b Q - 0 24",
+   "explicacao": "Com Bg3+, seu bispo dava xeque em g3. Você jogou Bf6 e deixou passar.",
+   "aceitos": [
+    "e5g3"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "Qe2+",
+   "melhor": "Qxb2+",
+   "melhor_uci": "b5b2",
+   "linha": "26... Qxb2+ 27. Kg3 Qxa1 28. Bd2 Qg1",
+   "resposta": "Kg1",
+   "antes": 884,
+   "depois": 679,
+   "perda": 205,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4r1k1/pp3pp1/2n2b1B/1q5R/8/2P2P2/PP3KP1/R7 b - - 1 26",
+   "explicacao": "Com Qxb2+, sua dama tomava o peão em b2. Você jogou Qe2+ e deixou passar.",
+   "aceitos": [
+    "b5b2",
+    "b5h5"
+   ]
+  },
+  {
+   "lance": 29,
+   "jogado": "Qxf4+",
+   "melhor": "gxh6",
+   "melhor_uci": "g7h6",
+   "linha": "29... gxh6 30. Rf1 Qe2+ 31. Rf3 Kf8",
+   "resposta": "Bxf4",
+   "antes": 818,
+   "depois": -191,
+   "perda": 1009,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "4r1k1/pp3pp1/2n4B/4b2R/5PK1/2P1q3/PP4P1/R7 b - - 2 29",
+   "explicacao": "Com gxh6, seu peão tomava o bispo em h6. Você jogou Qxf4+ e deixou passar.",
+   "aceitos": [
+    "e3e2",
+    "g7h6"
+   ]
+  },
+  {
+   "lance": 32,
+   "jogado": "Re6",
+   "melhor": "Re2",
+   "melhor_uci": "e8e2",
+   "linha": "32... Re2 33. b4 Rxg2 34. a4 Kg7",
+   "resposta": "Rah1",
+   "antes": -126,
+   "depois": -285,
+   "perda": 159,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "4r1k1/pp3p2/2n3pR/8/5K2/2P5/PP4P1/R7 b - - 1 32",
+   "explicacao": "Re6 piorou sua posição. Melhor era Re2 (32... Re2 33. b4 Rxg2 34. a4 Kg7).",
+   "aceitos": [
+    "e8e2",
+    "g8g7"
+   ]
+  },
+  {
+   "lance": 34,
+   "jogado": "Re6",
+   "melhor": "Rf5+",
+   "melhor_uci": "f6f5",
+   "linha": "34... Rf5+ 35. Kh4 Rf2 36. g4 Rxb2",
+   "resposta": "Rh8+",
+   "antes": -136,
+   "depois": -1500,
+   "perda": 1364,
+   "grave": true,
+   "categoria": "mate_sofrido",
+   "abertura": false,
+   "fen": "6k1/pp3p2/2n2rpR/6K1/8/2P5/PP4P1/7R b - - 5 34",
+   "explicacao": "Depois de Re6, ele tinha mate começando com Rh8+. O certo era Rf5+.",
+   "aceitos": [
+    "f6f5"
+   ]
+  }
+ ]
+}

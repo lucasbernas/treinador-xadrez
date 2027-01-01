@@ -1,0 +1,38 @@
+{
+ "id": "464b4a6f-056d-11f2-98c5-81c62101000f",
+ "link": "https://www.chess.com/game/live/464b4a6f-056d-11f2-98c5-81c62101000f",
+ "data": "2026-12-31",
+ "cor": "brancas",
+ "adversario": "coolestcoolfulcool",
+ "meu_rating": 486,
+ "rating_adv": 449,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Scandinavian Defense Mieses Kotrc Variation 3.Nc3 Qd8 4.Nf3",
+ "lances": 21,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 411.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 19,
+   "jogado": "f3",
+   "melhor": "Qxc8",
+   "melhor_uci": "f8c8",
+   "linha": "19. Qxc8 Nxd5 20. Qf5+ Kg8 21. cxd5",
+   "resposta": "Nc6",
+   "antes": 839,
+   "depois": 680,
+   "perda": 159,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "N1b2Q2/pp4pk/5n1p/n2B4/2PP1p1q/8/PP3PPP/R1B2RK1 w - - 1 19",
+   "explicacao": "Com Qxc8, sua dama tomava o bispo em c8. Você jogou f3 e deixou passar.",
+   "aceitos": [
+    "f8c8"
+   ]
+  }
+ ]
+}

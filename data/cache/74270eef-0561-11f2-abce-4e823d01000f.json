@@ -1,0 +1,214 @@
+{
+ "id": "74270eef-0561-11f2-abce-4e823d01000f",
+ "link": "https://www.chess.com/game/live/74270eef-0561-11f2-abce-4e823d01000f",
+ "data": "2026-12-31",
+ "cor": "brancas",
+ "adversario": "CsabiGyuri",
+ "meu_rating": 479,
+ "rating_adv": 457,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won - game abandoned",
+ "abertura": "French Defense",
+ "lances": 31,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 193.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 3,
+   "jogado": "f3",
+   "melhor": "Nf3",
+   "melhor_uci": "g1f3",
+   "linha": "3. Nf3 g5 4. d4 g4 5. Ne5",
+   "resposta": "d5",
+   "antes": 129,
+   "depois": -57,
+   "perda": 186,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnb1kbnr/pppp1ppp/4pq2/8/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3",
+   "explicacao": "f3 piorou sua posição. Melhor era Nf3 (3. Nf3 g5 4. d4 g4 5. Ne5).",
+   "aceitos": [
+    "d2d4",
+    "g1f3"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "gxf3",
+   "melhor": "Nxf3",
+   "melhor_uci": "g1f3",
+   "linha": "7. Nxf3 Bf4 8. Bxf4 Qxf4 9. d4",
+   "resposta": "Ba3",
+   "antes": 577,
+   "depois": 426,
+   "perda": 151,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "r1b1k1nr/pppp1ppp/3bpq2/8/2B1P3/2NPBn2/PPP3PP/R2QK1NR w KQkq - 0 7",
+   "explicacao": "Com Nxf3, seu cavalo tomava o cavalo em f3. Você jogou gxf3 e deixou passar.",
+   "aceitos": [
+    "g1f3"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Qe2",
+   "melhor": "Nge2",
+   "melhor_uci": "g1e2",
+   "linha": "9. Nge2 Qg2 10. Rf1 Bxh2 11. Qd2",
+   "resposta": "Qg2",
+   "antes": 458,
+   "depois": 271,
+   "perda": 187,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r1b1k1nr/pppp1ppp/3bp3/6q1/2B1P3/2NP1P2/PPP2B1P/R2QK1NR w KQkq - 3 9",
+   "explicacao": "Qe2 piorou sua posição. Melhor era Nge2 (9. Nge2 Qg2 10. Rf1 Bxh2 11. Qd2).",
+   "aceitos": [
+    "g1e2"
+   ]
+  },
+  {
+   "lance": 10,
+   "jogado": "O-O-O",
+   "melhor": "e5",
+   "melhor_uci": "e4e5",
+   "linha": "10. e5 Bb4 11. Bd4 Qxh1 12. O-O-O",
+   "resposta": "Bf4+",
+   "antes": 300,
+   "depois": 109,
+   "perda": 191,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1b1k1nr/pppp1ppp/3bp3/8/2B1P3/2NP1P2/PPP1QBqP/R3K1NR w KQkq - 5 10",
+   "explicacao": "Depois de O-O-O, o bispo dele dava xeque em f4 (Bf4+). Pergunte sempre: o que ele ameaça? O certo era e5.",
+   "aceitos": [
+    "c3b5",
+    "e4e5"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Rxh2",
+   "melhor": "Nh3",
+   "melhor_uci": "g1h3",
+   "linha": "11. Nh3 Ne7 12. Be3 Qxe2 13. Nxe2",
+   "resposta": "Qxh2",
+   "antes": 498,
+   "depois": 344,
+   "perda": 154,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1k1nr/pppp1ppp/4p3/8/2B1P3/2NP1P2/PPP1QBqb/2KR2NR w kq - 0 11",
+   "explicacao": "Depois de Rxh2, a dama dele tomava a torre (Qxh2). Pergunte sempre: o que ele ameaça? O certo era Nh3.",
+   "aceitos": [
+    "f2e3"
+   ]
+  },
+  {
+   "lance": 23,
+   "jogado": "Rd1",
+   "melhor": "f4",
+   "melhor_uci": "f3f4",
+   "linha": "23. f4 Ke8 24. e5 Bd7 25. b4",
+   "resposta": "Rd8",
+   "antes": 467,
+   "depois": 300,
+   "perda": 167,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1b4r/pp2kpp1/2p1p3/6Np/B3P3/2N1QP2/PPP4q/1K4R1 w - - 2 23",
+   "explicacao": "Rd1 piorou sua posição. Melhor era f4 (23. f4 Ke8 24. e5 Bd7 25. b4).",
+   "aceitos": [
+    "f3f4",
+    "e3c5"
+   ]
+  },
+  {
+   "lance": 26,
+   "jogado": "f4",
+   "melhor": "e5",
+   "melhor_uci": "e4e5",
+   "linha": "26. e5 Ke8 27. Qxd6 Bd7 28. Nh7",
+   "resposta": "b6",
+   "antes": 782,
+   "depois": 527,
+   "perda": 255,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r1b5/pp2kpp1/2prp3/2Q3Np/B3P3/2N2P2/PPP5/1K6 w - - 0 26",
+   "explicacao": "f4 piorou sua posição. Melhor era e5 (26. e5 Ke8 27. Qxd6 Bd7 28. Nh7).",
+   "aceitos": [
+    "e4e5"
+   ]
+  },
+  {
+   "lance": 27,
+   "jogado": "a3",
+   "melhor": "e5",
+   "melhor_uci": "e4e5",
+   "linha": "27. e5 Ke8 28. Qxd6 b5 29. Nh7",
+   "resposta": "b6",
+   "antes": 743,
+   "depois": 540,
+   "perda": 203,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r7/pp1bkpp1/2prp3/2Q3Np/B3PP2/2N5/PPP5/1K6 w - - 1 27",
+   "explicacao": "a3 piorou sua posição. Melhor era e5 (27. e5 Ke8 28. Qxd6 b5 29. Nh7).",
+   "aceitos": [
+    "e4e5",
+    "g5f3"
+   ]
+  },
+  {
+   "lance": 28,
+   "jogado": "f5",
+   "melhor": "e5",
+   "melhor_uci": "e4e5",
+   "linha": "28. e5 h3 29. Nxh3 Ke8 30. exd6",
+   "resposta": "b6",
+   "antes": 715,
+   "depois": 506,
+   "perda": 209,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r7/pp1bkpp1/2prp3/2Q3N1/B3PP1p/P1N5/1PP5/1K6 w - - 0 28",
+   "explicacao": "f5 piorou sua posição. Melhor era e5 (28. e5 h3 29. Nxh3 Ke8 30. exd6).",
+   "aceitos": [
+    "e4e5"
+   ]
+  },
+  {
+   "lance": 31,
+   "jogado": "Nxf7+",
+   "melhor": "Nd5",
+   "melhor_uci": "c3d5",
+   "linha": "31. Nd5 Rf8 32. Qb8+ Bc8 33. Qc7+",
+   "resposta": "Kc8",
+   "antes": 1500,
+   "depois": 800,
+   "perda": 700,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "3k3r/pp1b1pp1/2pQ4/4PpN1/B6p/P1N5/1PP5/1K6 w - - 1 31",
+   "explicacao": "Você tinha mate forçado começando com Nd5 (31. Nd5 Rf8 32. Qb8+ Bc8 33. Qc7+). Jogou Nxf7+.",
+   "aceitos": [
+    "c3d5",
+    "d6b8"
+   ]
+  }
+ ]
+}
