@@ -1,0 +1,59 @@
+{
+ "id": "a82244f2-0613-11f2-98c5-81c62101000f",
+ "link": "https://www.chess.com/game/live/a82244f2-0613-11f2-98c5-81c62101000f",
+ "data": "2027-01-01",
+ "cor": "pretas",
+ "adversario": "Elaysucks",
+ "meu_rating": 519,
+ "rating_adv": 483,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Kings Pawn Opening Leonardis Variation 2...Nf6 3.Nf3",
+ "lances": 23,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 372.0,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 14,
+   "jogado": "Bxe5",
+   "melhor": "Bxe2",
+   "melhor_uci": "g4e2",
+   "linha": "14... Bxe2 15. Qxe2 Nxe5 16. dxe5 Bxe5",
+   "resposta": "Bxg4",
+   "antes": 226,
+   "depois": 3,
+   "perda": 223,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2qr1k1/p2n1ppp/2p2b2/1p2N3/3P2b1/8/PP1NBPPP/1R1Q1RK1 b - - 0 14",
+   "explicacao": "Com Bxe2, seu bispo tomava o bispo em e2. Você jogou Bxe5 e deixou passar.",
+   "aceitos": [
+    "g4e2",
+    "d7e5"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Qxc5",
+   "melhor": "Qxd4",
+   "melhor_uci": "d5d4",
+   "linha": "20... Qxd4 21. Qxd4 Rxd4 22. Rxb5 Rc4",
+   "resposta": "Nb3",
+   "antes": -4,
+   "depois": -365,
+   "perda": 361,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "3rr1k1/p4ppp/8/1pPq4/3N4/8/P4PPP/1R1Q1RK1 b - - 0 20",
+   "explicacao": "Com Qxd4, sua dama tomava o cavalo em d4. Você jogou Qxc5 e deixou passar.",
+   "aceitos": [
+    "d5d4",
+    "d5c4"
+   ]
+  }
+ ]
+}

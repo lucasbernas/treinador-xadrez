@@ -1,0 +1,57 @@
+{
+ "id": "f06d7ac8-0600-11f2-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/f06d7ac8-0600-11f2-9b36-feb61c01000f",
+ "data": "2027-01-01",
+ "cor": "brancas",
+ "adversario": "PWSalim1",
+ "meu_rating": 496,
+ "rating_adv": 503,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening Berlin Spielmann Attack",
+ "lances": 20,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 406.9,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 15,
+   "jogado": "Bh6",
+   "melhor": "O-O",
+   "melhor_uci": "e1g1",
+   "linha": "15. O-O Be2 16. Rf5 b5 17. Bxb5",
+   "resposta": "Bg6",
+   "antes": 576,
+   "depois": 374,
+   "perda": 202,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "r4rk1/p1p2ppp/1p1q1n2/4p2b/2B1P3/1N1PB1QP/PPP3P1/R3K2R w KQ - 1 15",
+   "explicacao": "Bh6 piorou sua posição. Melhor era O-O (15. O-O Be2 16. Rf5 b5 17. Bxb5).",
+   "aceitos": [
+    "e1g1"
+   ]
+  },
+  {
+   "lance": 19,
+   "jogado": "Bxg5",
+   "melhor": "Qxg5+",
+   "melhor_uci": "h4g5",
+   "linha": "19. Qxg5+ Bg6 20. Bxe6 Qxe6 21. Rxf6",
+   "resposta": "Bg6",
+   "antes": 858,
+   "depois": 698,
+   "perda": 160,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r5k1/p1p2p1p/1p1qrn1B/4p1pb/2B1P1PQ/1N1P3P/PPP5/R3KR2 w Q - 0 19",
+   "explicacao": "Com Qxg5+, sua dama tomava o peão em g5. Você jogou Bxg5 e deixou passar.",
+   "aceitos": [
+    "h4g5"
+   ]
+  }
+ ]
+}

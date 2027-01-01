@@ -1,0 +1,77 @@
+{
+ "id": "3e0b435f-0612-11f2-b02e-bf845701000f",
+ "link": "https://www.chess.com/game/live/3e0b435f-0612-11f2-b02e-bf845701000f",
+ "data": "2027-01-01",
+ "cor": "brancas",
+ "adversario": "CalmMiddlegame7",
+ "meu_rating": 511,
+ "rating_adv": 548,
+ "resultado": "derrota",
+ "termino": "CalmMiddlegame7 won by resignation",
+ "abertura": "Scandinavian Defense Mieses Kotrc Variation 3.Nc3 Qe5 4.Be2",
+ "lances": 26,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 334.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 5,
+   "jogado": "Nf3",
+   "melhor": "d4",
+   "melhor_uci": "d2d4",
+   "linha": "5. d4 Bxe2 6. Ngxe2 Qa5 7. b4",
+   "resposta": "Bxf3",
+   "antes": 102,
+   "depois": -53,
+   "perda": 155,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rn2kbnr/ppp1pppp/8/4q3/6b1/2N5/PPPPBPPP/R1BQK1NR w KQkq - 4 5",
+   "explicacao": "Depois de Nf3, o bispo dele tomava o cavalo (Bxf3). Pergunte sempre: o que ele ameaça? O certo era d4.",
+   "aceitos": [
+    "d2d4"
+   ]
+  },
+  {
+   "lance": 9,
+   "jogado": "Be3",
+   "melhor": "d5",
+   "melhor_uci": "d4d5",
+   "linha": "9. d5 Nxd5 10. Qxd5 Qg6 11. Bb5",
+   "resposta": "O-O-O",
+   "antes": 433,
+   "depois": 79,
+   "perda": 354,
+   "grave": true,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "r3kb1r/ppp1pppp/2n1qn2/8/3P4/2NQ1P2/PPP1BP1P/R1B1K2R w KQkq - 3 9",
+   "explicacao": "Be3 piorou sua posição. Melhor era d5 (9. d5 Nxd5 10. Qxd5 Qg6 11. Bb5).",
+   "aceitos": [
+    "d4d5"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Qa3",
+   "melhor": "Rg5",
+   "melhor_uci": "g1g5",
+   "linha": "15. Rg5 f5 16. c3 Bg7 17. Rg3",
+   "resposta": "Bxa3",
+   "antes": 82,
+   "depois": -573,
+   "perda": 655,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "2kr1br1/ppp2p1p/2n1p1p1/3q4/3P1P2/3QB3/PPP1BP1P/1K1R2R1 w - - 2 15",
+   "explicacao": "Depois de Qa3, o bispo dele tomava a dama (Bxa3). Pergunte sempre: o que ele ameaça? O certo era Rg5.",
+   "aceitos": [
+    "g1g5",
+    "c2c4"
+   ]
+  }
+ ]
+}

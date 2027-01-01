@@ -1,0 +1,57 @@
+{
+ "id": "ea4f1b56-0606-11f2-b7f9-2465a601000f",
+ "link": "https://www.chess.com/game/live/ea4f1b56-0606-11f2-b7f9-2465a601000f",
+ "data": "2027-01-01",
+ "cor": "pretas",
+ "adversario": "braedencarterr",
+ "meu_rating": 495,
+ "rating_adv": 479,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Four Knights Game",
+ "lances": 31,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 71.8,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 19,
+   "jogado": "a5",
+   "melhor": "Nxb3+",
+   "melhor_uci": "d4b3",
+   "linha": "19... Nxb3+ 20. cxb3 Qc3+ 21. Bc2 Qxe3+",
+   "resposta": "e5",
+   "antes": 746,
+   "depois": 489,
+   "perda": 257,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2b3k1/p3rppp/5q2/2pp4/1r1nP3/1P1BQP2/2P3PP/2KR3R b - - 0 19",
+   "explicacao": "Com Nxb3+, seu cavalo tomava o peão em b3. Você jogou a5 e deixou passar.",
+   "aceitos": [
+    "d4b3"
+   ]
+  },
+  {
+   "lance": 27,
+   "jogado": "h6",
+   "melhor": "Qe3+",
+   "melhor_uci": "d4e3",
+   "linha": "27... Qe3+ 28. Kb1 c2+ 29. Bxc2 Rb7+",
+   "resposta": "Bc2",
+   "antes": 1500,
+   "depois": 993,
+   "perda": 507,
+   "grave": true,
+   "categoria": "mate_perdido",
+   "abertura": false,
+   "fen": "2b3k1/4rppp/8/p1p5/3qP3/2pB1P2/4r1PP/2KR4 b - - 1 27",
+   "explicacao": "Você tinha mate forçado começando com Qe3+ (27... Qe3+ 28. Kb1 c2+ 29. Bxc2 Rb7+). Jogou h6.",
+   "aceitos": [
+    "d4e3"
+   ]
+  }
+ ]
+}

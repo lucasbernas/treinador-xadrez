@@ -1,0 +1,18 @@
+{
+ "id": "9bdf9ae8-0611-11f2-85d9-c8405601000f",
+ "link": "https://www.chess.com/game/live/9bdf9ae8-0611-11f2-85d9-c8405601000f",
+ "data": "2027-01-01",
+ "cor": "brancas",
+ "adversario": "ROLES1900",
+ "meu_rating": 518,
+ "rating_adv": 505,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Bishops Opening Berlin Defense 3.d3",
+ "lances": 12,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 480.9,
+ "tempo_inicial": 600,
+ "erros": []
+}

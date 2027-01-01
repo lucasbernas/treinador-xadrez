@@ -1,0 +1,76 @@
+{
+ "id": "ea274487-060d-11f2-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/ea274487-060d-11f2-ba94-bc037701000f",
+ "data": "2027-01-01",
+ "cor": "pretas",
+ "adversario": "FunctionalEditor",
+ "meu_rating": 519,
+ "rating_adv": 521,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by resignation",
+ "abertura": "Petrovs Defense Steinitz Attack 3...exd4 4.e5",
+ "lances": 20,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 406.2,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 10,
+   "jogado": "Be6",
+   "melhor": "Bg7",
+   "melhor_uci": "f8g7",
+   "linha": "10... Bg7 11. O-O O-O 12. Nc3 Na6",
+   "resposta": "O-O",
+   "antes": 399,
+   "depois": 181,
+   "perda": 218,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": true,
+   "fen": "rnbqkb1r/pp5p/2p2n2/3p4/3Q4/1B3N2/PPP2PPP/RN2K2R b KQkq - 1 10",
+   "explicacao": "Be6 piorou sua posição. Melhor era Bg7 (10... Bg7 11. O-O O-O 12. Nc3 Na6).",
+   "aceitos": [
+    "f8g7"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "Qa5+",
+   "melhor": "Kd7",
+   "melhor_uci": "e8d7",
+   "linha": "11... Kd7 12. O-O Bd6 13. Nd4 Bg4",
+   "resposta": "Nc3",
+   "antes": 287,
+   "depois": 111,
+   "perda": 176,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "rn1qkb1r/pp5p/2p1bn2/3p4/8/1B2QN2/PPP2PPP/RN2K2R b KQkq - 3 11",
+   "explicacao": "Qa5+ piorou sua posição. Melhor era Kd7 (11... Kd7 12. O-O Bd6 13. Nd4 Bg4).",
+   "aceitos": [
+    "d8e7"
+   ]
+  },
+  {
+   "lance": 12,
+   "jogado": "Nbd7",
+   "melhor": "Kd7",
+   "melhor_uci": "e8d7",
+   "linha": "12... Kd7 13. O-O Bc5 14. Nd4 Re8",
+   "resposta": "Qxe6+",
+   "antes": 233,
+   "depois": -144,
+   "perda": 377,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "rn2kb1r/pp5p/2p1bn2/q2p4/8/1BP1QN2/PP3PPP/RN2K2R b KQkq - 0 12",
+   "explicacao": "Depois de Nbd7, a dama dele tomava o bispo (Qxe6+). Pergunte sempre: o que ele ameaça? O certo era Kd7.",
+   "aceitos": [
+    "e8d7"
+   ]
+  }
+ ]
+}

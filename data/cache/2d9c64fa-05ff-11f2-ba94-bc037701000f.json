@@ -1,0 +1,95 @@
+{
+ "id": "2d9c64fa-05ff-11f2-ba94-bc037701000f",
+ "link": "https://www.chess.com/game/live/2d9c64fa-05ff-11f2-ba94-bc037701000f",
+ "data": "2027-01-01",
+ "cor": "pretas",
+ "adversario": "BogClashRoyale",
+ "meu_rating": 494,
+ "rating_adv": 457,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense Three Knights Game",
+ "lances": 25,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 393.1,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 4,
+   "jogado": "Bd6",
+   "melhor": "exd4",
+   "melhor_uci": "e5d4",
+   "linha": "4... exd4 5. Qxd4 d5 6. Bf4 dxe4",
+   "resposta": "dxe5",
+   "antes": -112,
+   "depois": -518,
+   "perda": 406,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/pp1p1ppp/2p2n2/4p3/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 0 4",
+   "explicacao": "Com exd4, seu peão tomava o peão em d4. Você jogou Bd6 e deixou passar.",
+   "aceitos": [
+    "e5d4"
+   ]
+  },
+  {
+   "lance": 15,
+   "jogado": "Bf5",
+   "melhor": "Rxd2",
+   "melhor_uci": "d8d2",
+   "linha": "15... Rxd2 16. Bc4 Be6 17. Bxe6 fxe6",
+   "resposta": "Qe3",
+   "antes": 474,
+   "depois": -464,
+   "perda": 938,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1br2k1/p4pp1/1pp2q1p/2n1N3/8/2N5/PPPQ1PPP/1K2RB1R b - - 0 15",
+   "explicacao": "Com Rxd2, sua torre tomava a dama em d2. Você jogou Bf5 e deixou passar.",
+   "aceitos": [
+    "d8d2"
+   ]
+  },
+  {
+   "lance": 16,
+   "jogado": "Ne6",
+   "melhor": "Bxc2+",
+   "melhor_uci": "f5c2",
+   "linha": "16... Bxc2+ 17. Kxc2 Qxf4 18. Bc4 Rf8",
+   "resposta": "Qc1",
+   "antes": 443,
+   "depois": -475,
+   "perda": 918,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r2r2k1/p4pp1/1pp2q1p/2n1Nb2/5Q2/2N5/PPP2PPP/1K2RB1R b - - 2 16",
+   "explicacao": "Com Bxc2+, seu bispo tomava o peão em c2. Você jogou Ne6 e deixou passar.",
+   "aceitos": [
+    "f5c2"
+   ]
+  },
+  {
+   "lance": 20,
+   "jogado": "Qd8",
+   "melhor": "Bxc2+",
+   "melhor_uci": "f5c2",
+   "linha": "20... Bxc2+ 21. Ka1 Rxd7 22. Ba6 Rcd8",
+   "resposta": "Qxd8+",
+   "antes": 90,
+   "depois": -360,
+   "perda": 450,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "2r3k1/3N1pp1/1Q2nq1p/p4b2/8/2N5/PPPr1PPP/1K2RB1R b - - 2 20",
+   "explicacao": "Com Bxc2+, seu bispo tomava o peão em c2. Você jogou Qd8 e deixou passar.",
+   "aceitos": [
+    "f5c2"
+   ]
+  }
+ ]
+}

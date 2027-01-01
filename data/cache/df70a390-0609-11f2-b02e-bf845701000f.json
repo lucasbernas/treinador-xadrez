@@ -1,0 +1,99 @@
+{
+ "id": "df70a390-0609-11f2-b02e-bf845701000f",
+ "link": "https://www.chess.com/game/live/df70a390-0609-11f2-b02e-bf845701000f",
+ "data": "2027-01-01",
+ "cor": "pretas",
+ "adversario": "sa0_sa0",
+ "meu_rating": 503,
+ "rating_adv": 473,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Petrovs Defense",
+ "lances": 27,
+ "rocou_ate_12": true,
+ "perdeu_por_tempo": false,
+ "tempo_final": 311.4,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 9,
+   "jogado": "g6",
+   "melhor": "Qd8",
+   "melhor_uci": "e7d8",
+   "linha": "9... Qd8 10. Bc6 Rb8 11. Nxe5 Bd6",
+   "resposta": "Nxe5",
+   "antes": -184,
+   "depois": -452,
+   "perda": 268,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "r1b1kb1r/p2nqppp/1p3n2/1B1pp3/1P6/2PP1N2/P4PPP/RNBQ1RK1 b kq - 0 9",
+   "explicacao": "Depois de g6, o cavalo dele tomava o peão (Nxe5). Pergunte sempre: o que ele ameaça? O certo era Qd8.",
+   "aceitos": [
+    "e7d8",
+    "c8b7"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "a6",
+   "melhor": "Nxe5",
+   "melhor_uci": "d7e5",
+   "linha": "13... Nxe5 14. dxe5 Qxe5 15. Bh4 Qxc3",
+   "resposta": "Bc6",
+   "antes": 321,
+   "depois": -157,
+   "perda": 478,
+   "grave": true,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b2rk1/p2nqpbp/1p3np1/1B1pN1B1/1P1Pp3/2P5/P2N1PPP/R2Q1RK1 b - - 1 13",
+   "explicacao": "Com Nxe5, seu cavalo tomava o cavalo em e5. Você jogou a6 e deixou passar.",
+   "aceitos": [
+    "d7e5"
+   ]
+  },
+  {
+   "lance": 21,
+   "jogado": "Be6",
+   "melhor": "b5",
+   "melhor_uci": "b6b5",
+   "linha": "21... b5 22. Qf3 bxc4 23. Nc5 c3",
+   "resposta": "Qf3",
+   "antes": 186,
+   "depois": 0,
+   "perda": 186,
+   "grave": false,
+   "categoria": "posicional",
+   "abertura": false,
+   "fen": "3r2k1/2r1qp1p/pp4p1/3Bbb2/1PP1N3/3Q4/P4PPP/2R2RK1 b - - 0 21",
+   "explicacao": "Be6 piorou sua posição. Melhor era b5 (21... b5 22. Qf3 bxc4 23. Nc5 c3).",
+   "aceitos": [
+    "d8d5",
+    "b6b5"
+   ]
+  },
+  {
+   "lance": 22,
+   "jogado": "Qh4",
+   "melhor": "Qxb4",
+   "melhor_uci": "e7b4",
+   "linha": "22... Qxb4 23. Rd2 Bxd5 24. cxd5 Rc4",
+   "resposta": "g3",
+   "antes": 120,
+   "depois": -39,
+   "perda": 159,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "3r2k1/2r1qp1p/pp2b1p1/3Bb3/1PP1N3/3Q4/P1R2PPP/5RK1 b - - 2 22",
+   "explicacao": "Com Qxb4, sua dama tomava o peão em b4. Você jogou Qh4 e deixou passar.",
+   "aceitos": [
+    "b6b5",
+    "e7b4",
+    "e6d5"
+   ]
+  }
+ ]
+}

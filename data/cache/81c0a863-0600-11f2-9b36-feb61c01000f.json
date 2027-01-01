@@ -1,0 +1,97 @@
+{
+ "id": "81c0a863-0600-11f2-9b36-feb61c01000f",
+ "link": "https://www.chess.com/game/live/81c0a863-0600-11f2-9b36-feb61c01000f",
+ "data": "2027-01-01",
+ "cor": "pretas",
+ "adversario": "kuba_rasska",
+ "meu_rating": 487,
+ "rating_adv": 525,
+ "resultado": "derrota",
+ "termino": "kuba_rasska won by resignation",
+ "abertura": "Center Game Accepted",
+ "lances": 14,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 519.6,
+ "tempo_inicial": 600,
+ "erros": [
+  {
+   "lance": 6,
+   "jogado": "c6",
+   "melhor": "dxe5",
+   "melhor_uci": "d6e5",
+   "linha": "6... dxe5 7. Qxe5+ Be6 8. Bg5 Qd7",
+   "resposta": "exd6",
+   "antes": 26,
+   "depois": -148,
+   "perda": 174,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/ppp2ppp/3p4/3nP3/3QN3/8/PPP2PPP/R1B1KBNR b KQkq - 0 6",
+   "explicacao": "Com dxe5, seu peão tomava o peão em e5. Você jogou c6 e deixou passar.",
+   "aceitos": [
+    "d6e5",
+    "c8e6"
+   ]
+  },
+  {
+   "lance": 7,
+   "jogado": "Qxg5",
+   "melhor": "Qe7",
+   "melhor_uci": "d8e7",
+   "linha": "7... Qe7 8. f4 f6 9. Ne4 dxe5",
+   "resposta": "Bxg5",
+   "antes": 175,
+   "depois": -486,
+   "perda": 661,
+   "grave": true,
+   "categoria": "ameaca_perdida",
+   "abertura": true,
+   "fen": "rnbqkb1r/pp3ppp/2pp4/3nP1N1/3Q4/8/PPP2PPP/R1B1KBNR b KQkq - 1 7",
+   "explicacao": "Depois de Qxg5, o bispo dele tomava a dama (Bxg5). Pergunte sempre: o que ele ameaça? O certo era Qe7.",
+   "aceitos": [
+    "d8e7"
+   ]
+  },
+  {
+   "lance": 11,
+   "jogado": "b6",
+   "melhor": "N7b6",
+   "melhor_uci": "d7b6",
+   "linha": "11... N7b6 12. Re1+ Be6 13. Nh3 Kd7",
+   "resposta": "Re1+",
+   "antes": -560,
+   "depois": -727,
+   "perda": 167,
+   "grave": false,
+   "categoria": "ameaca_perdida",
+   "abertura": false,
+   "fen": "r1b1kr2/pp1n1pQp/2pb4/3n2B1/8/8/PPP2PPP/2KR1BNR b q - 2 11",
+   "explicacao": "Depois de b6, a torre dele dava xeque em e1 (Re1+). Pergunte sempre: o que ele ameaça? O certo era N7b6.",
+   "aceitos": [
+    "d7b6",
+    "f7f6"
+   ]
+  },
+  {
+   "lance": 13,
+   "jogado": "Ba6",
+   "melhor": "Nxe7",
+   "melhor_uci": "d5e7",
+   "linha": "13... Nxe7 14. Qg5 f6 15. Qh5+ Kd8",
+   "resposta": "Bg5+",
+   "antes": -754,
+   "depois": -983,
+   "perda": 229,
+   "grave": false,
+   "categoria": "captura_perdida",
+   "abertura": false,
+   "fen": "r1b1kr2/p2nBpQp/1pp5/3n4/8/8/PPP2PPP/2K1RBNR b q - 0 13",
+   "explicacao": "Com Nxe7, seu cavalo tomava o bispo em e7. Você jogou Ba6 e deixou passar.",
+   "aceitos": [
+    "d5e7"
+   ]
+  }
+ ]
+}

@@ -885,5 +885,163 @@
    "data": "2026-12-30",
    "link": "https://www.chess.com/game/live/f62600d1-04a4-11f2-838a-726d7001000f"
   }
+ },
+ "b rnbqkbnr/pppp1ppp/8/8/3pP3/8/PPPN1PPP/R1BQKBNR b KQkq": {
+  "id": "19b67ec0",
+  "cor": "b",
+  "lances": [
+   "e4",
+   "e5",
+   "d4",
+   "exd4",
+   "Nd2",
+   "Nf6",
+   "e5",
+   "Nd5",
+   "Ne4",
+   "Bb4+",
+   "Bd2",
+   "Nc6",
+   "Bxb4",
+   "Ndxb4"
+  ],
+  "novo": 4,
+  "troca": {
+   "i": 9,
+   "jogado": "d6",
+   "perda": 83,
+   "castigo": [
+    "Qxd4",
+    "Be6",
+    "exd6",
+    "Qd7",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nxd4"
+   ]
+  },
+  "partida": {
+   "data": "2027-01-01",
+   "link": "https://www.chess.com/game/live/81c0a863-0600-11f2-9b36-feb61c01000f"
+  }
+ },
+ "b r1bqkbnr/pppp1ppp/2n5/8/4P3/8/PPP2PPP/RNBQKBNR b KQkq": {
+  "id": "3b08e9ba",
+  "cor": "b",
+  "lances": [
+   "e4",
+   "e5",
+   "d4",
+   "exd4",
+   "Qxd4",
+   "Nc6",
+   "Qd1",
+   "Nf6",
+   "Bc4",
+   "Bb4+",
+   "c3",
+   "Bc5"
+  ],
+  "novo": 6,
+  "troca": {
+   "i": 7,
+   "jogado": "g6",
+   "perda": 96,
+   "castigo": [
+    "Nf3",
+    "Bg7",
+    "Nc3",
+    "d6",
+    "Bg5",
+    "Nf6",
+    "Qd2",
+    "h6"
+   ]
+  },
+  "partida": {
+   "data": "2027-01-01",
+   "link": "https://www.chess.com/game/live/44c1812f-0602-11f2-85d9-c8405601000f"
+  }
+ },
+ "w r1b1kbnr/ppp1pppp/2n5/q7/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq": {
+  "id": "b146ee91",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "d5",
+   "exd5",
+   "Qxd5",
+   "Nc3",
+   "Qa5",
+   "d4",
+   "Nc6",
+   "Nf3",
+   "e5",
+   "d5",
+   "Nd8",
+   "Nxe5",
+   "Bb4",
+   "Bd2"
+  ],
+  "novo": 7,
+  "troca": {
+   "i": 10,
+   "jogado": "Qe2",
+   "perda": 308,
+   "castigo": [
+    "Bb4",
+    "Bd2",
+    "Bg4",
+    "d5",
+    "Bxf3",
+    "gxf3",
+    "Bxc3",
+    "dxc6"
+   ]
+  },
+  "partida": {
+   "data": "2027-01-01",
+   "link": "https://www.chess.com/game/live/97606712-060f-11f2-a90b-2e30f601000f"
+  }
+ },
+ "w rnb1kbnr/ppp1pppp/8/4q3/8/2N5/PPPP1PPP/R1BQKBNR w KQkq": {
+  "id": "be125f5a",
+  "cor": "w",
+  "lances": [
+   "e4",
+   "d5",
+   "exd5",
+   "Qxd5",
+   "Nc3",
+   "Qe5+",
+   "Be2",
+   "Bg4",
+   "d4",
+   "Bxe2",
+   "Ngxe2",
+   "Qa5",
+   "b4"
+  ],
+  "novo": 5,
+  "troca": {
+   "i": 8,
+   "jogado": "Nf3",
+   "perda": 167,
+   "castigo": [
+    "Bxf3",
+    "gxf3",
+    "Nc6",
+    "Ne4",
+    "f5",
+    "Ng3",
+    "f4",
+    "Ne4"
+   ]
+  },
+  "partida": {
+   "data": "2027-01-01",
+   "link": "https://www.chess.com/game/live/3e0b435f-0612-11f2-b02e-bf845701000f"
+  }
  }
 }

@@ -1,0 +1,18 @@
+{
+ "id": "057e3ca2-060c-11f2-8fe7-82e76801000f",
+ "link": "https://www.chess.com/game/live/057e3ca2-060c-11f2-8fe7-82e76801000f",
+ "data": "2027-01-01",
+ "cor": "brancas",
+ "adversario": "Sarahliny",
+ "meu_rating": 511,
+ "rating_adv": 482,
+ "resultado": "vitoria",
+ "termino": "TankeKnight won by checkmate",
+ "abertura": "Bishops Opening Boi Variation",
+ "lances": 12,
+ "rocou_ate_12": false,
+ "perdeu_por_tempo": false,
+ "tempo_final": 272.0,
+ "tempo_inicial": 600,
+ "erros": []
+}
